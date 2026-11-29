@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T20:30:31.326Z",
+  "generatedAt": "2026-11-29T20:40:20.946Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 92,
     "new-grad": 6,
-    "experienced": 2056
+    "experienced": 2054
   },
   "companies": [
     {
@@ -121,7 +121,7 @@
     {
       "name": "Airbyte",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -2656,7 +2656,7 @@
       "name": "Lago",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -2740,7 +2740,7 @@
       "name": "Lingo.dev",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -39626,22 +39626,6 @@
       "firstSeen": "2026-10-16T15:50:16.932Z"
     },
     {
-      "id": "c595e670-8afb-47b3-9ba4-0efd11861e8c",
-      "title": "Technical Support Engineer",
-      "location": "Canada",
-      "team": "Technical Support ",
-      "url": "https://jobs.ashbyhq.com/airbyte/c595e670-8afb-47b3-9ba4-0efd11861e8c",
-      "postedAt": "2026-10-15T21:54:35.309Z",
-      "key": "airbyte:c595e670-8afb-47b3-9ba4-0efd11861e8c",
-      "company": "Airbyte",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "canada"
-      ],
-      "firstSeen": "2026-10-15T23:30:18.029Z"
-    },
-    {
       "id": "REF088495W",
       "title": "Staff Software Engineer Java/Backend/AI/Dispute Platform",
       "location": "US - Austin, TX",
@@ -39681,22 +39665,6 @@
       "url": "https://jobs.ashbyhq.com/airbyte/5930fed9-c4f6-43c3-87be-3402c2c46489",
       "postedAt": "2026-10-12T20:53:32.770Z",
       "key": "airbyte:5930fed9-c4f6-43c3-87be-3402c2c46489",
-      "company": "Airbyte",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-10-12T21:00:22.144Z"
-    },
-    {
-      "id": "efe55756-f28b-4030-b9a0-539f6c8ed8ff",
-      "title": "Engineering Manager, Platform",
-      "location": "San Francisco",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/airbyte/efe55756-f28b-4030-b9a0-539f6c8ed8ff",
-      "postedAt": "2026-10-12T20:53:19.718Z",
-      "key": "airbyte:efe55756-f28b-4030-b9a0-539f6c8ed8ff",
       "company": "Airbyte",
       "level": "experienced",
       "term": null,
