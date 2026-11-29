@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T17:50:20.748Z",
+  "generatedAt": "2026-11-29T18:00:27.927Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 93,
     "new-grad": 6,
-    "experienced": 2080
+    "experienced": 2077
   },
   "companies": [
     {
@@ -79,7 +79,7 @@
     {
       "name": "Affirm",
       "ok": true,
-      "jobCount": 35,
+      "jobCount": 34,
       "error": null,
       "stale": false
     },
@@ -351,10 +351,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 2,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -2172,7 +2172,7 @@
     {
       "name": "Harvey",
       "ok": true,
-      "jobCount": 17,
+      "jobCount": 16,
       "error": null,
       "stale": false
     },
@@ -2656,7 +2656,7 @@
       "name": "Lago",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -2740,7 +2740,7 @@
       "name": "Lingo.dev",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -2915,7 +2915,7 @@
       "name": "Material Security",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -4657,7 +4657,7 @@
     {
       "name": "SoFi",
       "ok": true,
-      "jobCount": 7,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -38453,54 +38453,6 @@
         "remote"
       ],
       "firstSeen": "2026-10-30T18:20:21.868Z"
-    },
-    {
-      "id": "54770fc2-8dc0-4812-bfc5-0f4d628b97d9",
-      "title": "Senior Infrastructure Engineer",
-      "location": "New York",
-      "team": "IT",
-      "url": "https://jobs.ashbyhq.com/harvey/54770fc2-8dc0-4812-bfc5-0f4d628b97d9",
-      "postedAt": "2026-10-30T18:00:27.303Z",
-      "key": "harvey:54770fc2-8dc0-4812-bfc5-0f4d628b97d9",
-      "company": "Harvey",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-10-30T18:10:19.247Z"
-    },
-    {
-      "id": "8089590003",
-      "title": "Principal Software Engineer, Cloud Networking Platform",
-      "location": "CA - San Francisco; WA - Seattle; UT - Cottonwood Heights",
-      "team": null,
-      "url": "https://sofi.com/careers/job/8089590003?gh_jid=8089590003",
-      "postedAt": "2026-10-30T18:00:19.000Z",
-      "key": "sofi:8089590003",
-      "company": "SoFi",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-10-30T18:00:28.821Z"
-    },
-    {
-      "id": "8040388003",
-      "title": "Senior Software Engineer, Backend (AI Platform)",
-      "location": "Remote Canada",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8040388003",
-      "postedAt": "2026-10-30T17:52:47.000Z",
-      "key": "affirm:8040388003",
-      "company": "Affirm",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "canada"
-      ],
-      "firstSeen": "2026-10-30T18:00:28.821Z"
     },
     {
       "id": "JR2001988",
