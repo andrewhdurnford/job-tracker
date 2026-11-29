@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T12:20:21.203Z",
+  "generatedAt": "2026-11-29T12:30:26.449Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 97,
     "new-grad": 6,
-    "experienced": 2094
+    "experienced": 2093
   },
   "companies": [
     {
@@ -591,7 +591,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -780,7 +780,7 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -857,7 +857,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1066,7 +1066,7 @@
     {
       "name": "CoLab",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 0,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -38901,22 +38901,6 @@
         "us"
       ],
       "firstSeen": "2026-10-30T13:50:18.707Z"
-    },
-    {
-      "id": "5466847008",
-      "title": "Software Forward Deployed Engineer",
-      "location": "Remote, US",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/colabsoftware/jobs/5466847008",
-      "postedAt": "2026-10-30T12:26:38.000Z",
-      "key": "colabsoftware:5466847008",
-      "company": "CoLab",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-10-30T12:30:25.037Z"
     },
     {
       "id": "R1004487",
