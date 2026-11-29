@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T16:10:20.584Z",
+  "generatedAt": "2026-11-29T16:20:19.625Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -8,9 +8,9 @@
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
-    "intern": 97,
+    "intern": 93,
     "new-grad": 6,
-    "experienced": 2089
+    "experienced": 2088
   },
   "companies": [
     {
@@ -780,7 +780,7 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -857,7 +857,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -934,7 +934,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -4797,7 +4797,7 @@
     {
       "name": "Stripe",
       "ok": true,
-      "jobCount": 26,
+      "jobCount": 21,
       "error": null,
       "stale": false
     },
@@ -38677,86 +38677,6 @@
         "us"
       ],
       "firstSeen": "2026-11-13T16:20:20.603Z"
-    },
-    {
-      "id": "8328662",
-      "title": "PhD Machine Learning Engineer, Intern",
-      "location": "San Francisco, New York City, Seattle",
-      "team": "5112 General University",
-      "url": "https://stripe.com/jobs/search?gh_jid=8328662",
-      "postedAt": "2026-10-30T16:19:28.000Z",
-      "key": "stripe:8328662",
-      "company": "Stripe",
-      "level": "intern",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-10-30T16:20:19.533Z"
-    },
-    {
-      "id": "8333074",
-      "title": "Master's Machine Learning Engineer, Intern",
-      "location": "San Francisco, New York City, Seattle",
-      "team": "5112 General University",
-      "url": "https://stripe.com/jobs/search?gh_jid=8333074",
-      "postedAt": "2026-10-30T16:19:26.000Z",
-      "key": "stripe:8333074",
-      "company": "Stripe",
-      "level": "intern",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-10-30T16:20:19.533Z"
-    },
-    {
-      "id": "8328664",
-      "title": "PhD Machine Learning Engineer, Intern",
-      "location": "Toronto",
-      "team": "5112 General University",
-      "url": "https://stripe.com/jobs/search?gh_jid=8328664",
-      "postedAt": "2026-10-30T16:19:24.000Z",
-      "key": "stripe:8328664",
-      "company": "Stripe",
-      "level": "intern",
-      "term": null,
-      "regions": [
-        "canada"
-      ],
-      "firstSeen": "2026-10-30T16:20:19.533Z"
-    },
-    {
-      "id": "8333122",
-      "title": "Master's Machine Learning Engineer, Intern",
-      "location": "Toronto",
-      "team": "5112 General University",
-      "url": "https://stripe.com/jobs/search?gh_jid=8333122",
-      "postedAt": "2026-10-30T16:19:21.000Z",
-      "key": "stripe:8333122",
-      "company": "Stripe",
-      "level": "intern",
-      "term": null,
-      "regions": [
-        "canada"
-      ],
-      "firstSeen": "2026-10-30T16:20:19.533Z"
-    },
-    {
-      "id": "8330131",
-      "title": "Engineering Manager, Commerce Systems",
-      "location": "US",
-      "team": "8121 Commerce Systems",
-      "url": "https://stripe.com/jobs/search?gh_jid=8330131",
-      "postedAt": "2026-10-30T16:11:22.000Z",
-      "key": "stripe:8330131",
-      "company": "Stripe",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-10-30T18:00:28.821Z"
     },
     {
       "id": "R1004571",
