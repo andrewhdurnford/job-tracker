@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T18:10:19.279Z",
+  "generatedAt": "2026-11-29T18:20:23.122Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 93,
     "new-grad": 6,
-    "experienced": 2077
+    "experienced": 2074
   },
   "companies": [
     {
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -2172,7 +2172,7 @@
     {
       "name": "Harvey",
       "ok": true,
-      "jobCount": 16,
+      "jobCount": 15,
       "error": null,
       "stale": false
     },
@@ -3411,7 +3411,7 @@
     {
       "name": "Nuro",
       "ok": true,
-      "jobCount": 9,
+      "jobCount": 8,
       "error": null,
       "stale": false
     },
@@ -5511,7 +5511,7 @@
     {
       "name": "WHOOP",
       "ok": true,
-      "jobCount": 8,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -38404,55 +38404,6 @@
         "us"
       ],
       "firstSeen": "2026-10-30T18:40:18.110Z"
-    },
-    {
-      "id": "8324974",
-      "title": "Senior Software Engineer, Map Platform",
-      "location": "Mountain View, California (HQ)",
-      "team": null,
-      "url": "https://nuro.ai/careersitem?gh_jid=8324974",
-      "postedAt": "2026-10-30T18:20:13.000Z",
-      "key": "nuro:8324974",
-      "company": "Nuro",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-10-30T18:20:21.868Z"
-    },
-    {
-      "id": "422da18d-adfc-41d7-ad01-d3e001250e86",
-      "title": "Senior iOS Engineer (Connectivity)",
-      "location": "Boston, MA",
-      "team": "Software",
-      "url": "https://jobs.ashbyhq.com/whoop/422da18d-adfc-41d7-ad01-d3e001250e86",
-      "postedAt": "2026-10-30T18:18:13.350Z",
-      "key": "whoop:422da18d-adfc-41d7-ad01-d3e001250e86",
-      "company": "WHOOP",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-10-30T18:20:21.868Z"
-    },
-    {
-      "id": "880c222b-faa8-4e86-8fe9-989b5cd2bd46",
-      "title": "Senior Infrastructure Engineer",
-      "location": "Remote",
-      "team": "IT",
-      "url": "https://jobs.ashbyhq.com/harvey/880c222b-faa8-4e86-8fe9-989b5cd2bd46",
-      "postedAt": "2026-10-30T18:10:54.173Z",
-      "key": "harvey:880c222b-faa8-4e86-8fe9-989b5cd2bd46",
-      "company": "Harvey",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us",
-        "remote"
-      ],
-      "firstSeen": "2026-10-30T18:20:21.868Z"
     },
     {
       "id": "JR2001988",
