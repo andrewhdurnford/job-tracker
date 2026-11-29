@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T16:50:22.669Z",
+  "generatedAt": "2026-11-29T17:00:30.592Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 93,
     "new-grad": 6,
-    "experienced": 2084
+    "experienced": 2082
   },
   "companies": [
     {
@@ -351,10 +351,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 2,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -2061,7 +2061,7 @@
       "name": "Grammarly",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -2222,7 +2222,7 @@
       "name": "Hilbert",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -2592,7 +2592,7 @@
     {
       "name": "Knowtex",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -4636,7 +4636,7 @@
     {
       "name": "Snowflake",
       "ok": true,
-      "jobCount": 16,
+      "jobCount": 15,
       "error": null,
       "stale": false
     },
@@ -38549,38 +38549,6 @@
         "us"
       ],
       "firstSeen": "2026-10-30T17:30:25.347Z"
-    },
-    {
-      "id": "2887def2-f6d8-44fb-b6c4-976329de7d5f",
-      "title": "Software Engineer - Trust & Platform Security",
-      "location": "US-WA-Bellevue",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/snowflake/2887def2-f6d8-44fb-b6c4-976329de7d5f",
-      "postedAt": "2026-10-30T16:57:33.174Z",
-      "key": "snowflake:2887def2-f6d8-44fb-b6c4-976329de7d5f",
-      "company": "Snowflake",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-10-30T17:00:27.782Z"
-    },
-    {
-      "id": "64692ce5-8a4c-4c02-b03c-c4400987b77c",
-      "title": "Senior Software Engineer, Web",
-      "location": "San Francisco",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/knowtex/64692ce5-8a4c-4c02-b03c-c4400987b77c",
-      "postedAt": "2026-10-30T16:57:29.300Z",
-      "key": "knowtex:64692ce5-8a4c-4c02-b03c-c4400987b77c",
-      "company": "Knowtex",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-10-30T17:00:27.782Z"
     },
     {
       "id": "R1003297",
