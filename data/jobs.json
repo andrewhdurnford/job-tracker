@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-11-30T14:50:24.329Z",
+  "generatedAt": "2026-11-30T15:00:32.657Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "coupa:238047a1-f7ac-430b-a255-9ccf9d2f31ea"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 91,
     "new-grad": 6,
-    "experienced": 2038
+    "experienced": 2039
   },
   "companies": [
     {
@@ -1192,7 +1194,7 @@
     {
       "name": "Coupa",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -4691,10 +4693,10 @@
     },
     {
       "name": "SpaceX",
-      "ok": true,
+      "ok": false,
       "jobCount": 147,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Speak",
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "238047a1-f7ac-430b-a255-9ccf9d2f31ea",
+      "title": "VP, Software Engineering, Quality and Developer Experience - 11981",
+      "location": "San Francisco Bay Area, United States",
+      "team": "Engineering - Americas",
+      "url": "https://jobs.lever.co/coupa/238047a1-f7ac-430b-a255-9ccf9d2f31ea",
+      "postedAt": "2026-11-30T14:55:31.587Z",
+      "key": "coupa:238047a1-f7ac-430b-a255-9ccf9d2f31ea",
+      "company": "Coupa",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T15:00:32.657Z"
+    },
     {
       "id": "a540a037-4306-45de-b2be-968df8ca6b8d",
       "title": "Software Engineer, AI Developer Platform ",
