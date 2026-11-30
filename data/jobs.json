@@ -1,19 +1,13 @@
 {
-  "generatedAt": "2026-11-30T18:40:21.569Z",
+  "generatedAt": "2026-11-30T18:50:19.642Z",
   "bootstrap": false,
-  "lastRunNewCount": 11,
+  "lastRunNewCount": 5,
   "newKeys": [
-    "1password:46c7281c-2514-43f4-bcc2-1586d13a3ab2",
-    "honeycomb:5492289008",
-    "snowflake:588be0e2-889d-4324-a72a-48fc0b1d9594",
-    "spacex:8946360002",
-    "spacex:8946103002",
-    "spacex:8957232002",
-    "spacex:8946233002",
-    "spacex:8946105002",
-    "spacex:8955822002",
-    "spacex:8946358002",
-    "spacex:8957074002"
+    "mercury:6248613004",
+    "spacex:8946093002",
+    "spacex:8946095002",
+    "spacex:8946097002",
+    "spacex:8946346002"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -22,7 +16,7 @@
   "levelCounts": {
     "intern": 95,
     "new-grad": 6,
-    "experienced": 2071
+    "experienced": 2075
   },
   "companies": [
     {
@@ -363,10 +357,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": false,
+      "ok": true,
       "jobCount": 2,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Arini",
@@ -1329,10 +1323,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -2996,7 +2990,7 @@
     {
       "name": "Mercury",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -3934,7 +3928,7 @@
     {
       "name": "Pronto",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -4704,7 +4698,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 167,
+      "jobCount": 171,
       "error": null,
       "stale": false
     },
@@ -5711,6 +5705,70 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8946093002",
+      "title": "Sr. Software Engineer, Ads Product ",
+      "location": "Palo Alto, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946093002?gh_jid=8946093002",
+      "postedAt": "2026-11-30T18:45:29.000Z",
+      "key": "spacex:8946093002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T18:50:19.642Z"
+    },
+    {
+      "id": "8946095002",
+      "title": "Sr. Software Engineer, Consumer Subscriptions",
+      "location": "Palo Alto, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946095002?gh_jid=8946095002",
+      "postedAt": "2026-11-30T18:42:48.000Z",
+      "key": "spacex:8946095002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T18:50:19.642Z"
+    },
+    {
+      "id": "8946097002",
+      "title": "Sr. Software Engineer, Data Engineering (X)",
+      "location": "Palo Alto, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946097002?gh_jid=8946097002",
+      "postedAt": "2026-11-30T18:41:43.000Z",
+      "key": "spacex:8946097002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T18:50:19.642Z"
+    },
+    {
+      "id": "8946346002",
+      "title": "Sr. Software Engineer, Data Platform",
+      "location": "Palo Alto, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946346002?gh_jid=8946346002",
+      "postedAt": "2026-11-30T18:40:16.000Z",
+      "key": "spacex:8946346002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T18:50:19.642Z"
+    },
     {
       "id": "8957074002",
       "title": "Sr. Software Engineer, X Money",
@@ -22141,22 +22199,6 @@
       "firstSeen": "2026-11-11T22:20:19.526Z"
     },
     {
-      "id": "8885773002",
-      "title": "Physical & Facility Security Engineer",
-      "location": "San Francisco, CA",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/pronto/jobs/8885773002",
-      "postedAt": "2026-11-11T22:08:16.000Z",
-      "key": "pronto:8885773002",
-      "company": "Pronto",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-11T22:10:26.278Z"
-    },
-    {
       "id": "5282847007",
       "title": "Principal GenAI Data Engineer ",
       "location": "Bellevue, Washington, USA; Santa Clara, California, USA",
@@ -30507,7 +30549,7 @@
     },
     {
       "id": "6248646004",
-      "title": "Senior and Staff Data Scientist - Credit and Lending ML",
+      "title": "Staff Data Scientist - Credit and Lending ML",
       "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
       "team": null,
       "url": "https://job-boards.greenhouse.io/mercury/jobs/6248646004",
@@ -30569,6 +30611,23 @@
         "us"
       ],
       "firstSeen": "2026-11-04T16:40:27.068Z"
+    },
+    {
+      "id": "6248613004",
+      "title": "Senior Data Scientist - Credit and Lending ML",
+      "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/mercury/jobs/6248613004",
+      "postedAt": "2026-11-04T16:33:11.000Z",
+      "key": "mercury:6248613004",
+      "company": "Mercury",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us",
+        "canada"
+      ],
+      "firstSeen": "2026-11-30T18:50:19.642Z"
     },
     {
       "id": "R26_1203",
