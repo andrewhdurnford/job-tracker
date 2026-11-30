@@ -1,11 +1,9 @@
 {
-  "generatedAt": "2026-11-30T18:20:22.357Z",
+  "generatedAt": "2026-11-30T18:30:26.334Z",
   "bootstrap": false,
-  "lastRunNewCount": 3,
+  "lastRunNewCount": 1,
   "newKeys": [
-    "gusto:8415853",
-    "spacex:8946099002",
-    "spacex:8957633002"
+    "chainguard:4732715006"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -881,7 +879,7 @@
     {
       "name": "Chainguard",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -1511,7 +1509,7 @@
     {
       "name": "Eight Sleep",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 0,
       "error": null,
       "stale": false
     },
@@ -4695,10 +4693,10 @@
     },
     {
       "name": "SpaceX",
-      "ok": true,
+      "ok": false,
       "jobCount": 159,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Speak",
@@ -5584,10 +5582,10 @@
     },
     {
       "name": "xAI",
-      "ok": false,
+      "ok": true,
       "jobCount": 20,
-      "error": "HTTP 404 Not Found",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Xendit",
@@ -5703,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "4732715006",
+      "title": "Sr Lead, Developer Education & Engagement",
+      "location": "Spain - Remote; United Kingdom - Remote; United States - Remote",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/chainguard/jobs/4732715006",
+      "postedAt": "2026-11-30T18:24:59.000Z",
+      "key": "chainguard:4732715006",
+      "company": "Chainguard",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T18:30:26.334Z"
+    },
     {
       "id": "8957633002",
       "title": "Sr. Software Engineer, Linux Kernel",
@@ -33825,22 +33839,6 @@
         "us"
       ],
       "firstSeen": "2026-11-01T02:00:27.490Z"
-    },
-    {
-      "id": "74b90c13-fe64-4bcd-9b5e-ebad6b5b4570",
-      "title": "Staff Security Engineer",
-      "location": "Remote - US",
-      "team": "Software Engineering",
-      "url": "https://jobs.ashbyhq.com/eightsleep/74b90c13-fe64-4bcd-9b5e-ebad6b5b4570",
-      "postedAt": "2026-10-31T18:24:24.826Z",
-      "key": "eightsleep:74b90c13-fe64-4bcd-9b5e-ebad6b5b4570",
-      "company": "Eight Sleep",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-10-31T18:30:23.042Z"
     },
     {
       "id": "JR2005597",
