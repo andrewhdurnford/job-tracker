@@ -1,11 +1,10 @@
 {
-  "generatedAt": "2026-11-30T21:10:22.341Z",
+  "generatedAt": "2026-11-30T21:20:20.726Z",
   "bootstrap": false,
-  "lastRunNewCount": 3,
+  "lastRunNewCount": 2,
   "newKeys": [
-    "natera:6272206004",
-    "spacex:8962668002",
-    "spacex:8946067002"
+    "checkr:8431135",
+    "finni-health:0718d2d7-b3f6-4057-a053-459962ddf523"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -14,7 +13,7 @@
   "levelCounts": {
     "intern": 95,
     "new-grad": 6,
-    "experienced": 2123
+    "experienced": 2124
   },
   "companies": [
     {
@@ -1735,7 +1734,7 @@
     {
       "name": "Finni Health",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -4695,10 +4694,10 @@
     },
     {
       "name": "SpaceX",
-      "ok": true,
+      "ok": false,
       "jobCount": 208,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Speak",
@@ -5703,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8431135",
+      "title": "Senior Machine Learning Engineer",
+      "location": "San Francisco, California, United States",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/checkr/jobs/8431135",
+      "postedAt": "2026-11-30T21:19:09.000Z",
+      "key": "checkr:8431135",
+      "company": "Checkr",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T21:20:20.726Z"
+    },
+    {
+      "id": "0718d2d7-b3f6-4057-a053-459962ddf523",
+      "title": "Full-Stack Software Developer 2",
+      "location": "US Remote",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/finni-health/0718d2d7-b3f6-4057-a053-459962ddf523",
+      "postedAt": "2026-11-30T21:16:47.876Z",
+      "key": "finni-health:0718d2d7-b3f6-4057-a053-459962ddf523",
+      "company": "Finni Health",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T21:20:20.726Z"
+    },
     {
       "id": "8962668002",
       "title": "Site Reliability Engineer (Hardware) - Memphis",
@@ -25770,22 +25801,6 @@
       "postedAt": "2026-11-09T22:56:07.263Z",
       "key": "eliseai:2c7b711e-2fd2-439f-a3da-f9ac435e900a",
       "company": "EliseAI",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-09T23:00:33.072Z"
-    },
-    {
-      "id": "8369164",
-      "title": "Senior Machine Learning Engineer",
-      "location": "San Francisco, California, United States",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/checkr/jobs/8369164",
-      "postedAt": "2026-11-09T22:53:14.000Z",
-      "key": "checkr:8369164",
-      "company": "Checkr",
       "level": "experienced",
       "term": null,
       "regions": [
