@@ -1,13 +1,11 @@
 {
-  "generatedAt": "2026-11-30T14:30:28.418Z",
+  "generatedAt": "2026-11-30T14:40:20.801Z",
   "bootstrap": false,
-  "lastRunNewCount": 5,
+  "lastRunNewCount": 3,
   "newKeys": [
-    "faire:8964441002",
-    "faire:8964438002",
-    "mirage:4c48d0d7-65be-40b9-a394-be0a8df955fa",
-    "mirage:b808758a-c5c7-45fd-b3f6-d332a63cff8a",
-    "profound:8958416002"
+    "mirage:460a7848-c833-49a9-b8dc-5c0fb8243ad9",
+    "mirage:a540a037-4306-45de-b2be-968df8ca6b8d",
+    "waymo:8386398"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -16,7 +14,7 @@
   "levelCounts": {
     "intern": 91,
     "new-grad": 6,
-    "experienced": 2037
+    "experienced": 2038
   },
   "companies": [
     {
@@ -1323,10 +1321,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -5482,7 +5480,7 @@
     {
       "name": "Waymo",
       "ok": true,
-      "jobCount": 17,
+      "jobCount": 18,
       "error": null,
       "stale": false
     },
@@ -5706,6 +5704,22 @@
   ],
   "jobs": [
     {
+      "id": "a540a037-4306-45de-b2be-968df8ca6b8d",
+      "title": "Software Engineer, AI Developer Platform ",
+      "location": "Union Square, New York City",
+      "team": "Backend",
+      "url": "https://jobs.ashbyhq.com/mirage/a540a037-4306-45de-b2be-968df8ca6b8d",
+      "postedAt": "2026-11-30T14:29:21.742Z",
+      "key": "mirage:a540a037-4306-45de-b2be-968df8ca6b8d",
+      "company": "Mirage",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T14:40:20.801Z"
+    },
+    {
       "id": "8958416002",
       "title": "Director/Senior Director, Data Engineering & Platform Technology",
       "location": "Watertown, MA",
@@ -5720,6 +5734,22 @@
         "us"
       ],
       "firstSeen": "2026-11-30T14:30:28.418Z"
+    },
+    {
+      "id": "460a7848-c833-49a9-b8dc-5c0fb8243ad9",
+      "title": "Software Engineer, Agents ",
+      "location": "Union Square, New York City",
+      "team": "Backend",
+      "url": "https://jobs.ashbyhq.com/mirage/460a7848-c833-49a9-b8dc-5c0fb8243ad9",
+      "postedAt": "2026-11-30T14:29:03.948Z",
+      "key": "mirage:460a7848-c833-49a9-b8dc-5c0fb8243ad9",
+      "company": "Mirage",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T14:40:20.801Z"
     },
     {
       "id": "8964441002",
@@ -18042,38 +18072,6 @@
       "firstSeen": "2026-11-14T21:20:19.409Z"
     },
     {
-      "id": "894f89d9-8687-462f-8040-9ac535214885",
-      "title": "Software Engineer, AI Developer Platform ",
-      "location": "Union Square, New York City",
-      "team": "Backend",
-      "url": "https://jobs.ashbyhq.com/mirage/894f89d9-8687-462f-8040-9ac535214885",
-      "postedAt": "2026-11-14T21:11:58.465Z",
-      "key": "mirage:894f89d9-8687-462f-8040-9ac535214885",
-      "company": "Mirage",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-14T21:20:19.409Z"
-    },
-    {
-      "id": "e3ea3be5-779b-4488-813b-7debc6996c45",
-      "title": "Software Engineer, Agents ",
-      "location": "Union Square, New York City",
-      "team": "Backend",
-      "url": "https://jobs.ashbyhq.com/mirage/e3ea3be5-779b-4488-813b-7debc6996c45",
-      "postedAt": "2026-11-14T21:11:39.700Z",
-      "key": "mirage:e3ea3be5-779b-4488-813b-7debc6996c45",
-      "company": "Mirage",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-14T21:20:19.409Z"
-    },
-    {
       "id": "5469291008",
       "title": "Engineering Manager, Billing Platform",
       "location": "San Francisco, CA | New York City, NY | Seattle, WA",
@@ -18748,6 +18746,22 @@
         "us"
       ],
       "firstSeen": "2026-11-13T20:00:28.494Z"
+    },
+    {
+      "id": "8386398",
+      "title": "Senior Software Engineer, Agentic Test Systems",
+      "location": "Mountain View, CA, USA",
+      "team": null,
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8386398",
+      "postedAt": "2026-11-13T19:58:08.000Z",
+      "key": "waymo:8386398",
+      "company": "Waymo",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T14:40:20.801Z"
     },
     {
       "id": "8942392002",
