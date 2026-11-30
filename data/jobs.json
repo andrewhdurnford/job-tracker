@@ -1,11 +1,8 @@
 {
-  "generatedAt": "2026-11-30T19:40:20.474Z",
+  "generatedAt": "2026-11-30T19:50:21.811Z",
   "bootstrap": false,
-  "lastRunNewCount": 2,
-  "newKeys": [
-    "1password:7b906b85-554c-4fbd-9d53-371e21aa882e",
-    "lucidmotors:5269123007"
-  ],
+  "lastRunNewCount": 0,
+  "newKeys": [],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -13,7 +10,7 @@
   "levelCounts": {
     "intern": 95,
     "new-grad": 6,
-    "experienced": 2095
+    "experienced": 2094
   },
   "companies": [
     {
@@ -354,10 +351,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 2,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -1320,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -2659,7 +2656,7 @@
       "name": "Lago",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -2743,7 +2740,7 @@
       "name": "Lingo.dev",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -2812,7 +2809,7 @@
     {
       "name": "Lucid Motors",
       "ok": true,
-      "jobCount": 20,
+      "jobCount": 19,
       "error": null,
       "stale": false
     },
@@ -2918,7 +2915,7 @@
       "name": "Material Security",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -4694,10 +4691,10 @@
     },
     {
       "name": "SpaceX",
-      "ok": true,
+      "ok": false,
       "jobCount": 184,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Speak",
@@ -25262,22 +25259,6 @@
         "us"
       ],
       "firstSeen": "2026-11-09T23:10:20.576Z"
-    },
-    {
-      "id": "5269123007",
-      "title": "Data Engineer II, Vehicle Test",
-      "location": "Newark, CA",
-      "team": null,
-      "url": "https://lucidmotors.com/careers/search/5269123007?gh_jid=5269123007",
-      "postedAt": "2026-11-09T23:04:29.000Z",
-      "key": "lucidmotors:5269123007",
-      "company": "Lucid Motors",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T19:40:20.474Z"
     },
     {
       "id": "d7dfc19d-e508-4522-91fa-e31c3b612a47",
