@@ -1,8 +1,11 @@
 {
-  "generatedAt": "2026-11-30T14:10:21.464Z",
+  "generatedAt": "2026-11-30T14:20:21.904Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 2,
+  "newKeys": [
+    "airbnb:8411254",
+    "colabsoftware:5486493008"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +13,7 @@
   "levelCounts": {
     "intern": 91,
     "new-grad": 6,
-    "experienced": 2032
+    "experienced": 2034
   },
   "companies": [
     {
@@ -114,7 +117,7 @@
     {
       "name": "Airbnb",
       "ok": true,
-      "jobCount": 8,
+      "jobCount": 9,
       "error": null,
       "stale": false
     },
@@ -792,10 +795,10 @@
     },
     {
       "name": "CaptivateIQ",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Capy",
@@ -934,7 +937,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1066,7 +1069,7 @@
     {
       "name": "CoLab",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -4621,10 +4624,10 @@
     },
     {
       "name": "Snappr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Snorkel AI",
@@ -9471,6 +9474,22 @@
       "firstSeen": "2026-11-24T22:00:32.925Z"
     },
     {
+      "id": "8411254",
+      "title": "Senior Machine Learning Engineer, Assistance Foundations",
+      "location": "United States",
+      "team": null,
+      "url": "https://careers.airbnb.com/positions/8411254?gh_jid=8411254",
+      "postedAt": "2026-11-23T20:18:00.000Z",
+      "key": "airbnb:8411254",
+      "company": "Airbnb",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T14:20:21.904Z"
+    },
+    {
       "id": "8412312",
       "title": "Senior Web Engineer, Profile & Community ",
       "location": "Remote, USA ",
@@ -13414,6 +13433,22 @@
         "us"
       ],
       "firstSeen": "2026-11-19T14:30:23.378Z"
+    },
+    {
+      "id": "5486493008",
+      "title": "Senior Full Stack Software Developer -FedRAMP",
+      "location": "US, Remote",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/colabsoftware/jobs/5486493008",
+      "postedAt": "2026-11-19T13:20:33.000Z",
+      "key": "colabsoftware:5486493008",
+      "company": "CoLab",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T14:20:21.904Z"
     },
     {
       "id": "463d8cd7-3092-44eb-b80e-8d21008e569e",
