@@ -1,18 +1,19 @@
 {
-  "generatedAt": "2026-11-30T15:20:21.299Z",
+  "generatedAt": "2026-11-30T15:30:26.290Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 2,
   "newKeys": [
-    "withclutch:8f1aa776-2c8a-4367-be4d-e25ba5e25fd9"
+    "datadog:8288916",
+    "runetech:ceada939-401c-4f58-85fc-66fe494b0a84"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
-    "intern": 91,
+    "intern": 92,
     "new-grad": 6,
-    "experienced": 2040
+    "experienced": 2039
   },
   "companies": [
     {
@@ -1299,7 +1300,7 @@
     {
       "name": "Datadog",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -1319,10 +1320,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -2063,7 +2064,7 @@
       "name": "Grammarly",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -2089,10 +2090,10 @@
     },
     {
       "name": "Gridware",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Groww",
@@ -2224,7 +2225,7 @@
       "name": "Hilbert",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -4281,7 +4282,7 @@
     {
       "name": "Rune Technologies",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -4434,10 +4435,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": false,
-      "jobCount": 3,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "ok": true,
+      "jobCount": 1,
+      "error": null,
+      "stale": false
     },
     {
       "name": "Sesame",
@@ -5701,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "ceada939-401c-4f58-85fc-66fe494b0a84",
+      "title": "Front End Engineer",
+      "location": "Rosslyn, VA",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/runetech/ceada939-401c-4f58-85fc-66fe494b0a84",
+      "postedAt": "2026-11-30T15:25:10.844Z",
+      "key": "runetech:ceada939-401c-4f58-85fc-66fe494b0a84",
+      "company": "Rune Technologies",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T15:30:26.290Z"
+    },
+    {
+      "id": "8288916",
+      "title": "Research Science Intern (PhD)",
+      "location": "New York, New York, USA",
+      "team": null,
+      "url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916",
+      "postedAt": "2026-11-30T15:23:01.000Z",
+      "key": "datadog:8288916",
+      "company": "Datadog",
+      "level": "intern",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T15:30:26.290Z"
+    },
     {
       "id": "8f1aa776-2c8a-4367-be4d-e25ba5e25fd9",
       "title": "Senior Forward Deployed Engineer",
@@ -19130,22 +19163,6 @@
         "us"
       ],
       "firstSeen": "2026-11-13T16:40:18.718Z"
-    },
-    {
-      "id": "JR116129",
-      "title": "Senior Manager, Software Engineering",
-      "location": "US Remote",
-      "team": null,
-      "url": "https://servicetitan.wd1.myworkdayjobs.com/en-US/ServiceTitan/job/US-Remote/Senior-Manager--Software-Engineering_JR116129",
-      "postedAt": "2026-11-13T16:30:27.338Z",
-      "key": "ServiceTitan:JR116129",
-      "company": "ServiceTitan",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-13T16:30:23.444Z"
     },
     {
       "id": "b23d83e3-add8-48ea-b16e-65a956d1192c",
@@ -37884,22 +37901,6 @@
         "us"
       ],
       "firstSeen": "2026-11-10T19:30:28.633Z"
-    },
-    {
-      "id": "JR115243",
-      "title": "Senior Director, Software Engineering",
-      "location": "US Remote",
-      "team": null,
-      "url": "https://servicetitan.wd1.myworkdayjobs.com/en-US/ServiceTitan/job/US-Remote/Senior-Director--Software-Engineering_JR115243",
-      "postedAt": "2026-10-30T19:20:26.025Z",
-      "key": "ServiceTitan:JR115243",
-      "company": "ServiceTitan",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-10-30T19:20:22.430Z"
     },
     {
       "id": "JR2014856",
