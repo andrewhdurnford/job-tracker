@@ -1,10 +1,13 @@
 {
-  "generatedAt": "2026-11-30T14:20:21.904Z",
+  "generatedAt": "2026-11-30T14:30:28.418Z",
   "bootstrap": false,
-  "lastRunNewCount": 2,
+  "lastRunNewCount": 5,
   "newKeys": [
-    "airbnb:8411254",
-    "colabsoftware:5486493008"
+    "faire:8964441002",
+    "faire:8964438002",
+    "mirage:4c48d0d7-65be-40b9-a394-be0a8df955fa",
+    "mirage:b808758a-c5c7-45fd-b3f6-d332a63cff8a",
+    "profound:8958416002"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -13,7 +16,7 @@
   "levelCounts": {
     "intern": 91,
     "new-grad": 6,
-    "experienced": 2034
+    "experienced": 2037
   },
   "companies": [
     {
@@ -795,10 +798,10 @@
     },
     {
       "name": "CaptivateIQ",
-      "ok": false,
+      "ok": true,
       "jobCount": 1,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Capy",
@@ -1671,7 +1674,7 @@
     {
       "name": "Faire",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 5,
       "error": null,
       "stale": false
     },
@@ -3904,7 +3907,7 @@
     {
       "name": "Profound",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -4624,10 +4627,10 @@
     },
     {
       "name": "Snappr",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Snorkel AI",
@@ -5702,6 +5705,86 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8958416002",
+      "title": "Director/Senior Director, Data Engineering & Platform Technology",
+      "location": "Watertown, MA",
+      "team": null,
+      "url": "https://www.profoundtx.com/jobs?gh_jid=8958416002&gh_jid=8958416002",
+      "postedAt": "2026-11-30T14:29:18.000Z",
+      "key": "profound:8958416002",
+      "company": "Profound",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T14:30:28.418Z"
+    },
+    {
+      "id": "8964441002",
+      "title": "Staff Software Engineer - Product Security",
+      "location": "San Francisco, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/faire/jobs/8964441002?gh_jid=8964441002",
+      "postedAt": "2026-11-30T14:28:59.000Z",
+      "key": "faire:8964441002",
+      "company": "Faire",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T14:30:28.418Z"
+    },
+    {
+      "id": "8964438002",
+      "title": "Staff Software Engineer - Product Security",
+      "location": "Toronto, ON",
+      "team": null,
+      "url": "https://boards.greenhouse.io/faire/jobs/8964438002?gh_jid=8964438002",
+      "postedAt": "2026-11-30T14:28:57.000Z",
+      "key": "faire:8964438002",
+      "company": "Faire",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-11-30T14:30:28.418Z"
+    },
+    {
+      "id": "b808758a-c5c7-45fd-b3f6-d332a63cff8a",
+      "title": "Software Engineer, iOS",
+      "location": "Union Square, New York City",
+      "team": "iOS ",
+      "url": "https://jobs.ashbyhq.com/mirage/b808758a-c5c7-45fd-b3f6-d332a63cff8a",
+      "postedAt": "2026-11-30T14:27:06.702Z",
+      "key": "mirage:b808758a-c5c7-45fd-b3f6-d332a63cff8a",
+      "company": "Mirage",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T14:30:28.418Z"
+    },
+    {
+      "id": "4c48d0d7-65be-40b9-a394-be0a8df955fa",
+      "title": "Software Engineer, Backend ",
+      "location": "Union Square, New York City",
+      "team": "Backend",
+      "url": "https://jobs.ashbyhq.com/mirage/4c48d0d7-65be-40b9-a394-be0a8df955fa",
+      "postedAt": "2026-11-30T14:25:55.961Z",
+      "key": "mirage:4c48d0d7-65be-40b9-a394-be0a8df955fa",
+      "company": "Mirage",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T14:30:28.418Z"
+    },
     {
       "id": "b1026ed1-1134-48cc-a8ad-780241ca7651",
       "title": "Sr. Data Center Network Development Engineer",
@@ -17950,38 +18033,6 @@
       "url": "https://jobs.ashbyhq.com/mirage/e1da4a65-5b18-4a9b-873e-5b261a350104",
       "postedAt": "2026-11-14T21:13:41.615Z",
       "key": "mirage:e1da4a65-5b18-4a9b-873e-5b261a350104",
-      "company": "Mirage",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-14T21:20:19.409Z"
-    },
-    {
-      "id": "d9805fdf-950e-45ec-b9be-be18f1cb6b5e",
-      "title": "Software Engineer, iOS",
-      "location": "Union Square, New York City",
-      "team": "iOS ",
-      "url": "https://jobs.ashbyhq.com/mirage/d9805fdf-950e-45ec-b9be-be18f1cb6b5e",
-      "postedAt": "2026-11-14T21:12:47.441Z",
-      "key": "mirage:d9805fdf-950e-45ec-b9be-be18f1cb6b5e",
-      "company": "Mirage",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-14T21:20:19.409Z"
-    },
-    {
-      "id": "5de29162-c5ca-41ad-b8fa-e4bfa8a2b145",
-      "title": "Software Engineer, Backend ",
-      "location": "Union Square, New York City",
-      "team": "Backend",
-      "url": "https://jobs.ashbyhq.com/mirage/5de29162-c5ca-41ad-b8fa-e4bfa8a2b145",
-      "postedAt": "2026-11-14T21:12:14.797Z",
-      "key": "mirage:5de29162-c5ca-41ad-b8fa-e4bfa8a2b145",
       "company": "Mirage",
       "level": "experienced",
       "term": null,
