@@ -1,16 +1,20 @@
 {
-  "generatedAt": "2026-11-30T23:10:19.515Z",
+  "generatedAt": "2026-11-30T23:20:19.609Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 3,
+  "newKeys": [
+    "spacex:8955937002",
+    "spacex:8946348002",
+    "spacex:8946470002"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
-    "intern": 96,
+    "intern": 95,
     "new-grad": 6,
-    "experienced": 2159
+    "experienced": 2162
   },
   "companies": [
     {
@@ -1317,10 +1321,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -4125,7 +4129,7 @@
     {
       "name": "REGENT",
       "ok": true,
-      "jobCount": 8,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -4691,10 +4695,10 @@
     },
     {
       "name": "SpaceX",
-      "ok": false,
-      "jobCount": 238,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "ok": true,
+      "jobCount": 241,
+      "error": null,
+      "stale": false
     },
     {
       "name": "Speak",
@@ -5699,6 +5703,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8955937002",
+      "title": "Mobile Android Engineer",
+      "location": "New York City, NY",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8955937002?gh_jid=8955937002",
+      "postedAt": "2026-11-30T23:09:10.000Z",
+      "key": "spacex:8955937002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T23:20:19.609Z"
+    },
+    {
+      "id": "8946348002",
+      "title": "Mobile Android Engineer",
+      "location": "Palo Alto, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946348002?gh_jid=8946348002",
+      "postedAt": "2026-11-30T23:09:09.000Z",
+      "key": "spacex:8946348002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T23:20:19.609Z"
+    },
     {
       "id": "7d78cf68-6480-47bb-9f88-bd0968cb5581",
       "title": "Software Engineer, Platform",
@@ -8129,6 +8165,22 @@
         "us"
       ],
       "firstSeen": "2026-11-30T05:10:22.104Z"
+    },
+    {
+      "id": "8946470002",
+      "title": "Solutions Strategy & Operations Manager, Forward Deployed Engineering",
+      "location": "San Francisco, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946470002?gh_jid=8946470002",
+      "postedAt": "2026-11-30T04:59:06.000Z",
+      "key": "spacex:8946470002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T23:20:19.609Z"
     },
     {
       "id": "8946158002",
@@ -26002,28 +26054,6 @@
         "us"
       ],
       "firstSeen": "2026-11-10T02:50:19.895Z"
-    },
-    {
-      "id": "9370adbc-f344-4aeb-a99d-65acaac87894",
-      "title": "Systems Engineering Intern - Safety Analysis (Summer)",
-      "location": "North Kingstown, Rhode Island, USA",
-      "team": "Systems",
-      "url": "https://jobs.ashbyhq.com/REGENT/9370adbc-f344-4aeb-a99d-65acaac87894",
-      "postedAt": "2026-11-10T02:32:33.137Z",
-      "key": "regent:9370adbc-f344-4aeb-a99d-65acaac87894",
-      "company": "REGENT",
-      "level": "intern",
-      "term": {
-        "label": "Summer",
-        "seasons": [
-          "summer"
-        ],
-        "year": null
-      },
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-10T02:40:19.887Z"
     },
     {
       "id": "3d52867d-d340-4f45-8b35-9533ee456db8",
