@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-30T18:50:19.642Z",
+  "generatedAt": "2026-11-30T19:00:30.730Z",
   "bootstrap": false,
   "lastRunNewCount": 5,
   "newKeys": [
-    "mercury:6248613004",
-    "spacex:8946093002",
-    "spacex:8946095002",
-    "spacex:8946097002",
-    "spacex:8946346002"
+    "inngest:37d1d560-465b-40eb-8add-493894ab268d",
+    "spacex:8957294002",
+    "spacex:8957298002",
+    "spacex:8946209002",
+    "spacex:8957296002"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -16,7 +16,7 @@
   "levelCounts": {
     "intern": 95,
     "new-grad": 6,
-    "experienced": 2075
+    "experienced": 2080
   },
   "companies": [
     {
@@ -357,10 +357,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 2,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -2416,7 +2416,7 @@
     {
       "name": "Inngest",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -4698,7 +4698,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 171,
+      "jobCount": 175,
       "error": null,
       "stale": false
     },
@@ -4732,10 +4732,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Spruce Systems",
@@ -5705,6 +5705,86 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8957298002",
+      "title": "Sr. Network Security Engineer",
+      "location": "Washington, DC",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8957298002?gh_jid=8957298002",
+      "postedAt": "2026-11-30T18:55:09.000Z",
+      "key": "spacex:8957298002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T19:00:30.730Z"
+    },
+    {
+      "id": "8957296002",
+      "title": "Sr. Network Security Engineer",
+      "location": "Palo Alto, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8957296002?gh_jid=8957296002",
+      "postedAt": "2026-11-30T18:55:08.000Z",
+      "key": "spacex:8957296002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T19:00:30.730Z"
+    },
+    {
+      "id": "8957294002",
+      "title": "Sr. Network Security Engineer",
+      "location": "New York City, NY",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8957294002?gh_jid=8957294002",
+      "postedAt": "2026-11-30T18:55:06.000Z",
+      "key": "spacex:8957294002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T19:00:30.730Z"
+    },
+    {
+      "id": "8946209002",
+      "title": "Sr. Network Security Engineer",
+      "location": "Austin, TX",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946209002?gh_jid=8946209002",
+      "postedAt": "2026-11-30T18:55:05.000Z",
+      "key": "spacex:8946209002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T19:00:30.730Z"
+    },
+    {
+      "id": "37d1d560-465b-40eb-8add-493894ab268d",
+      "title": "Systems Engineer - Distributed Systems (Golang)",
+      "location": "US/San Francisco (+1 more)",
+      "team": "Distributed Systems",
+      "url": "https://jobs.ashbyhq.com/inngest/37d1d560-465b-40eb-8add-493894ab268d",
+      "postedAt": "2026-11-30T18:54:19.028Z",
+      "key": "inngest:37d1d560-465b-40eb-8add-493894ab268d",
+      "company": "Inngest",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T19:00:30.730Z"
+    },
     {
       "id": "8946093002",
       "title": "Sr. Software Engineer, Ads Product ",
