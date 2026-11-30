@@ -1,19 +1,9 @@
 {
-  "generatedAt": "2026-11-30T21:40:23.554Z",
+  "generatedAt": "2026-11-30T21:50:19.584Z",
   "bootstrap": false,
-  "lastRunNewCount": 11,
+  "lastRunNewCount": 1,
   "newKeys": [
-    "spacex:8946304002",
-    "spacex:8946179002",
-    "spacex:8955951002",
-    "spacex:8955949002",
-    "spacex:8946181002",
-    "spacex:8955942002",
-    "spacex:8955941002",
-    "spacex:8946026002",
-    "spacex:8955945002",
-    "spacex:8955943002",
-    "spotify:e06c4730-59e6-42d0-997c-1c51d863d33b"
+    "sofi:8197871003"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -22,7 +12,7 @@
   "levelCounts": {
     "intern": 96,
     "new-grad": 6,
-    "experienced": 2141
+    "experienced": 2142
   },
   "companies": [
     {
@@ -1329,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -2668,7 +2658,7 @@
       "name": "Lago",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -2752,7 +2742,7 @@
       "name": "Lingo.dev",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -2927,7 +2917,7 @@
       "name": "Material Security",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -4669,7 +4659,7 @@
     {
       "name": "SoFi",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -4703,10 +4693,10 @@
     },
     {
       "name": "SpaceX",
-      "ok": true,
+      "ok": false,
       "jobCount": 224,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Speak",
@@ -8285,6 +8275,22 @@
         "us"
       ],
       "firstSeen": "2026-11-26T20:30:24.006Z"
+    },
+    {
+      "id": "8197871003",
+      "title": "Data Scientist",
+      "location": "Cottonwood Heights, Utah, Jacksonville - FL",
+      "team": null,
+      "url": "https://sofi.com/careers/job/8197871003?gh_jid=8197871003",
+      "postedAt": "2026-11-26T19:27:51.000Z",
+      "key": "sofi:8197871003",
+      "company": "SoFi",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T21:50:19.584Z"
     },
     {
       "id": "5306687007",
