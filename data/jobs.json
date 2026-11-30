@@ -1,11 +1,10 @@
 {
-  "generatedAt": "2026-11-30T19:30:25.101Z",
+  "generatedAt": "2026-11-30T19:40:20.474Z",
   "bootstrap": false,
-  "lastRunNewCount": 3,
+  "lastRunNewCount": 2,
   "newKeys": [
-    "pinterest:8386360",
-    "spacex:8946220002",
-    "spacex:8946087002"
+    "1password:7b906b85-554c-4fbd-9d53-371e21aa882e",
+    "lucidmotors:5269123007"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -14,13 +13,13 @@
   "levelCounts": {
     "intern": 95,
     "new-grad": 6,
-    "experienced": 2093
+    "experienced": 2095
   },
   "companies": [
     {
       "name": "1Password",
       "ok": true,
-      "jobCount": 7,
+      "jobCount": 8,
       "error": null,
       "stale": false
     },
@@ -355,10 +354,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": false,
+      "ok": true,
       "jobCount": 2,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Arini",
@@ -2813,7 +2812,7 @@
     {
       "name": "Lucid Motors",
       "ok": true,
-      "jobCount": 19,
+      "jobCount": 20,
       "error": null,
       "stale": false
     },
@@ -5682,10 +5681,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5703,6 +5702,23 @@
     }
   ],
   "jobs": [
+    {
+      "id": "7b906b85-554c-4fbd-9d53-371e21aa882e",
+      "title": "Security Engineer, Threat Intelligence",
+      "location": "Remote (United States | Canada)",
+      "team": "Security",
+      "url": "https://jobs.ashbyhq.com/1password/7b906b85-554c-4fbd-9d53-371e21aa882e",
+      "postedAt": "2026-11-30T19:32:18.937Z",
+      "key": "1password:7b906b85-554c-4fbd-9d53-371e21aa882e",
+      "company": "1Password",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us",
+        "canada"
+      ],
+      "firstSeen": "2026-11-30T19:40:20.474Z"
+    },
     {
       "id": "8946220002",
       "title": "Sr. IT Data Engineer",
@@ -5801,7 +5817,7 @@
     },
     {
       "id": "8412794",
-      "title": "Senior Scientist, Ads Systems",
+      "title": "Senior Data Scientist, Ads Systems",
       "location": "San Mateo, CA, United States",
       "team": null,
       "url": "https://careers.roblox.com/jobs/8412794?gh_jid=8412794",
@@ -25246,6 +25262,22 @@
         "us"
       ],
       "firstSeen": "2026-11-09T23:10:20.576Z"
+    },
+    {
+      "id": "5269123007",
+      "title": "Data Engineer II, Vehicle Test",
+      "location": "Newark, CA",
+      "team": null,
+      "url": "https://lucidmotors.com/careers/search/5269123007?gh_jid=5269123007",
+      "postedAt": "2026-11-09T23:04:29.000Z",
+      "key": "lucidmotors:5269123007",
+      "company": "Lucid Motors",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T19:40:20.474Z"
     },
     {
       "id": "d7dfc19d-e508-4522-91fa-e31c3b612a47",
