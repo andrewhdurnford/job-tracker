@@ -1,10 +1,8 @@
 {
-  "generatedAt": "2026-11-30T13:30:25.647Z",
+  "generatedAt": "2026-11-30T13:40:21.592Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
-  "newKeys": [
-    "cerebras:b1026ed1-1134-48cc-a8ad-780241ca7651"
-  ],
+  "lastRunNewCount": 0,
+  "newKeys": [],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -5680,10 +5678,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
