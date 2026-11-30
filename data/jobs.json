@@ -1,9 +1,11 @@
 {
-  "generatedAt": "2026-11-30T05:50:21.175Z",
+  "generatedAt": "2026-11-30T06:00:30.860Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 3,
   "newKeys": [
-    "databricks:8811715002"
+    "perplexity:a095d600-f2a8-456b-bfc5-a6767be0a90b",
+    "perplexity:db7270c8-3eeb-45aa-b759-b65b9638c4a0",
+    "perplexity:ec527647-fa98-4a40-bd7b-531daceab188"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +14,7 @@
   "levelCounts": {
     "intern": 91,
     "new-grad": 6,
-    "experienced": 2032
+    "experienced": 2033
   },
   "companies": [
     {
@@ -3225,7 +3227,7 @@
       "name": "NanoNets",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -3672,7 +3674,7 @@
     {
       "name": "Perplexity",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -3888,10 +3890,10 @@
     },
     {
       "name": "Procore",
-      "ok": false,
+      "ok": true,
       "jobCount": 12,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Prodigal",
@@ -5680,10 +5682,10 @@
     },
     {
       "name": "Zoom",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Zscaler",
@@ -5701,6 +5703,54 @@
     }
   ],
   "jobs": [
+    {
+      "id": "ec527647-fa98-4a40-bd7b-531daceab188",
+      "title": "Member of Technical Staff (Software Engineer, Training Infrastructure)",
+      "location": "San Francisco",
+      "team": "AI Research & Systems",
+      "url": "https://jobs.ashbyhq.com/Perplexity/ec527647-fa98-4a40-bd7b-531daceab188",
+      "postedAt": "2026-11-30T05:52:37.011Z",
+      "key": "perplexity:ec527647-fa98-4a40-bd7b-531daceab188",
+      "company": "Perplexity",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T06:00:30.860Z"
+    },
+    {
+      "id": "db7270c8-3eeb-45aa-b759-b65b9638c4a0",
+      "title": "Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives)",
+      "location": "San Francisco (+1 more)",
+      "team": "AI Research & Systems",
+      "url": "https://jobs.ashbyhq.com/Perplexity/db7270c8-3eeb-45aa-b759-b65b9638c4a0",
+      "postedAt": "2026-11-30T05:52:36.333Z",
+      "key": "perplexity:db7270c8-3eeb-45aa-b759-b65b9638c4a0",
+      "company": "Perplexity",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T06:00:30.860Z"
+    },
+    {
+      "id": "a095d600-f2a8-456b-bfc5-a6767be0a90b",
+      "title": "Member of Technical Staff (AI Software Engineer, Agent Engine)",
+      "location": "San Francisco",
+      "team": "AI Research & Systems",
+      "url": "https://jobs.ashbyhq.com/Perplexity/a095d600-f2a8-456b-bfc5-a6767be0a90b",
+      "postedAt": "2026-11-30T05:51:33.472Z",
+      "key": "perplexity:a095d600-f2a8-456b-bfc5-a6767be0a90b",
+      "company": "Perplexity",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T06:00:30.860Z"
+    },
     {
       "id": "8811715002",
       "title": "Senior Staff Security Assurance Engineer - Public Sector",
@@ -17813,22 +17863,6 @@
       "firstSeen": "2026-11-15T03:00:31.285Z"
     },
     {
-      "id": "10a51134-6741-40ec-8cca-a8ac1534673b",
-      "title": "Member of Technical Staff (AI Software Engineer, Agent Engine)",
-      "location": "San Francisco",
-      "team": "AI Research & Systems",
-      "url": "https://jobs.ashbyhq.com/Perplexity/10a51134-6741-40ec-8cca-a8ac1534673b",
-      "postedAt": "2026-11-15T01:03:15.716Z",
-      "key": "perplexity:10a51134-6741-40ec-8cca-a8ac1534673b",
-      "company": "Perplexity",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-15T01:10:18.260Z"
-    },
-    {
       "id": "JR2029799",
       "title": "Senior System Software Engineer, NPI Data Center Diagnostics",
       "location": "US, CA, Santa Clara",
@@ -25552,22 +25586,6 @@
         "us"
       ],
       "firstSeen": "2026-11-08T02:40:20.153Z"
-    },
-    {
-      "id": "1056951e-8a42-4330-b72c-90162b3cd1c9",
-      "title": "Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives)",
-      "location": "San Francisco (+1 more)",
-      "team": "AI Research & Systems",
-      "url": "https://jobs.ashbyhq.com/Perplexity/1056951e-8a42-4330-b72c-90162b3cd1c9",
-      "postedAt": "2026-11-07T20:08:31.168Z",
-      "key": "perplexity:1056951e-8a42-4330-b72c-90162b3cd1c9",
-      "company": "Perplexity",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-07T20:10:19.254Z"
     },
     {
       "id": "JR2027872",
