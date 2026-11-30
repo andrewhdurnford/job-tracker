@@ -1,9 +1,15 @@
 {
-  "generatedAt": "2026-11-30T22:50:20.030Z",
+  "generatedAt": "2026-11-30T23:00:27.944Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 7,
   "newKeys": [
-    "stripe:8317310"
+    "billcom:6268246004",
+    "glimpse:6ce4b597-f929-47ba-9706-bbd96a6b91bc",
+    "numeral:7d78cf68-6480-47bb-9f88-bd0968cb5581",
+    "spacex:8955932002",
+    "spacex:8946350002",
+    "spacex:8946298002",
+    "spacex:8962647002"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +18,7 @@
   "levelCounts": {
     "intern": 96,
     "new-grad": 6,
-    "experienced": 2152
+    "experienced": 2159
   },
   "companies": [
     {
@@ -564,7 +570,7 @@
     {
       "name": "Bill.com",
       "ok": true,
-      "jobCount": 7,
+      "jobCount": 8,
       "error": null,
       "stale": false
     },
@@ -1319,10 +1325,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -1992,7 +1998,7 @@
     {
       "name": "Glimpse",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -3406,7 +3412,7 @@
     {
       "name": "Numeral",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -4693,10 +4699,10 @@
     },
     {
       "name": "SpaceX",
-      "ok": false,
-      "jobCount": 234,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "ok": true,
+      "jobCount": 238,
+      "error": null,
+      "stale": false
     },
     {
       "name": "Speak",
@@ -5701,6 +5707,118 @@
     }
   ],
   "jobs": [
+    {
+      "id": "7d78cf68-6480-47bb-9f88-bd0968cb5581",
+      "title": "Software Engineer, Platform",
+      "location": "San Francisco (HQ) (+2 more)",
+      "team": "Engineering & Product",
+      "url": "https://jobs.ashbyhq.com/numeral/7d78cf68-6480-47bb-9f88-bd0968cb5581",
+      "postedAt": "2026-11-30T22:59:35.936Z",
+      "key": "numeral:7d78cf68-6480-47bb-9f88-bd0968cb5581",
+      "company": "Numeral",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T23:00:27.944Z"
+    },
+    {
+      "id": "8955932002",
+      "title": "Mobile iOS Engineer",
+      "location": "New York City, NY",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8955932002?gh_jid=8955932002",
+      "postedAt": "2026-11-30T22:59:22.000Z",
+      "key": "spacex:8955932002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T23:00:27.944Z"
+    },
+    {
+      "id": "8946350002",
+      "title": "Mobile iOS Engineer",
+      "location": "Palo Alto, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946350002?gh_jid=8946350002",
+      "postedAt": "2026-11-30T22:59:21.000Z",
+      "key": "spacex:8946350002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T23:00:27.944Z"
+    },
+    {
+      "id": "6ce4b597-f929-47ba-9706-bbd96a6b91bc",
+      "title": "Founding Infrastructure Engineer",
+      "location": "NYC HQ",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/glimpse/6ce4b597-f929-47ba-9706-bbd96a6b91bc",
+      "postedAt": "2026-11-30T22:57:05.027Z",
+      "key": "glimpse:6ce4b597-f929-47ba-9706-bbd96a6b91bc",
+      "company": "Glimpse",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T23:00:27.944Z"
+    },
+    {
+      "id": "6268246004",
+      "title": "Staff Engineer, BE - AI Rewards",
+      "location": "United States",
+      "team": null,
+      "url": "https://www.bill.com/job?6268246004&gh_jid=6268246004",
+      "postedAt": "2026-11-30T22:55:15.000Z",
+      "key": "billcom:6268246004",
+      "company": "Bill.com",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T23:00:27.944Z"
+    },
+    {
+      "id": "8946298002",
+      "title": "Model Engineer, RL Training Framework",
+      "location": "Palo Alto, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946298002?gh_jid=8946298002",
+      "postedAt": "2026-11-30T22:53:01.000Z",
+      "key": "spacex:8946298002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T23:00:27.944Z"
+    },
+    {
+      "id": "8962647002",
+      "title": "Operation & Maintenance Engineer (Power Plant) - Memphis",
+      "location": "Memphis, TN",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8962647002?gh_jid=8962647002",
+      "postedAt": "2026-11-30T22:42:16.000Z",
+      "key": "spacex:8962647002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T23:00:27.944Z"
+    },
     {
       "id": "8966181002",
       "title": "Infrastructure Engineer (Starlink)",
