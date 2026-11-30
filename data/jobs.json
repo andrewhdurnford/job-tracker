@@ -1,12 +1,8 @@
 {
-  "generatedAt": "2026-11-30T06:00:30.860Z",
+  "generatedAt": "2026-11-30T06:10:19.445Z",
   "bootstrap": false,
-  "lastRunNewCount": 3,
-  "newKeys": [
-    "perplexity:a095d600-f2a8-456b-bfc5-a6767be0a90b",
-    "perplexity:db7270c8-3eeb-45aa-b759-b65b9638c4a0",
-    "perplexity:ec527647-fa98-4a40-bd7b-531daceab188"
-  ],
+  "lastRunNewCount": 0,
+  "newKeys": [],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -3227,7 +3223,7 @@
       "name": "NanoNets",
       "ok": false,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -3890,10 +3886,10 @@
     },
     {
       "name": "Procore",
-      "ok": true,
+      "ok": false,
       "jobCount": 12,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Prodigal",
@@ -5682,10 +5678,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
