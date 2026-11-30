@@ -1,19 +1,20 @@
 {
-  "generatedAt": "2026-11-30T18:00:30.451Z",
+  "generatedAt": "2026-11-30T18:10:30.285Z",
   "bootstrap": false,
-  "lastRunNewCount": 2,
+  "lastRunNewCount": 3,
   "newKeys": [
-    "openai:9fcaf9a3-0a2b-4b3a-aa67-bf0761e59479",
-    "thetradedesk:5311354007"
+    "carvana:8430225",
+    "pinterest:8274387",
+    "waymo:8418200"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
-    "intern": 93,
+    "intern": 94,
     "new-grad": 6,
-    "experienced": 2056
+    "experienced": 2058
   },
   "companies": [
     {
@@ -845,7 +846,7 @@
     {
       "name": "Carvana",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -3757,7 +3758,7 @@
     {
       "name": "Pinterest",
       "ok": true,
-      "jobCount": 10,
+      "jobCount": 11,
       "error": null,
       "stale": false
     },
@@ -4435,10 +4436,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 2,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -4694,10 +4695,10 @@
     },
     {
       "name": "SpaceX",
-      "ok": false,
+      "ok": true,
       "jobCount": 157,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Speak",
@@ -5479,7 +5480,7 @@
     {
       "name": "Waymo",
       "ok": true,
-      "jobCount": 19,
+      "jobCount": 20,
       "error": null,
       "stale": false
     },
@@ -5681,10 +5682,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5702,6 +5703,60 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8274387",
+      "title": "Staff Software Engineer, Ads Formats ",
+      "location": "San Francisco, CA, US; Palo Alto, CA, US",
+      "team": null,
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8274387",
+      "postedAt": "2026-11-30T18:09:45.000Z",
+      "key": "pinterest:8274387",
+      "company": "Pinterest",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T18:10:30.285Z"
+    },
+    {
+      "id": "8430225",
+      "title": "Senior Data Engineer",
+      "location": "Tempe, AZ",
+      "team": null,
+      "url": "https://www.carvana.com/careers/apply?gh_jid=8430225",
+      "postedAt": "2026-11-30T18:07:44.000Z",
+      "key": "carvana:8430225",
+      "company": "Carvana",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T18:10:30.285Z"
+    },
+    {
+      "id": "8418200",
+      "title": "2027 Summer Intern, PhD, Research, Multimodal LLM",
+      "location": "Mountain View, CA, USA",
+      "team": null,
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8418200",
+      "postedAt": "2026-11-30T18:04:33.000Z",
+      "key": "waymo:8418200",
+      "company": "Waymo",
+      "level": "intern",
+      "term": {
+        "label": "Summer 2027",
+        "seasons": [
+          "summer"
+        ],
+        "year": 2027
+      },
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T18:10:30.285Z"
+    },
     {
       "id": "9fcaf9a3-0a2b-4b3a-aa67-bf0761e59479",
       "title": "Software Engineer, Businesses on ChatGPT",
