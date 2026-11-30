@@ -1,18 +1,22 @@
 {
-  "generatedAt": "2026-11-30T17:30:28.884Z",
+  "generatedAt": "2026-11-30T17:40:20.460Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 5,
   "newKeys": [
-    "suno:eae5f80f-da2e-4f51-b07e-bfa3c6d816aa"
+    "blacksmith:0536033c-4e6a-4aa5-8418-d412a4ae6374",
+    "redis:7d601cb6-4a3d-4d36-ac44-5d0ef8e88e8a",
+    "spacex:8946156002",
+    "spacex:8950883002",
+    "waymo:8407414"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
-    "intern": 92,
+    "intern": 93,
     "new-grad": 6,
-    "experienced": 2048
+    "experienced": 2051
   },
   "companies": [
     {
@@ -585,7 +589,7 @@
     {
       "name": "Blacksmith",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -3091,7 +3095,7 @@
     {
       "name": "Mixpanel",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -4113,7 +4117,7 @@
     {
       "name": "Redis",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -4694,7 +4698,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 155,
+      "jobCount": 157,
       "error": null,
       "stale": false
     },
@@ -5478,7 +5482,7 @@
     {
       "name": "Waymo",
       "ok": true,
-      "jobCount": 18,
+      "jobCount": 19,
       "error": null,
       "stale": false
     },
@@ -5582,10 +5586,10 @@
     },
     {
       "name": "xAI",
-      "ok": true,
+      "ok": false,
       "jobCount": 20,
-      "error": null,
-      "stale": false
+      "error": "HTTP 404 Not Found",
+      "stale": true
     },
     {
       "name": "Xendit",
@@ -5701,6 +5705,86 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8407414",
+      "title": "Senior Research Scientist, Foundation Models Recipes",
+      "location": "Mountain View, CA, US; San Francisco, CA, US; Kirkland, WA, US",
+      "team": null,
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8407414",
+      "postedAt": "2026-11-30T17:37:08.000Z",
+      "key": "waymo:8407414",
+      "company": "Waymo",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T17:40:20.460Z"
+    },
+    {
+      "id": "7d601cb6-4a3d-4d36-ac44-5d0ef8e88e8a",
+      "title": "Platform Engineer (Vancouver) ",
+      "location": "Canada",
+      "team": "Cloud",
+      "url": "https://jobs.ashbyhq.com/Redis/7d601cb6-4a3d-4d36-ac44-5d0ef8e88e8a",
+      "postedAt": "2026-11-30T17:35:17.605Z",
+      "key": "redis:7d601cb6-4a3d-4d36-ac44-5d0ef8e88e8a",
+      "company": "Redis",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-11-30T17:40:20.460Z"
+    },
+    {
+      "id": "8950883002",
+      "title": "Regional Director, Forward Deployed Engineering",
+      "location": "New York City, NY",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8950883002?gh_jid=8950883002",
+      "postedAt": "2026-11-30T17:31:31.000Z",
+      "key": "spacex:8950883002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T17:40:20.460Z"
+    },
+    {
+      "id": "8946156002",
+      "title": "Regional Director, Forward Deployed Engineering",
+      "location": "San Francisco, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946156002?gh_jid=8946156002",
+      "postedAt": "2026-11-30T17:31:29.000Z",
+      "key": "spacex:8946156002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T17:40:20.460Z"
+    },
+    {
+      "id": "0536033c-4e6a-4aa5-8418-d412a4ae6374",
+      "title": "Software Engineering Intern",
+      "location": "New York City",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/Blacksmith/0536033c-4e6a-4aa5-8418-d412a4ae6374",
+      "postedAt": "2026-11-30T17:30:18.328Z",
+      "key": "blacksmith:0536033c-4e6a-4aa5-8418-d412a4ae6374",
+      "company": "Blacksmith",
+      "level": "intern",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T17:40:20.460Z"
+    },
     {
       "id": "eae5f80f-da2e-4f51-b07e-bfa3c6d816aa",
       "title": "Engineering Manager, Artists & Creators",
@@ -26189,22 +26273,6 @@
       "postedAt": "2026-11-06T23:17:56.000Z",
       "key": "cresta:5476118008",
       "company": "Cresta",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-06T23:20:18.982Z"
-    },
-    {
-      "id": "8357913",
-      "title": "Security Engineer",
-      "location": "San Francisco",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/mixpanel/jobs/8357913",
-      "postedAt": "2026-11-06T23:13:33.000Z",
-      "key": "mixpanel:8357913",
-      "company": "Mixpanel",
       "level": "experienced",
       "term": null,
       "regions": [
