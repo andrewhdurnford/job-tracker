@@ -1,8 +1,20 @@
 {
-  "generatedAt": "2026-11-30T19:10:20.957Z",
+  "generatedAt": "2026-11-30T19:20:20.484Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 11,
+  "newKeys": [
+    "fivetran:8214660003",
+    "fivetran:8208924003",
+    "nuro:8430558",
+    "roblox:8412794",
+    "spacex:8946112002",
+    "spacex:8946110002",
+    "spacex:8946085002",
+    "spacex:8956011002",
+    "spacex:8946352002",
+    "spacex:8959327002",
+    "spacex:8946354002"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +22,7 @@
   "levelCounts": {
     "intern": 95,
     "new-grad": 6,
-    "experienced": 2080
+    "experienced": 2091
   },
   "companies": [
     {
@@ -1317,10 +1329,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -1787,7 +1799,7 @@
     {
       "name": "Fivetran",
       "ok": true,
-      "jobCount": 5,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -3411,7 +3423,7 @@
     {
       "name": "Nuro",
       "ok": true,
-      "jobCount": 8,
+      "jobCount": 9,
       "error": null,
       "stale": false
     },
@@ -4237,7 +4249,7 @@
     {
       "name": "Roblox",
       "ok": true,
-      "jobCount": 39,
+      "jobCount": 40,
       "error": null,
       "stale": false
     },
@@ -4692,7 +4704,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 175,
+      "jobCount": 182,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5711,182 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8946110002",
+      "title": "Sr. Machine Learning Engineer, Recommendation Systems",
+      "location": "Palo Alto, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946110002?gh_jid=8946110002",
+      "postedAt": "2026-11-30T19:19:48.000Z",
+      "key": "spacex:8946110002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T19:20:20.484Z"
+    },
+    {
+      "id": "8946112002",
+      "title": "Sr. Machine Learning Engineer, Ads",
+      "location": "Palo Alto, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946112002?gh_jid=8946112002",
+      "postedAt": "2026-11-30T19:19:47.000Z",
+      "key": "spacex:8946112002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T19:20:20.484Z"
+    },
+    {
+      "id": "8946085002",
+      "title": "Sr. Machine Learning Engineer, Search Ranking",
+      "location": "Palo Alto, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946085002?gh_jid=8946085002",
+      "postedAt": "2026-11-30T19:15:39.000Z",
+      "key": "spacex:8946085002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T19:20:20.484Z"
+    },
+    {
+      "id": "8412794",
+      "title": "Senior Scientist, Ads Systems",
+      "location": "San Mateo, CA, United States",
+      "team": null,
+      "url": "https://careers.roblox.com/jobs/8412794?gh_jid=8412794",
+      "postedAt": "2026-11-30T19:13:41.000Z",
+      "key": "roblox:8412794",
+      "company": "Roblox",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T19:20:20.484Z"
+    },
+    {
+      "id": "8956011002",
+      "title": "Sr. Mobile Android Engineer",
+      "location": "New York City, NY",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8956011002?gh_jid=8956011002",
+      "postedAt": "2026-11-30T19:13:27.000Z",
+      "key": "spacex:8956011002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T19:20:20.484Z"
+    },
+    {
+      "id": "8946352002",
+      "title": "Sr. Mobile Android Engineer",
+      "location": "Palo Alto, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946352002?gh_jid=8946352002",
+      "postedAt": "2026-11-30T19:13:26.000Z",
+      "key": "spacex:8946352002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T19:20:20.484Z"
+    },
+    {
+      "id": "8214660003",
+      "title": "Staff Software Engineer, Backend",
+      "location": "USA - New York",
+      "team": null,
+      "url": "https://www.fivetran.com/careers/job?gh_jid=8214660003",
+      "postedAt": "2026-11-30T19:13:21.000Z",
+      "key": "fivetran:8214660003",
+      "company": "Fivetran",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T19:20:20.484Z"
+    },
+    {
+      "id": "8208924003",
+      "title": "Staff Software Engineer, Backend",
+      "location": "Oakland, California, United States, AMER",
+      "team": null,
+      "url": "https://www.fivetran.com/careers/job?gh_jid=8208924003",
+      "postedAt": "2026-11-30T19:13:19.000Z",
+      "key": "fivetran:8208924003",
+      "company": "Fivetran",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T19:20:20.484Z"
+    },
+    {
+      "id": "8430558",
+      "title": "Machine Learning Engineer, Sensor Simulation",
+      "location": "Mountain View, California (HQ)",
+      "team": null,
+      "url": "https://nuro.ai/careersitem?gh_jid=8430558",
+      "postedAt": "2026-11-30T19:12:35.000Z",
+      "key": "nuro:8430558",
+      "company": "Nuro",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T19:20:20.484Z"
+    },
+    {
+      "id": "8959327002",
+      "title": "Sr. Mobile iOS Engineer",
+      "location": "New York City, NY",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8959327002?gh_jid=8959327002",
+      "postedAt": "2026-11-30T19:11:38.000Z",
+      "key": "spacex:8959327002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T19:20:20.484Z"
+    },
+    {
+      "id": "8946354002",
+      "title": "Sr. Mobile iOS Engineer",
+      "location": "Palo Alto, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946354002?gh_jid=8946354002",
+      "postedAt": "2026-11-30T19:11:36.000Z",
+      "key": "spacex:8946354002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T19:20:20.484Z"
+    },
     {
       "id": "8957298002",
       "title": "Sr. Network Security Engineer",
@@ -19222,7 +19410,7 @@
       "id": "9843180d-ba0a-44d7-8cc1-7ae94d686f56",
       "title": "Operations Tech Lead",
       "location": "Sunnyvale, CA",
-      "team": "Hardware",
+      "team": "Manufacturing",
       "url": "https://jobs.ashbyhq.com/cerebras/9843180d-ba0a-44d7-8cc1-7ae94d686f56",
       "postedAt": "2026-11-13T22:48:35.826Z",
       "key": "cerebras:9843180d-ba0a-44d7-8cc1-7ae94d686f56",
