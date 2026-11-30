@@ -1,19 +1,11 @@
 {
-  "generatedAt": "2026-11-30T19:20:20.484Z",
+  "generatedAt": "2026-11-30T19:30:25.101Z",
   "bootstrap": false,
-  "lastRunNewCount": 11,
+  "lastRunNewCount": 3,
   "newKeys": [
-    "fivetran:8214660003",
-    "fivetran:8208924003",
-    "nuro:8430558",
-    "roblox:8412794",
-    "spacex:8946112002",
-    "spacex:8946110002",
-    "spacex:8946085002",
-    "spacex:8956011002",
-    "spacex:8946352002",
-    "spacex:8959327002",
-    "spacex:8946354002"
+    "pinterest:8386360",
+    "spacex:8946220002",
+    "spacex:8946087002"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -22,7 +14,7 @@
   "levelCounts": {
     "intern": 95,
     "new-grad": 6,
-    "experienced": 2091
+    "experienced": 2093
   },
   "companies": [
     {
@@ -3766,7 +3758,7 @@
     {
       "name": "Pinterest",
       "ok": true,
-      "jobCount": 11,
+      "jobCount": 12,
       "error": null,
       "stale": false
     },
@@ -4704,7 +4696,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 182,
+      "jobCount": 184,
       "error": null,
       "stale": false
     },
@@ -4809,7 +4801,7 @@
     {
       "name": "Stripe",
       "ok": true,
-      "jobCount": 21,
+      "jobCount": 20,
       "error": null,
       "stale": false
     },
@@ -5690,10 +5682,10 @@
     },
     {
       "name": "Zoom",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Zscaler",
@@ -5711,6 +5703,54 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8946220002",
+      "title": "Sr. IT Data Engineer",
+      "location": "Palo Alto, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946220002?gh_jid=8946220002",
+      "postedAt": "2026-11-30T19:27:40.000Z",
+      "key": "spacex:8946220002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T19:30:25.101Z"
+    },
+    {
+      "id": "8946087002",
+      "title": "Sr. ML Infrastructure Engineer",
+      "location": "Palo Alto, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946087002?gh_jid=8946087002",
+      "postedAt": "2026-11-30T19:23:40.000Z",
+      "key": "spacex:8946087002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T19:30:25.101Z"
+    },
+    {
+      "id": "8386360",
+      "title": "Principal Machine Learning Engineer, Ads Quality",
+      "location": "San Francisco, CA, US; Palo Alto, CA, US",
+      "team": null,
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8386360",
+      "postedAt": "2026-11-30T19:20:36.000Z",
+      "key": "pinterest:8386360",
+      "company": "Pinterest",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T19:30:25.101Z"
+    },
     {
       "id": "8946110002",
       "title": "Sr. Machine Learning Engineer, Recommendation Systems",
@@ -9005,22 +9045,6 @@
         "us"
       ],
       "firstSeen": "2026-11-24T22:50:19.136Z"
-    },
-    {
-      "id": "8415333",
-      "title": "Analytics Engineer",
-      "location": "New York",
-      "team": "9003 Privy - S&O",
-      "url": "https://stripe.com/jobs/search?gh_jid=8415333",
-      "postedAt": "2026-11-24T22:35:42.000Z",
-      "key": "stripe:8415333",
-      "company": "Stripe",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-24T22:40:19.035Z"
     },
     {
       "id": "5307056007",
