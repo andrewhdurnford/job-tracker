@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-30T20:10:21.101Z",
+  "generatedAt": "2026-11-30T20:20:20.640Z",
   "bootstrap": false,
   "lastRunNewCount": 2,
   "newKeys": [
-    "spacex:8946083002",
-    "spacex:8946203002"
+    "spacex:8946059002",
+    "stripe:8353949"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -13,7 +13,7 @@
   "levelCounts": {
     "intern": 95,
     "new-grad": 6,
-    "experienced": 2095
+    "experienced": 2097
   },
   "companies": [
     {
@@ -1145,10 +1145,10 @@
     },
     {
       "name": "Contentsquare",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Conveo",
@@ -3772,7 +3772,7 @@
       "name": "Plaid",
       "ok": false,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -4695,7 +4695,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 186,
+      "jobCount": 187,
       "error": null,
       "stale": false
     },
@@ -4800,7 +4800,7 @@
     {
       "name": "Stripe",
       "ok": true,
-      "jobCount": 20,
+      "jobCount": 21,
       "error": null,
       "stale": false
     },
@@ -5681,10 +5681,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5702,6 +5702,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8946059002",
+      "title": "Analytics Engineer (X)",
+      "location": "Palo Alto, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946059002?gh_jid=8946059002",
+      "postedAt": "2026-11-30T20:12:47.000Z",
+      "key": "spacex:8946059002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T20:20:20.640Z"
+    },
     {
       "id": "8946083002",
       "title": "Sr. Analytics Engineer (X)",
@@ -23655,6 +23671,22 @@
         "us"
       ],
       "firstSeen": "2026-11-10T23:20:20.522Z"
+    },
+    {
+      "id": "8353949",
+      "title": "Frontend Engineer, Link",
+      "location": "US",
+      "team": "8570 Consumer Network - Eng",
+      "url": "https://stripe.com/jobs/search?gh_jid=8353949",
+      "postedAt": "2026-11-10T23:10:15.000Z",
+      "key": "stripe:8353949",
+      "company": "Stripe",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-11-30T20:20:20.640Z"
     },
     {
       "id": "8198249003",
