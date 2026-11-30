@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-11-30T16:20:22.038Z",
+  "generatedAt": "2026-11-30T16:30:25.714Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "ServiceTitan:JR116386"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 92,
     "new-grad": 6,
-    "experienced": 2048
+    "experienced": 2046
   },
   "companies": [
     {
@@ -114,7 +116,7 @@
     {
       "name": "Airbnb",
       "ok": true,
-      "jobCount": 9,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -2108,10 +2110,10 @@
     },
     {
       "name": "H1",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "HackerRank",
@@ -3046,10 +3048,10 @@
     },
     {
       "name": "Mindy",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Mirage",
@@ -3977,10 +3979,10 @@
     },
     {
       "name": "Pyka",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Pylon",
@@ -4432,10 +4434,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": false,
-      "jobCount": 1,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "ok": true,
+      "jobCount": 2,
+      "error": null,
+      "stale": false
     },
     {
       "name": "Sesame",
@@ -4691,10 +4693,10 @@
     },
     {
       "name": "SpaceX",
-      "ok": false,
+      "ok": true,
       "jobCount": 155,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Speak",
@@ -5482,10 +5484,10 @@
     },
     {
       "name": "Wealthfront",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Weave",
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "JR116386",
+      "title": "Web Developer",
+      "location": "Canada Ontario Remote",
+      "team": null,
+      "url": "https://servicetitan.wd1.myworkdayjobs.com/en-US/ServiceTitan/job/Canada-Ontario-Remote/Web-Developer_JR116386",
+      "postedAt": "2026-11-30T16:30:28.658Z",
+      "key": "ServiceTitan:JR116386",
+      "company": "ServiceTitan",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-11-30T16:30:25.714Z"
+    },
     {
       "id": "8959061002",
       "title": "Sr. Site Reliability Engineer, Observability (Starlink)",
@@ -9807,22 +9825,6 @@
       "firstSeen": "2026-11-30T14:20:21.904Z"
     },
     {
-      "id": "8412312",
-      "title": "Senior Web Engineer, Profile & Community ",
-      "location": "Remote, USA ",
-      "team": null,
-      "url": "https://careers.airbnb.com/positions/8412312?gh_jid=8412312",
-      "postedAt": "2026-11-23T20:14:05.000Z",
-      "key": "airbnb:8412312",
-      "company": "Airbnb",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-23T20:20:19.481Z"
-    },
-    {
       "id": "6266722004",
       "title": "Staff Software Engineer, Control Plane",
       "location": "Remote - United States",
@@ -11324,22 +11326,6 @@
       "firstSeen": "2026-11-20T22:30:22.447Z"
     },
     {
-      "id": "8406371",
-      "title": "Senior Software Engineer, Partner Ecosystems ",
-      "location": "Remote, USA ",
-      "team": null,
-      "url": "https://careers.airbnb.com/positions/8406371?gh_jid=8406371",
-      "postedAt": "2026-11-20T22:09:11.000Z",
-      "key": "airbnb:8406371",
-      "company": "Airbnb",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-20T22:10:26.016Z"
-    },
-    {
       "id": "5293915007",
       "title": "Lead Senior Software Engineer, Performance Automation",
       "location": "Bellevue; Boulder; Denver; Irvine",
@@ -12134,7 +12120,7 @@
     },
     {
       "id": "4511901009",
-      "title": "Systems Engineering, Director (Numenor)",
+      "title": "Director, Systems Engineering (Numenor)",
       "location": "Torrance, California, United States",
       "team": null,
       "url": "https://job-boards.greenhouse.io/valaratomics/jobs/4511901009",
@@ -16954,22 +16940,6 @@
       "postedAt": "2026-11-16T22:08:41.031Z",
       "key": "mercor:f6035e89-f820-482c-9500-efb70226b134",
       "company": "Mercor",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T22:10:19.954Z"
-    },
-    {
-      "id": "8393912",
-      "title": "Senior Software Engineer Guest & Host",
-      "location": "Remote, USA ",
-      "team": null,
-      "url": "https://careers.airbnb.com/positions/8393912?gh_jid=8393912",
-      "postedAt": "2026-11-16T22:07:16.000Z",
-      "key": "airbnb:8393912",
-      "company": "Airbnb",
       "level": "experienced",
       "term": null,
       "regions": [
