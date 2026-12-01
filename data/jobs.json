@@ -1,11 +1,14 @@
 {
-  "generatedAt": "2026-12-01T20:20:19.295Z",
+  "generatedAt": "2026-12-01T20:30:22.730Z",
   "bootstrap": false,
-  "lastRunNewCount": 3,
+  "lastRunNewCount": 6,
   "newKeys": [
-    "ServiceTitan:JR116319",
-    "toast:8396511",
-    "twilio:8419044"
+    "cerebras:93fb0ebf-f6e5-4b7b-aec2-ab94cae7f060",
+    "urbancompass:8435055",
+    "natera:6263484004",
+    "spacex:8966270002",
+    "thetradedesk:5306705007",
+    "thetradedesk:5313499007"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -14,7 +17,7 @@
   "levelCounts": {
     "intern": 104,
     "new-grad": 7,
-    "experienced": 2238
+    "experienced": 2243
   },
   "companies": [
     {
@@ -867,7 +870,7 @@
     {
       "name": "Cerebras Systems",
       "ok": true,
-      "jobCount": 10,
+      "jobCount": 11,
       "error": null,
       "stale": false
     },
@@ -1098,7 +1101,7 @@
     {
       "name": "Compass",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -1321,10 +1324,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4436,10 +4439,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 4,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -4696,7 +4699,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 271,
+      "jobCount": 272,
       "error": null,
       "stale": false
     },
@@ -5060,7 +5063,7 @@
     {
       "name": "The Trade Desk",
       "ok": true,
-      "jobCount": 15,
+      "jobCount": 17,
       "error": null,
       "stale": false
     },
@@ -5682,10 +5685,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5703,6 +5706,86 @@
     }
   ],
   "jobs": [
+    {
+      "id": "93fb0ebf-f6e5-4b7b-aec2-ab94cae7f060",
+      "title": "Technical Lead Manager - AI Productivity",
+      "location": "Sunnyvale, CA",
+      "team": "Developer Experience ",
+      "url": "https://jobs.ashbyhq.com/cerebras/93fb0ebf-f6e5-4b7b-aec2-ab94cae7f060",
+      "postedAt": "2026-12-01T20:26:40.951Z",
+      "key": "cerebras:93fb0ebf-f6e5-4b7b-aec2-ab94cae7f060",
+      "company": "Cerebras Systems",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T20:30:22.730Z"
+    },
+    {
+      "id": "8966270002",
+      "title": "Flight Software Engineer (Starlink Mobile) ",
+      "location": "Redmond, WA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8966270002?gh_jid=8966270002",
+      "postedAt": "2026-12-01T20:25:54.000Z",
+      "key": "spacex:8966270002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T20:30:22.730Z"
+    },
+    {
+      "id": "5313499007",
+      "title": "Senior Applied Scientist, Measurement",
+      "location": "New York",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5313499007",
+      "postedAt": "2026-12-01T20:22:24.000Z",
+      "key": "thetradedesk:5313499007",
+      "company": "The Trade Desk",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T20:30:22.730Z"
+    },
+    {
+      "id": "5306705007",
+      "title": "Senior Applied Scientist, Measurement",
+      "location": "Bellevue",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5306705007",
+      "postedAt": "2026-12-01T20:22:00.000Z",
+      "key": "thetradedesk:5306705007",
+      "company": "The Trade Desk",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T20:30:22.730Z"
+    },
+    {
+      "id": "8435055",
+      "title": "Lead Data Scientist",
+      "location": "Austin",
+      "team": null,
+      "url": "https://www.compass.com/careers?gh_jid=8435055",
+      "postedAt": "2026-12-01T20:20:54.000Z",
+      "key": "urbancompass:8435055",
+      "company": "Compass",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T20:30:22.730Z"
+    },
     {
       "id": "JR116319",
       "title": "Senior Software Engineer",
@@ -5958,22 +6041,6 @@
       "postedAt": "2026-12-01T18:07:27.000Z",
       "key": "spacex:8960745002",
       "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-01T18:10:21.377Z"
-    },
-    {
-      "id": "6272204004",
-      "title": "Senior Software Engineer, Test Automation",
-      "location": "US Remote",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/natera/jobs/6272204004",
-      "postedAt": "2026-12-01T18:05:52.000Z",
-      "key": "natera:6272204004",
-      "company": "Natera",
       "level": "experienced",
       "term": null,
       "regions": [
@@ -16950,6 +17017,22 @@
         "us"
       ],
       "firstSeen": "2026-11-19T18:50:19.440Z"
+    },
+    {
+      "id": "6263484004",
+      "title": "Senior Software Engineer, RWD",
+      "location": "US Remote",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/natera/jobs/6263484004",
+      "postedAt": "2026-11-19T18:30:25.000Z",
+      "key": "natera:6263484004",
+      "company": "Natera",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T20:30:22.730Z"
     },
     {
       "id": "d0c71974-3e7c-4080-ad97-7f3c7241fb48",
@@ -35497,7 +35580,7 @@
     },
     {
       "id": "8040273003",
-      "title": "Staff Software Engineer, Fullstack (Card Experiences)",
+      "title": "Staff Software Engineer, Mobile (Card Experiences)",
       "location": "Remote Canada",
       "team": null,
       "url": "https://job-boards.greenhouse.io/affirm/jobs/8040273003",
@@ -35513,7 +35596,7 @@
     },
     {
       "id": "8040271003",
-      "title": "Staff Software Engineer, Fullstack (Card Experiences)",
+      "title": "Staff Software Engineer, Mobile (Card Experiences)",
       "location": "Remote US",
       "team": null,
       "url": "https://job-boards.greenhouse.io/affirm/jobs/8040271003",
