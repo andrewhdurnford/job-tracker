@@ -1,8 +1,11 @@
 {
-  "generatedAt": "2026-12-01T01:00:27.811Z",
+  "generatedAt": "2026-12-01T01:10:21.535Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 2,
+  "newKeys": [
+    "lyft:8957800002",
+    "outset:33e245ec-76d4-4b00-8265-9bf774db2d6d"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +13,7 @@
   "levelCounts": {
     "intern": 95,
     "new-grad": 6,
-    "experienced": 2179
+    "experienced": 2180
   },
   "companies": [
     {
@@ -591,7 +594,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -780,7 +783,7 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -857,7 +860,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -934,7 +937,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -2844,7 +2847,7 @@
     {
       "name": "Lyft",
       "ok": true,
-      "jobCount": 8,
+      "jobCount": 9,
       "error": null,
       "stale": false
     },
@@ -3558,7 +3561,7 @@
     {
       "name": "Outset",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -4335,7 +4338,7 @@
     {
       "name": "Samsara",
       "ok": true,
-      "jobCount": 15,
+      "jobCount": 14,
       "error": null,
       "stale": false
     },
@@ -5580,10 +5583,10 @@
     },
     {
       "name": "xAI",
-      "ok": true,
+      "ok": false,
       "jobCount": 20,
-      "error": null,
-      "stale": false
+      "error": "HTTP 404 Not Found",
+      "stale": true
     },
     {
       "name": "Xendit",
@@ -5699,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8957800002",
+      "title": "Senior Director, Infrastructure Engineering",
+      "location": "Toronto, Canada",
+      "team": null,
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8957800002?gh_jid=8957800002",
+      "postedAt": "2026-12-01T01:09:30.000Z",
+      "key": "lyft:8957800002",
+      "company": "Lyft",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-01T01:10:21.535Z"
+    },
+    {
+      "id": "33e245ec-76d4-4b00-8265-9bf774db2d6d",
+      "title": "Quality Engineer",
+      "location": "San Francisco",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/outset/33e245ec-76d4-4b00-8265-9bf774db2d6d",
+      "postedAt": "2026-12-01T01:07:16.804Z",
+      "key": "outset:33e245ec-76d4-4b00-8265-9bf774db2d6d",
+      "company": "Outset",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T01:10:21.535Z"
+    },
     {
       "id": "8359949",
       "title": "Senior Software Engineer",
@@ -29801,22 +29836,6 @@
       "postedAt": "2026-11-06T02:09:26.179Z",
       "key": "gridware:a6e40015-556a-4379-958e-5855dee85a55",
       "company": "Gridware",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-06T02:10:20.821Z"
-    },
-    {
-      "id": "8354253",
-      "title": "Senior Software Engineer II",
-      "location": "Remote - US",
-      "team": null,
-      "url": "https://www.samsara.com/company/careers/roles/8354253?gh_jid=8354253",
-      "postedAt": "2026-11-06T02:09:17.000Z",
-      "key": "samsara:8354253",
-      "company": "Samsara",
       "level": "experienced",
       "term": null,
       "regions": [
