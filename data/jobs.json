@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-01T00:40:21.936Z",
+  "generatedAt": "2026-12-01T00:50:21.461Z",
   "bootstrap": false,
   "lastRunNewCount": 1,
   "newKeys": [
-    "spacex:8966335002"
+    "okta:8359949"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +12,7 @@
   "levelCounts": {
     "intern": 95,
     "new-grad": 6,
-    "experienced": 2181
+    "experienced": 2179
   },
   "companies": [
     {
@@ -1319,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -2224,7 +2224,7 @@
       "name": "Hilbert",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -3469,7 +3469,7 @@
     {
       "name": "Okta",
       "ok": true,
-      "jobCount": 36,
+      "jobCount": 37,
       "error": null,
       "stale": false
     },
@@ -4694,7 +4694,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 256,
+      "jobCount": 253,
       "error": null,
       "stale": false
     },
@@ -5702,20 +5702,20 @@
   ],
   "jobs": [
     {
-      "id": "8966335002",
-      "title": "Lead, Network Software & Services",
-      "location": "Bellevue, WA",
+      "id": "8359949",
+      "title": "Senior Software Engineer",
+      "location": "San Francisco, CA, United States",
       "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8966335002?gh_jid=8966335002",
-      "postedAt": "2026-12-01T00:31:36.000Z",
-      "key": "spacex:8966335002",
-      "company": "SpaceX",
+      "url": "https://www.okta.com/company/careers/opportunity/8359949?gh_jid=8359949",
+      "postedAt": "2026-12-01T00:43:43.000Z",
+      "key": "okta:8359949",
+      "company": "Okta",
       "level": "experienced",
       "term": null,
       "regions": [
         "us"
       ],
-      "firstSeen": "2026-12-01T00:40:21.936Z"
+      "firstSeen": "2026-12-01T00:50:21.461Z"
     },
     {
       "id": "8946162002",
@@ -5988,38 +5988,6 @@
         "us"
       ],
       "firstSeen": "2026-11-30T23:40:19.249Z"
-    },
-    {
-      "id": "8962963002",
-      "title": "Lead, Network Software & Services",
-      "location": "Memphis, TN",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8962963002?gh_jid=8962963002",
-      "postedAt": "2026-11-30T23:28:24.000Z",
-      "key": "spacex:8962963002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-01T00:30:33.208Z"
-    },
-    {
-      "id": "8959395002",
-      "title": "Lead, Network Software & Services",
-      "location": "Palo Alto, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8959395002?gh_jid=8959395002",
-      "postedAt": "2026-11-30T23:28:22.000Z",
-      "key": "spacex:8959395002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-01T00:30:33.208Z"
     },
     {
       "id": "6270621004",
@@ -26153,7 +26121,7 @@
     },
     {
       "id": "edb1a553-a554-4eac-9938-f4ec96d0f3f0",
-      "title": "Senior Engineering Manager - Data Lake ",
+      "title": "Engineering Manager - Data Lake ",
       "location": "US-WA-Bellevue",
       "team": "Engineering",
       "url": "https://jobs.ashbyhq.com/snowflake/edb1a553-a554-4eac-9938-f4ec96d0f3f0",
