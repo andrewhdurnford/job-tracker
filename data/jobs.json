@@ -1,8 +1,11 @@
 {
-  "generatedAt": "2026-12-01T05:10:19.715Z",
+  "generatedAt": "2026-12-01T05:20:18.958Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 2,
+  "newKeys": [
+    "dropbox:8328530",
+    "dropbox:8328529"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +13,7 @@
   "levelCounts": {
     "intern": 97,
     "new-grad": 6,
-    "experienced": 2193
+    "experienced": 2195
   },
   "companies": [
     {
@@ -1317,10 +1320,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -1472,7 +1475,7 @@
     {
       "name": "Dropbox",
       "ok": true,
-      "jobCount": 9,
+      "jobCount": 11,
       "error": null,
       "stale": false
     },
@@ -4726,10 +4729,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Spruce Systems",
@@ -5699,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8328530",
+      "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
+      "location": "Remote - Canada: Select locations",
+      "team": null,
+      "url": "https://jobs.dropbox.com/listing/8328530?gh_jid=8328530",
+      "postedAt": "2026-12-01T05:15:14.000Z",
+      "key": "dropbox:8328530",
+      "company": "Dropbox",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-01T05:20:18.958Z"
+    },
+    {
+      "id": "8328529",
+      "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
+      "location": "Remote - US: Select locations",
+      "team": null,
+      "url": "https://jobs.dropbox.com/listing/8328529?gh_jid=8328529",
+      "postedAt": "2026-12-01T05:15:11.000Z",
+      "key": "dropbox:8328529",
+      "company": "Dropbox",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T05:20:18.958Z"
+    },
     {
       "id": "8966458002",
       "title": "Sr. Software Engineer, Voice and Media Infrastructure",
