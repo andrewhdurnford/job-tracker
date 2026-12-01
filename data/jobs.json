@@ -1,10 +1,9 @@
 {
-  "generatedAt": "2026-12-01T17:30:24.936Z",
+  "generatedAt": "2026-12-01T17:40:31.122Z",
   "bootstrap": false,
-  "lastRunNewCount": 2,
+  "lastRunNewCount": 1,
   "newKeys": [
-    "anthropic:5495262008",
-    "snorkelai:6275583004"
+    "deepgram:4a6b5eb2-4720-4ec8-8d7d-4ae0f7bbe2cc"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -13,7 +12,7 @@
   "levelCounts": {
     "intern": 103,
     "new-grad": 6,
-    "experienced": 2214
+    "experienced": 2215
   },
   "companies": [
     {
@@ -1370,7 +1369,7 @@
     {
       "name": "Deepgram",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -4694,10 +4693,10 @@
     },
     {
       "name": "SpaceX",
-      "ok": true,
+      "ok": false,
       "jobCount": 266,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Speak",
@@ -5702,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "4a6b5eb2-4720-4ec8-8d7d-4ae0f7bbe2cc",
+      "title": "SDET, Agentic AI (Desktop Apps)",
+      "location": "USA - Remote",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/Deepgram/4a6b5eb2-4720-4ec8-8d7d-4ae0f7bbe2cc",
+      "postedAt": "2026-12-01T17:38:00.645Z",
+      "key": "deepgram:4a6b5eb2-4720-4ec8-8d7d-4ae0f7bbe2cc",
+      "company": "Deepgram",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T17:40:31.122Z"
+    },
     {
       "id": "5495262008",
       "title": "Staff Forward Deployed Engineer, Life Sciences",
