@@ -1,10 +1,9 @@
 {
-  "generatedAt": "2026-12-01T04:40:19.711Z",
+  "generatedAt": "2026-12-01T04:50:19.118Z",
   "bootstrap": false,
-  "lastRunNewCount": 2,
+  "lastRunNewCount": 1,
   "newKeys": [
-    "spacex:8966454002",
-    "spacex:8966456002"
+    "spacex:8966458002"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -13,7 +12,7 @@
   "levelCounts": {
     "intern": 97,
     "new-grad": 6,
-    "experienced": 2192
+    "experienced": 2193
   },
   "companies": [
     {
@@ -1320,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4134,10 +4133,10 @@
     },
     {
       "name": "Remitly",
-      "ok": true,
+      "ok": false,
       "jobCount": 27,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Remora",
@@ -4695,7 +4694,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 261,
+      "jobCount": 262,
       "error": null,
       "stale": false
     },
@@ -5702,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8966458002",
+      "title": "Sr. Software Engineer, Voice and Media Infrastructure",
+      "location": "Palo Alto, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8966458002?gh_jid=8966458002",
+      "postedAt": "2026-12-01T04:44:33.000Z",
+      "key": "spacex:8966458002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T04:50:19.118Z"
+    },
     {
       "id": "8966456002",
       "title": "Principal Software Engineer, X Chat",
