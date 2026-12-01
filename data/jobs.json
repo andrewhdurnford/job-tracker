@@ -1,11 +1,10 @@
 {
-  "generatedAt": "2026-12-01T00:00:29.171Z",
+  "generatedAt": "2026-12-01T00:10:23.953Z",
   "bootstrap": false,
-  "lastRunNewCount": 3,
+  "lastRunNewCount": 2,
   "newKeys": [
-    "illumio:239fd2b7-983c-44d2-a783-a055289521c4",
-    "thetradedesk:5301298007",
-    "zscaler:5283503007"
+    "spacex:8965864002",
+    "spacex:8965853002"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -238,7 +237,7 @@
       "name": "Amplitude",
       "ok": false,
       "jobCount": 5,
-      "error": "timeout after 15000ms",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -595,7 +594,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -784,7 +783,7 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -861,7 +860,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -938,7 +937,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1281,7 +1280,7 @@
       "name": "Cursor",
       "ok": false,
       "jobCount": 7,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1539,7 +1538,7 @@
     {
       "name": "ElevenLabs",
       "ok": true,
-      "jobCount": 9,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -1757,7 +1756,7 @@
       "name": "Finvest",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1778,7 +1777,7 @@
       "name": "Firetiger",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1876,7 +1875,7 @@
       "name": "Foursquare",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -2065,7 +2064,7 @@
       "name": "Grammarly",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -2226,7 +2225,7 @@
       "name": "Hilbert",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -2476,10 +2475,10 @@
     },
     {
       "name": "Jane Street",
-      "ok": false,
+      "ok": true,
       "jobCount": 1,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Jeeves",
@@ -3234,7 +3233,7 @@
       "name": "Nansen",
       "ok": false,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -3556,7 +3555,7 @@
       "name": "Outschool",
       "ok": false,
       "jobCount": 2,
-      "error": "timeout after 15000ms",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -3785,10 +3784,10 @@
     },
     {
       "name": "PlanetScale",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "PointOne",
@@ -4696,7 +4695,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 242,
+      "jobCount": 244,
       "error": null,
       "stale": false
     },
@@ -5703,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8965864002",
+      "title": "Sr. Wireless Firmware Engineer (Starlink Mobile)",
+      "location": "Redmond, WA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8965864002?gh_jid=8965864002",
+      "postedAt": "2026-12-01T00:03:28.000Z",
+      "key": "spacex:8965864002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T00:10:23.953Z"
+    },
+    {
+      "id": "8965853002",
+      "title": "Sr. Wireless Firmware Engineer (Starlink Mobile)",
+      "location": "Palo Alto, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8965853002?gh_jid=8965853002",
+      "postedAt": "2026-12-01T00:03:27.000Z",
+      "key": "spacex:8965853002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T00:10:23.953Z"
+    },
     {
       "id": "5301298007",
       "title": "Staff Software Engineer, Agentic Applications",
@@ -18283,23 +18314,6 @@
       "firstSeen": "2026-11-17T17:40:22.298Z"
     },
     {
-      "id": "e4e0450f-d139-4f8e-b210-2f326a680d90",
-      "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
-      "location": "Remote (+5 more)",
-      "team": "Core Platform",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/e4e0450f-d139-4f8e-b210-2f326a680d90",
-      "postedAt": "2026-11-17T17:16:54.439Z",
-      "key": "elevenlabs:e4e0450f-d139-4f8e-b210-2f326a680d90",
-      "company": "ElevenLabs",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us",
-        "remote"
-      ],
-      "firstSeen": "2026-11-17T17:20:22.843Z"
-    },
-    {
       "id": "1327d083-c932-4aed-aadc-57586521ee60",
       "title": "Software Engineer, Presence ",
       "location": "San Francisco",
@@ -18312,23 +18326,6 @@
       "term": null,
       "regions": [
         "us"
-      ],
-      "firstSeen": "2026-11-17T17:20:22.843Z"
-    },
-    {
-      "id": "ce3d5a59-fb8c-482b-bc3f-60e44576c5e0",
-      "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
-      "location": "Remote (+5 more)",
-      "team": "Core Platform",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/ce3d5a59-fb8c-482b-bc3f-60e44576c5e0",
-      "postedAt": "2026-11-17T17:14:57.383Z",
-      "key": "elevenlabs:ce3d5a59-fb8c-482b-bc3f-60e44576c5e0",
-      "company": "ElevenLabs",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us",
-        "remote"
       ],
       "firstSeen": "2026-11-17T17:20:22.843Z"
     },
