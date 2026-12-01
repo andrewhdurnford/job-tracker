@@ -1,11 +1,9 @@
 {
-  "generatedAt": "2026-12-01T21:20:21.169Z",
+  "generatedAt": "2026-12-01T21:30:25.370Z",
   "bootstrap": false,
-  "lastRunNewCount": 3,
+  "lastRunNewCount": 1,
   "newKeys": [
-    "cerebras:2b22599f-b1ee-46ef-8684-1475bc49bac0",
-    "cerebras:8318fcc4-cda9-426c-8ff5-9c8c01408268",
-    "kraken.com:6a623c6c-e0e2-4d67-b0cc-24506cc7464f"
+    "boxinc:8406959"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -14,7 +12,7 @@
   "levelCounts": {
     "intern": 103,
     "new-grad": 7,
-    "experienced": 2250
+    "experienced": 2251
   },
   "companies": [
     {
@@ -595,7 +593,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -678,7 +676,7 @@
     {
       "name": "Box",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -4695,10 +4693,10 @@
     },
     {
       "name": "SpaceX",
-      "ok": true,
+      "ok": false,
       "jobCount": 272,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Speak",
@@ -5703,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8406959",
+      "title": "Senior SE Architect, Platform AI & API",
+      "location": "Chicago, Illinois, United States, Austin, Texas, United States, Redwood City, CA, United States, San Francisco, CA, United States, Denver, CO, United States",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/boxinc/jobs/8406959",
+      "postedAt": "2026-12-01T21:26:41.000Z",
+      "key": "boxinc:8406959",
+      "company": "Box",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T21:30:25.370Z"
+    },
     {
       "id": "8318fcc4-cda9-426c-8ff5-9c8c01408268",
       "title": "Senior Staff AWS Platform Engineer",
