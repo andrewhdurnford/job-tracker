@@ -1,8 +1,13 @@
 {
-  "generatedAt": "2026-12-01T16:20:21.236Z",
+  "generatedAt": "2026-12-01T16:30:25.908Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 4,
+  "newKeys": [
+    "airbnb:8330153",
+    "airbnb:8431720",
+    "spacex:8966317002",
+    "spacex:8966213002"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +15,7 @@
   "levelCounts": {
     "intern": 102,
     "new-grad": 6,
-    "experienced": 2205
+    "experienced": 2209
   },
   "companies": [
     {
@@ -114,7 +119,7 @@
     {
       "name": "Airbnb",
       "ok": true,
-      "jobCount": 7,
+      "jobCount": 9,
       "error": null,
       "stale": false
     },
@@ -591,7 +596,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -780,7 +785,7 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -857,7 +862,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -934,7 +939,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1277,7 +1282,7 @@
       "name": "Cursor",
       "ok": false,
       "jobCount": 7,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -3083,7 +3088,7 @@
       "name": "Mistral AI",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -4691,10 +4696,10 @@
     },
     {
       "name": "SpaceX",
-      "ok": false,
-      "jobCount": 265,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "ok": true,
+      "jobCount": 267,
+      "error": null,
+      "stale": false
     },
     {
       "name": "Speak",
@@ -5694,11 +5699,59 @@
       "name": "Zuma",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     }
   ],
   "jobs": [
+    {
+      "id": "8431720",
+      "title": "Staff Software Engineer, Service Tools",
+      "location": "USA",
+      "team": null,
+      "url": "https://careers.airbnb.com/positions/8431720?gh_jid=8431720",
+      "postedAt": "2026-12-01T16:23:36.000Z",
+      "key": "airbnb:8431720",
+      "company": "Airbnb",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T16:30:25.908Z"
+    },
+    {
+      "id": "8966317002",
+      "title": "Sr. Wireless Software Engineer (Starlink)",
+      "location": "Redmond, WA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8966317002?gh_jid=8966317002",
+      "postedAt": "2026-12-01T16:22:58.000Z",
+      "key": "spacex:8966317002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T16:30:25.908Z"
+    },
+    {
+      "id": "8966213002",
+      "title": "Sr. Wireless Software Engineer (Starlink)",
+      "location": "Palo Alto, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8966213002?gh_jid=8966213002",
+      "postedAt": "2026-12-01T16:22:56.000Z",
+      "key": "spacex:8966213002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T16:30:25.908Z"
+    },
     {
       "id": "8402072",
       "title": "Staff Software Engineer",
@@ -33537,6 +33590,22 @@
         "us"
       ],
       "firstSeen": "2026-11-04T00:00:28.630Z"
+    },
+    {
+      "id": "8330153",
+      "title": "Engineering Manager, Streaming Infrastructure",
+      "location": "USA",
+      "team": null,
+      "url": "https://careers.airbnb.com/positions/8330153?gh_jid=8330153",
+      "postedAt": "2026-11-03T23:41:12.000Z",
+      "key": "airbnb:8330153",
+      "company": "Airbnb",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T16:30:25.908Z"
     },
     {
       "id": "ce86adec-e8ce-4bbf-a706-43795a982de6",
