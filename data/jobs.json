@@ -1,16 +1,21 @@
 {
-  "generatedAt": "2026-12-01T14:30:29.956Z",
+  "generatedAt": "2026-12-01T14:40:20.121Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 4,
+  "newKeys": [
+    "braze:8383352",
+    "braze:8374442",
+    "braze:8383341",
+    "braze:8383346"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
-    "intern": 103,
+    "intern": 102,
     "new-grad": 6,
-    "experienced": 2197
+    "experienced": 2201
   },
   "companies": [
     {
@@ -688,7 +693,7 @@
     {
       "name": "Braze",
       "ok": true,
-      "jobCount": 24,
+      "jobCount": 28,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1322,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -2222,7 +2227,7 @@
       "name": "Hilbert",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -2656,7 +2661,7 @@
       "name": "Lago",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -2740,7 +2745,7 @@
       "name": "Lingo.dev",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -2915,7 +2920,7 @@
       "name": "Material Security",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -4335,7 +4340,7 @@
     {
       "name": "Samsara",
       "ok": true,
-      "jobCount": 14,
+      "jobCount": 13,
       "error": null,
       "stale": false
     },
@@ -5694,11 +5699,75 @@
       "name": "Zuma",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     }
   ],
   "jobs": [
+    {
+      "id": "8383352",
+      "title": "Senior Software Engineer II, Ingestion Foundations Team",
+      "location": "San Francisco",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/braze/jobs/8383352",
+      "postedAt": "2026-12-01T14:32:14.000Z",
+      "key": "braze:8383352",
+      "company": "Braze",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T14:40:20.121Z"
+    },
+    {
+      "id": "8383346",
+      "title": "Senior Software Engineer II, Ingestion Foundations Team",
+      "location": "Austin",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/braze/jobs/8383346",
+      "postedAt": "2026-12-01T14:32:11.000Z",
+      "key": "braze:8383346",
+      "company": "Braze",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T14:40:20.121Z"
+    },
+    {
+      "id": "8383341",
+      "title": "Senior Software Engineer II, Ingestion Foundations Team",
+      "location": "Chicago",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/braze/jobs/8383341",
+      "postedAt": "2026-12-01T14:32:08.000Z",
+      "key": "braze:8383341",
+      "company": "Braze",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T14:40:20.121Z"
+    },
+    {
+      "id": "8374442",
+      "title": "Senior Software Engineer II, Ingestion Foundations Team",
+      "location": "New York City",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/braze/jobs/8374442",
+      "postedAt": "2026-12-01T14:32:06.000Z",
+      "key": "braze:8374442",
+      "company": "Braze",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T14:40:20.121Z"
+    },
     {
       "id": "8359934",
       "title": "Staff Software Engineer",
@@ -29822,22 +29891,6 @@
         "us"
       ],
       "firstSeen": "2026-11-06T16:50:27.936Z"
-    },
-    {
-      "id": "8358786",
-      "title": "Software Engineering Internship - San Francisco ",
-      "location": "San Francisco - SF9",
-      "team": null,
-      "url": "https://www.samsara.com/company/careers/roles/8358786?gh_jid=8358786",
-      "postedAt": "2026-11-06T16:29:49.000Z",
-      "key": "samsara:8358786",
-      "company": "Samsara",
-      "level": "intern",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-06T16:30:26.728Z"
     },
     {
       "id": "8356850",
