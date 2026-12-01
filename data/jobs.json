@@ -1,8 +1,12 @@
 {
-  "generatedAt": "2026-12-01T20:00:36.929Z",
+  "generatedAt": "2026-12-01T20:10:19.317Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 3,
+  "newKeys": [
+    "block:5498132008",
+    "block:5498131008",
+    "saronic:d2df8a36-c628-4f39-9b18-f1ca9cc603ac"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +14,7 @@
   "levelCounts": {
     "intern": 104,
     "new-grad": 7,
-    "experienced": 2232
+    "experienced": 2235
   },
   "companies": [
     {
@@ -611,7 +615,7 @@
     {
       "name": "Block",
       "ok": true,
-      "jobCount": 5,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -2360,10 +2364,10 @@
     },
     {
       "name": "Included Health",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Inferact",
@@ -4363,7 +4367,7 @@
     {
       "name": "Saronic",
       "ok": true,
-      "jobCount": 12,
+      "jobCount": 13,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5703,54 @@
     }
   ],
   "jobs": [
+    {
+      "id": "d2df8a36-c628-4f39-9b18-f1ca9cc603ac",
+      "title": "Senior Software Engineer - Product Platform",
+      "location": "Austin, TX",
+      "team": "Software Eng",
+      "url": "https://jobs.ashbyhq.com/saronic/d2df8a36-c628-4f39-9b18-f1ca9cc603ac",
+      "postedAt": "2026-12-01T20:01:06.948Z",
+      "key": "saronic:d2df8a36-c628-4f39-9b18-f1ca9cc603ac",
+      "company": "Saronic",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T20:10:19.317Z"
+    },
+    {
+      "id": "5498132008",
+      "title": "Senior iOS Software Engineer, Banking",
+      "location": "Bay Area, CA, United States of America",
+      "team": null,
+      "url": "http://block.xyz/careers/jobs/5498132008?gh_jid=5498132008",
+      "postedAt": "2026-12-01T20:00:47.000Z",
+      "key": "block:5498132008",
+      "company": "Block",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T20:10:19.317Z"
+    },
+    {
+      "id": "5498131008",
+      "title": "Senior iOS Software Engineer, Banking",
+      "location": "New York, NY, United States of America",
+      "team": null,
+      "url": "http://block.xyz/careers/jobs/5498131008?gh_jid=5498131008",
+      "postedAt": "2026-12-01T20:00:45.000Z",
+      "key": "block:5498131008",
+      "company": "Block",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T20:10:19.317Z"
+    },
     {
       "id": "8430275",
       "title": "Operations Research Scientist",
