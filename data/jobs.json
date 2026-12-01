@@ -1,12 +1,9 @@
 {
-  "generatedAt": "2026-12-01T16:30:25.908Z",
+  "generatedAt": "2026-12-01T16:40:23.387Z",
   "bootstrap": false,
-  "lastRunNewCount": 4,
+  "lastRunNewCount": 1,
   "newKeys": [
-    "airbnb:8330153",
-    "airbnb:8431720",
-    "spacex:8966317002",
-    "spacex:8966213002"
+    "scaleai:4758377005"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -119,7 +116,7 @@
     {
       "name": "Airbnb",
       "ok": true,
-      "jobCount": 9,
+      "jobCount": 8,
       "error": null,
       "stale": false
     },
@@ -596,7 +593,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -785,7 +782,7 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -862,7 +859,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -939,7 +936,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1282,7 +1279,7 @@
       "name": "Cursor",
       "ok": false,
       "jobCount": 7,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -2484,10 +2481,10 @@
     },
     {
       "name": "Jeeves",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "JFrog",
@@ -3088,7 +3085,7 @@
       "name": "Mistral AI",
       "ok": false,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -4375,7 +4372,7 @@
     {
       "name": "Scale AI",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -4831,7 +4828,7 @@
       "name": "Suger",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -5699,11 +5696,27 @@
       "name": "Zuma",
       "ok": false,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
+      "error": "HTTP 404 Not Found",
       "stale": true
     }
   ],
   "jobs": [
+    {
+      "id": "4758377005",
+      "title": "Senior Quality Software Engineer, Agentic Applications ",
+      "location": "San Francisco, CA",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4758377005",
+      "postedAt": "2026-12-01T16:32:31.000Z",
+      "key": "scaleai:4758377005",
+      "company": "Scale AI",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T16:40:23.387Z"
+    },
     {
       "id": "8431720",
       "title": "Staff Software Engineer, Service Tools",
@@ -22176,22 +22189,6 @@
         "us"
       ],
       "firstSeen": "2026-11-14T17:40:21.463Z"
-    },
-    {
-      "id": "8386065",
-      "title": "Software Engineer, Profile & Community, Web",
-      "location": "Remote, USA",
-      "team": null,
-      "url": "https://careers.airbnb.com/positions/8386065?gh_jid=8386065",
-      "postedAt": "2026-11-13T17:39:47.000Z",
-      "key": "airbnb:8386065",
-      "company": "Airbnb",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-01T00:30:33.208Z"
     },
     {
       "id": "JR2026619",
