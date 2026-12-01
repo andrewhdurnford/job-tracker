@@ -1,9 +1,10 @@
 {
-  "generatedAt": "2026-12-01T04:30:27.313Z",
+  "generatedAt": "2026-12-01T04:40:19.711Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 2,
   "newKeys": [
-    "spacex:8966452002"
+    "spacex:8966454002",
+    "spacex:8966456002"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +13,7 @@
   "levelCounts": {
     "intern": 97,
     "new-grad": 6,
-    "experienced": 2190
+    "experienced": 2192
   },
   "companies": [
     {
@@ -4694,7 +4695,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 259,
+      "jobCount": 261,
       "error": null,
       "stale": false
     },
@@ -4728,10 +4729,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -5680,10 +5681,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5701,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8966456002",
+      "title": "Principal Software Engineer, X Chat",
+      "location": "Palo Alto, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8966456002?gh_jid=8966456002",
+      "postedAt": "2026-12-01T04:35:50.000Z",
+      "key": "spacex:8966456002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T04:40:19.711Z"
+    },
+    {
+      "id": "8966454002",
+      "title": "Lead Software Engineer, X Chat",
+      "location": "Palo Alto, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8966454002?gh_jid=8966454002",
+      "postedAt": "2026-12-01T04:31:26.000Z",
+      "key": "spacex:8966454002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T04:40:19.711Z"
+    },
     {
       "id": "8966452002",
       "title": "Software Engineer, Network Software & Services",
