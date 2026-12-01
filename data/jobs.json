@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T20:10:19.317Z",
+  "generatedAt": "2026-12-01T20:20:19.295Z",
   "bootstrap": false,
   "lastRunNewCount": 3,
   "newKeys": [
-    "block:5498132008",
-    "block:5498131008",
-    "saronic:d2df8a36-c628-4f39-9b18-f1ca9cc603ac"
+    "ServiceTitan:JR116319",
+    "toast:8396511",
+    "twilio:8419044"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -14,7 +14,7 @@
   "levelCounts": {
     "intern": 104,
     "new-grad": 7,
-    "experienced": 2235
+    "experienced": 2238
   },
   "companies": [
     {
@@ -1321,10 +1321,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -2364,10 +2364,10 @@
     },
     {
       "name": "Included Health",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Inferact",
@@ -4436,10 +4436,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": false,
-      "jobCount": 3,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "ok": true,
+      "jobCount": 4,
+      "error": null,
+      "stale": false
     },
     {
       "name": "Sesame",
@@ -5109,7 +5109,7 @@
     {
       "name": "Toast",
       "ok": true,
-      "jobCount": 12,
+      "jobCount": 13,
       "error": null,
       "stale": false
     },
@@ -5228,7 +5228,7 @@
     {
       "name": "Twilio",
       "ok": true,
-      "jobCount": 5,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -5682,10 +5682,10 @@
     },
     {
       "name": "Zoom",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Zscaler",
@@ -5703,6 +5703,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "JR116319",
+      "title": "Senior Software Engineer",
+      "location": "US Remote",
+      "team": null,
+      "url": "https://servicetitan.wd1.myworkdayjobs.com/en-US/ServiceTitan/job/US-Remote/Senior-Software-Engineer_JR116319",
+      "postedAt": "2026-12-01T20:20:22.473Z",
+      "key": "ServiceTitan:JR116319",
+      "company": "ServiceTitan",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T20:20:19.295Z"
+    },
+    {
+      "id": "8419044",
+      "title": "Software Engineer Platform Access L3",
+      "location": "Remote - US",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8419044",
+      "postedAt": "2026-12-01T20:15:21.000Z",
+      "key": "twilio:8419044",
+      "company": "Twilio",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T20:20:19.295Z"
+    },
     {
       "id": "d2df8a36-c628-4f39-9b18-f1ca9cc603ac",
       "title": "Senior Software Engineer - Product Platform",
@@ -5766,6 +5798,22 @@
         "us"
       ],
       "firstSeen": "2026-12-01T19:50:23.300Z"
+    },
+    {
+      "id": "8396511",
+      "title": "Software Engineer I",
+      "location": "Boston, MA",
+      "team": null,
+      "url": "https://careers.toasttab.com/jobs?gh_jid=8396511",
+      "postedAt": "2026-12-01T19:41:36.000Z",
+      "key": "toast:8396511",
+      "company": "Toast",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T20:20:19.295Z"
     },
     {
       "id": "8434767",
