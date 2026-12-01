@@ -1,12 +1,16 @@
 {
-  "generatedAt": "2026-12-01T18:00:30.986Z",
+  "generatedAt": "2026-12-01T18:10:21.377Z",
   "bootstrap": false,
-  "lastRunNewCount": 4,
+  "lastRunNewCount": 8,
   "newKeys": [
-    "affirm:8208580003",
-    "billcom:6275133004",
-    "fastly:8412456",
-    "topsort:5497900008"
+    "natera:6272204004",
+    "natera:6272206004",
+    "spacex:8967215002",
+    "spacex:8967211002",
+    "spacex:8967210002",
+    "spacex:8967204002",
+    "spacex:8960745002",
+    "verkada:5298961007"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -14,8 +18,8 @@
   "maxAgeDays": 30,
   "levelCounts": {
     "intern": 103,
-    "new-grad": 6,
-    "experienced": 2220
+    "new-grad": 7,
+    "experienced": 2227
   },
   "companies": [
     {
@@ -1322,10 +1326,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -2484,10 +2488,10 @@
     },
     {
       "name": "Jeeves",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "JFrog",
@@ -3248,7 +3252,7 @@
     {
       "name": "Natera",
       "ok": true,
-      "jobCount": 11,
+      "jobCount": 13,
       "error": null,
       "stale": false
     },
@@ -4481,7 +4485,7 @@
       "name": "Shiru",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -4696,10 +4700,10 @@
     },
     {
       "name": "SpaceX",
-      "ok": false,
-      "jobCount": 266,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "ok": true,
+      "jobCount": 271,
+      "error": null,
+      "stale": false
     },
     {
       "name": "Speak",
@@ -5376,7 +5380,7 @@
     {
       "name": "Verkada",
       "ok": true,
-      "jobCount": 14,
+      "jobCount": 15,
       "error": null,
       "stale": false
     },
@@ -5705,6 +5709,58 @@
   ],
   "jobs": [
     {
+      "id": "8960745002",
+      "title": "Sr. Embedded Software Engineer (Starlink)   ",
+      "location": "Hawthorne, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8960745002?gh_jid=8960745002",
+      "postedAt": "2026-12-01T18:07:27.000Z",
+      "key": "spacex:8960745002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T18:10:21.377Z"
+    },
+    {
+      "id": "6272204004",
+      "title": "Senior Software Engineer, Test Automation",
+      "location": "US Remote",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/natera/jobs/6272204004",
+      "postedAt": "2026-12-01T18:05:52.000Z",
+      "key": "natera:6272204004",
+      "company": "Natera",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T18:10:21.377Z"
+    },
+    {
+      "id": "5298961007",
+      "title": "Embedded Software Engineer - University Graduate 2027",
+      "location": "San Mateo, CA United States",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5298961007",
+      "postedAt": "2026-12-01T18:04:16.000Z",
+      "key": "verkada:5298961007",
+      "company": "Verkada",
+      "level": "new-grad",
+      "term": {
+        "label": "2027",
+        "seasons": [],
+        "year": 2027
+      },
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T18:10:21.377Z"
+    },
+    {
       "id": "8412456",
       "title": "Senior Security Engineer - Vulnerability Management",
       "location": "Denver, CO; New York City, NY; San Francisco, CA",
@@ -5767,6 +5823,70 @@
         "us"
       ],
       "firstSeen": "2026-12-01T18:00:30.986Z"
+    },
+    {
+      "id": "8967215002",
+      "title": "Solutions Strategy & Operations Manager, Forward Deployed Engineering",
+      "location": "Bellevue, WA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8967215002?gh_jid=8967215002",
+      "postedAt": "2026-12-01T17:45:49.000Z",
+      "key": "spacex:8967215002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T18:10:21.377Z"
+    },
+    {
+      "id": "8967211002",
+      "title": "Solutions Strategy & Operations Manager, Forward Deployed Engineering",
+      "location": "Palo Alto, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8967211002?gh_jid=8967211002",
+      "postedAt": "2026-12-01T17:45:21.000Z",
+      "key": "spacex:8967211002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T18:10:21.377Z"
+    },
+    {
+      "id": "8967210002",
+      "title": "Solutions Strategy & Operations Manager, Forward Deployed Engineering",
+      "location": "Austin, TX",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8967210002?gh_jid=8967210002",
+      "postedAt": "2026-12-01T17:44:56.000Z",
+      "key": "spacex:8967210002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T18:10:21.377Z"
+    },
+    {
+      "id": "8967204002",
+      "title": "Solutions Strategy & Operations Manager, Forward Deployed Engineering",
+      "location": "New York City, NY",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8967204002?gh_jid=8967204002",
+      "postedAt": "2026-12-01T17:44:20.000Z",
+      "key": "spacex:8967204002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T18:10:21.377Z"
     },
     {
       "id": "43c60fa4-0622-4fa1-a066-c3f800820952",
@@ -7614,6 +7734,22 @@
         "us"
       ],
       "firstSeen": "2026-11-30T21:10:22.341Z"
+    },
+    {
+      "id": "6272206004",
+      "title": "Staff Software Engineer in Test",
+      "location": "US Remote",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/natera/jobs/6272206004",
+      "postedAt": "2026-11-30T21:02:06.000Z",
+      "key": "natera:6272206004",
+      "company": "Natera",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T18:10:21.377Z"
     },
     {
       "id": "8946067002",
@@ -24492,7 +24628,7 @@
     },
     {
       "id": "8367902",
-      "title": "Software Engineer 3",
+      "title": "Software Engineer 3, Atlas Clusters Workload Management",
       "location": "New York City",
       "team": null,
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8367902",
@@ -24508,7 +24644,7 @@
     },
     {
       "id": "8351199",
-      "title": "Software Engineer 3",
+      "title": "Software Engineer 3, Atlas Clusters Platform",
       "location": "New York City",
       "team": null,
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8351199",
