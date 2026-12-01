@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-01T05:30:23.750Z",
+  "generatedAt": "2026-12-01T05:40:21.077Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "ServiceTitan:JR116177"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 97,
     "new-grad": 6,
-    "experienced": 2195
+    "experienced": 2196
   },
   "companies": [
     {
@@ -1317,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4432,10 +4434,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": false,
-      "jobCount": 2,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "ok": true,
+      "jobCount": 3,
+      "error": null,
+      "stale": false
     },
     {
       "name": "Sesame",
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "JR116177",
+      "title": "Software Engineer",
+      "location": "US Remote",
+      "team": null,
+      "url": "https://servicetitan.wd1.myworkdayjobs.com/en-US/ServiceTitan/job/US-Remote/Software-Engineer_JR116177",
+      "postedAt": "2026-12-01T05:40:25.080Z",
+      "key": "ServiceTitan:JR116177",
+      "company": "ServiceTitan",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T05:40:21.077Z"
+    },
     {
       "id": "8328530",
       "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
