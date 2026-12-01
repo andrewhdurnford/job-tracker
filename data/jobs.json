@@ -1,9 +1,11 @@
 {
-  "generatedAt": "2026-11-30T23:50:18.796Z",
+  "generatedAt": "2026-12-01T00:00:29.171Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 3,
   "newKeys": [
-    "stripe:8430938"
+    "illumio:239fd2b7-983c-44d2-a783-a055289521c4",
+    "thetradedesk:5301298007",
+    "zscaler:5283503007"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +14,7 @@
   "levelCounts": {
     "intern": 95,
     "new-grad": 6,
-    "experienced": 2165
+    "experienced": 2168
   },
   "companies": [
     {
@@ -236,7 +238,7 @@
       "name": "Amplitude",
       "ok": false,
       "jobCount": 5,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -2342,7 +2344,7 @@
     {
       "name": "Illumio",
       "ok": true,
-      "jobCount": 8,
+      "jobCount": 9,
       "error": null,
       "stale": false
     },
@@ -2474,10 +2476,10 @@
     },
     {
       "name": "Jane Street",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Jeeves",
@@ -3232,7 +3234,7 @@
       "name": "Nansen",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -3554,7 +3556,7 @@
       "name": "Outschool",
       "ok": false,
       "jobCount": 2,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -3783,10 +3785,10 @@
     },
     {
       "name": "PlanetScale",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "PointOne",
@@ -5058,7 +5060,7 @@
     {
       "name": "The Trade Desk",
       "ok": true,
-      "jobCount": 14,
+      "jobCount": 15,
       "error": null,
       "stale": false
     },
@@ -5688,7 +5690,7 @@
     {
       "name": "Zscaler",
       "ok": true,
-      "jobCount": 19,
+      "jobCount": 20,
       "error": null,
       "stale": false
     },
@@ -5701,6 +5703,54 @@
     }
   ],
   "jobs": [
+    {
+      "id": "5301298007",
+      "title": "Staff Software Engineer, Agentic Applications",
+      "location": "Bellevue; New York; San Francisco",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5301298007",
+      "postedAt": "2026-11-30T23:54:56.000Z",
+      "key": "thetradedesk:5301298007",
+      "company": "The Trade Desk",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T00:00:29.171Z"
+    },
+    {
+      "id": "5283503007",
+      "title": "Sr. Staff Software Development Engineer",
+      "location": "USA - Update Location",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283503007",
+      "postedAt": "2026-11-30T23:53:19.000Z",
+      "key": "zscaler:5283503007",
+      "company": "Zscaler",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T00:00:29.171Z"
+    },
+    {
+      "id": "239fd2b7-983c-44d2-a783-a055289521c4",
+      "title": "Sr. Site Reliability Engineer",
+      "location": "Sunnyvale, California - HQ",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/illumio/239fd2b7-983c-44d2-a783-a055289521c4",
+      "postedAt": "2026-11-30T23:50:45.107Z",
+      "key": "illumio:239fd2b7-983c-44d2-a783-a055289521c4",
+      "company": "Illumio",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T00:00:29.171Z"
+    },
     {
       "id": "8430938",
       "title": "Analytics Engineer",
