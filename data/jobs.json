@@ -1,9 +1,11 @@
 {
-  "generatedAt": "2026-12-01T19:10:24.047Z",
+  "generatedAt": "2026-12-01T19:20:23.242Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 3,
   "newKeys": [
-    "lucidmotors:5290758007"
+    "adyen:8430913",
+    "netskope:8434767",
+    "smartsheet:8434679"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +14,7 @@
   "levelCounts": {
     "intern": 104,
     "new-grad": 7,
-    "experienced": 2229
+    "experienced": 2232
   },
   "companies": [
     {
@@ -74,7 +76,7 @@
     {
       "name": "Adyen",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -2033,10 +2035,10 @@
     },
     {
       "name": "Gopuff",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "GovDash",
@@ -2224,7 +2226,7 @@
       "name": "Hilbert",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -2658,7 +2660,7 @@
       "name": "Lago",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -3294,7 +3296,7 @@
     {
       "name": "Netskope",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -3587,10 +3589,10 @@
     },
     {
       "name": "Palantir",
-      "ok": true,
+      "ok": false,
       "jobCount": 10,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Paradigm",
@@ -4596,7 +4598,7 @@
     {
       "name": "Smartsheet",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -4693,10 +4695,10 @@
     },
     {
       "name": "SpaceX",
-      "ok": true,
+      "ok": false,
       "jobCount": 271,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Speak",
@@ -4721,10 +4723,10 @@
     },
     {
       "name": "Spotify",
-      "ok": false,
+      "ok": true,
       "jobCount": 3,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Sprinklr",
@@ -5696,11 +5698,59 @@
       "name": "Zuma",
       "ok": false,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
+      "error": "HTTP 404 Not Found",
       "stale": true
     }
   ],
   "jobs": [
+    {
+      "id": "8434767",
+      "title": "Distinguished Machine Learning Scientist, LLM Post-Training",
+      "location": "United States",
+      "team": null,
+      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8434767",
+      "postedAt": "2026-12-01T19:16:44.000Z",
+      "key": "netskope:8434767",
+      "company": "Netskope",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T19:20:23.242Z"
+    },
+    {
+      "id": "8430913",
+      "title": "Senior Software Engineer (Java) - Credit Card Payments",
+      "location": "Chicago",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/8430913",
+      "postedAt": "2026-12-01T19:15:45.000Z",
+      "key": "adyen:8430913",
+      "company": "Adyen",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T19:20:23.242Z"
+    },
+    {
+      "id": "8434679",
+      "title": "Sr. Software Engineer II, AI Experience (Remote Eligible)",
+      "location": " -REMOTE, USA-",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8434679",
+      "postedAt": "2026-12-01T19:12:53.000Z",
+      "key": "smartsheet:8434679",
+      "company": "Smartsheet",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T19:20:23.242Z"
+    },
     {
       "id": "5290758007",
       "title": "Intern, IT Infrastructure, Summer 2027",
@@ -13393,7 +13443,7 @@
     },
     {
       "id": "8412206",
-      "title": "Senior Software Engineer I, Agent Engineering (Remote Eligible)",
+      "title": "Sr. Software Engineer I, Agent Engineering (Remote Eligible)",
       "location": " -REMOTE, USA-",
       "team": null,
       "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8412206",
