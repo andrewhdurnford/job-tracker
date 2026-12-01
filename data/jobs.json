@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-01T19:40:20.373Z",
+  "generatedAt": "2026-12-01T19:50:23.300Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "doordashusa:8430275"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -351,10 +353,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": false,
+      "ok": true,
       "jobCount": 2,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Arini",
@@ -1451,7 +1453,7 @@
     {
       "name": "DoorDash",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -3243,7 +3245,7 @@
     {
       "name": "Natera",
       "ok": true,
-      "jobCount": 13,
+      "jobCount": 12,
       "error": null,
       "stale": false
     },
@@ -4726,10 +4728,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Spruce Systems",
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8430275",
+      "title": "Operations Research Scientist",
+      "location": "Sunnyvale, CA",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8430275",
+      "postedAt": "2026-12-01T19:42:00.000Z",
+      "key": "doordashusa:8430275",
+      "company": "DoorDash",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T19:50:23.300Z"
+    },
     {
       "id": "8434767",
       "title": "Distinguished Machine Learning Scientist, LLM Post-Training",
@@ -18296,22 +18314,6 @@
       "postedAt": "2026-11-18T16:26:55.000Z",
       "key": "anthropic:5483945008",
       "company": "Anthropic",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-18T16:30:24.438Z"
-    },
-    {
-      "id": "6264933004",
-      "title": "Software Quality Assurance Engineer",
-      "location": "US Remote",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/natera/jobs/6264933004",
-      "postedAt": "2026-11-18T16:24:21.000Z",
-      "key": "natera:6264933004",
-      "company": "Natera",
       "level": "experienced",
       "term": null,
       "regions": [
