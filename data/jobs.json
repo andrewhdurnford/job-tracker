@@ -1,8 +1,13 @@
 {
-  "generatedAt": "2026-12-01T21:40:20.757Z",
+  "generatedAt": "2026-12-01T21:50:18.744Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 4,
+  "newKeys": [
+    "databricks:8614587002",
+    "kong:a6bde61a-e506-47ea-9626-76bf97a69b88",
+    "snowflake:d93c772a-47c9-441b-a6eb-1c7f51cf1bbc",
+    "supabase:d0d03493-8266-4cbc-ae78-cef4195e171d"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +15,7 @@
   "levelCounts": {
     "intern": 103,
     "new-grad": 7,
-    "experienced": 2251
+    "experienced": 2254
   },
   "companies": [
     {
@@ -1191,10 +1196,10 @@
     },
     {
       "name": "Coupa",
-      "ok": false,
+      "ok": true,
       "jobCount": 1,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Coupang",
@@ -1290,7 +1295,7 @@
     {
       "name": "Databricks",
       "ok": true,
-      "jobCount": 11,
+      "jobCount": 12,
       "error": null,
       "stale": false
     },
@@ -2417,7 +2422,7 @@
     {
       "name": "Instacart",
       "ok": true,
-      "jobCount": 10,
+      "jobCount": 9,
       "error": null,
       "stale": false
     },
@@ -2627,7 +2632,7 @@
     {
       "name": "Kong",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -4432,10 +4437,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 4,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -4636,7 +4641,7 @@
     {
       "name": "Snowflake",
       "ok": true,
-      "jobCount": 16,
+      "jobCount": 17,
       "error": null,
       "stale": false
     },
@@ -4726,10 +4731,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -4860,7 +4865,7 @@
     {
       "name": "Supabase",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -5636,10 +5641,10 @@
     },
     {
       "name": "Zendesk",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Zerocater",
@@ -5699,6 +5704,70 @@
     }
   ],
   "jobs": [
+    {
+      "id": "d0d03493-8266-4cbc-ae78-cef4195e171d",
+      "title": "Software Engineer - Pipelines",
+      "location": "Remote, Global",
+      "team": "Pipelines",
+      "url": "https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d",
+      "postedAt": "2026-12-01T21:47:41.357Z",
+      "key": "supabase:d0d03493-8266-4cbc-ae78-cef4195e171d",
+      "company": "Supabase",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "remote"
+      ],
+      "firstSeen": "2026-12-01T21:50:18.744Z"
+    },
+    {
+      "id": "a6bde61a-e506-47ea-9626-76bf97a69b88",
+      "title": "Senior Site Reliability Engineer, Konnect",
+      "location": "Washington, United States",
+      "team": "ENG",
+      "url": "https://jobs.ashbyhq.com/kong/a6bde61a-e506-47ea-9626-76bf97a69b88",
+      "postedAt": "2026-12-01T21:45:22.370Z",
+      "key": "kong:a6bde61a-e506-47ea-9626-76bf97a69b88",
+      "company": "Kong",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T21:50:18.744Z"
+    },
+    {
+      "id": "8614587002",
+      "title": "Sr. Staff Product Security Engineer",
+      "location": "United States",
+      "team": null,
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8614587002",
+      "postedAt": "2026-12-01T21:41:09.000Z",
+      "key": "databricks:8614587002",
+      "company": "Databricks",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T21:50:18.744Z"
+    },
+    {
+      "id": "d93c772a-47c9-441b-a6eb-1c7f51cf1bbc",
+      "title": "Senior Software Engineer- Openflow",
+      "location": "US-CA-Menlo Park",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/snowflake/d93c772a-47c9-441b-a6eb-1c7f51cf1bbc",
+      "postedAt": "2026-12-01T21:40:25.696Z",
+      "key": "snowflake:d93c772a-47c9-441b-a6eb-1c7f51cf1bbc",
+      "company": "Snowflake",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T21:50:18.744Z"
+    },
     {
       "id": "8406959",
       "title": "Senior SE Architect, Platform AI & API",
@@ -24578,22 +24647,6 @@
         "us"
       ],
       "firstSeen": "2026-11-12T18:00:28.064Z"
-    },
-    {
-      "id": "8383513",
-      "title": "Sr Software Engineer II - Ads Manager (Front End)",
-      "location": "United States - Remote",
-      "team": null,
-      "url": "https://instacart.careers/job/?gh_jid=8383513",
-      "postedAt": "2026-11-12T17:29:43.000Z",
-      "key": "instacart:8383513",
-      "company": "Instacart",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-12T17:30:23.157Z"
     },
     {
       "id": "6256271004",
