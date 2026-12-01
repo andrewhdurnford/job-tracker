@@ -1,19 +1,21 @@
 {
-  "generatedAt": "2026-12-01T01:50:21.059Z",
+  "generatedAt": "2026-12-01T02:00:41.303Z",
   "bootstrap": false,
-  "lastRunNewCount": 2,
+  "lastRunNewCount": 4,
   "newKeys": [
-    "spacex:8966388002",
-    "waymo:8396527"
+    "snorkelai:6275141004",
+    "vetcove:a013ad28-07b8-42e1-adb8-3e3d4b53840c",
+    "vetcove:b631d839-da76-4d02-962b-54f8f3555d6a",
+    "vetcove:7a4b35a8-79bc-4e3c-87f8-c4279f1bac61"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
-    "intern": 96,
+    "intern": 97,
     "new-grad": 6,
-    "experienced": 2182
+    "experienced": 2184
   },
   "companies": [
     {
@@ -4632,7 +4634,7 @@
     {
       "name": "Snorkel AI",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -4694,10 +4696,10 @@
     },
     {
       "name": "SpaceX",
-      "ok": true,
+      "ok": false,
       "jobCount": 254,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Speak",
@@ -5395,7 +5397,7 @@
     {
       "name": "Vetcove",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -5514,7 +5516,7 @@
     {
       "name": "WHOOP",
       "ok": true,
-      "jobCount": 7,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -5681,10 +5683,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5702,6 +5704,73 @@
     }
   ],
   "jobs": [
+    {
+      "id": "7a4b35a8-79bc-4e3c-87f8-c4279f1bac61",
+      "title": "Staff Software Engineer ",
+      "location": "Remote ",
+      "team": "Product & Engineering",
+      "url": "https://jobs.ashbyhq.com/Vetcove/7a4b35a8-79bc-4e3c-87f8-c4279f1bac61",
+      "postedAt": "2026-12-01T01:59:35.737Z",
+      "key": "vetcove:7a4b35a8-79bc-4e3c-87f8-c4279f1bac61",
+      "company": "Vetcove",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us",
+        "remote"
+      ],
+      "firstSeen": "2026-12-01T02:00:41.303Z"
+    },
+    {
+      "id": "a013ad28-07b8-42e1-adb8-3e3d4b53840c",
+      "title": "Staff Frontend Engineer",
+      "location": "Remote ",
+      "team": "Product & Engineering",
+      "url": "https://jobs.ashbyhq.com/Vetcove/a013ad28-07b8-42e1-adb8-3e3d4b53840c",
+      "postedAt": "2026-12-01T01:58:02.390Z",
+      "key": "vetcove:a013ad28-07b8-42e1-adb8-3e3d4b53840c",
+      "company": "Vetcove",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us",
+        "remote"
+      ],
+      "firstSeen": "2026-12-01T02:00:41.303Z"
+    },
+    {
+      "id": "b631d839-da76-4d02-962b-54f8f3555d6a",
+      "title": "Senior Software Engineer",
+      "location": "Remote ",
+      "team": "Product & Engineering",
+      "url": "https://jobs.ashbyhq.com/Vetcove/b631d839-da76-4d02-962b-54f8f3555d6a",
+      "postedAt": "2026-12-01T01:56:57.482Z",
+      "key": "vetcove:b631d839-da76-4d02-962b-54f8f3555d6a",
+      "company": "Vetcove",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us",
+        "remote"
+      ],
+      "firstSeen": "2026-12-01T02:00:41.303Z"
+    },
+    {
+      "id": "6275141004",
+      "title": "Research Internship — Human AI Systems",
+      "location": "San Francisco, CA (Hybrid)",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275141004",
+      "postedAt": "2026-12-01T01:55:52.000Z",
+      "key": "snorkelai:6275141004",
+      "company": "Snorkel AI",
+      "level": "intern",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-01T02:00:41.303Z"
+    },
     {
       "id": "8966388002",
       "title": "Software Engineer, Network Software & Services",
@@ -35788,22 +35857,6 @@
         "us"
       ],
       "firstSeen": "2026-11-01T15:40:18.953Z"
-    },
-    {
-      "id": "652d1ff1-6aa4-4f4e-b28f-ae929a5adc39",
-      "title": "Staff Software Engineer (Backend, Business Systems)",
-      "location": "Boston, MA",
-      "team": "Business Systems & IT",
-      "url": "https://jobs.ashbyhq.com/whoop/652d1ff1-6aa4-4f4e-b28f-ae929a5adc39",
-      "postedAt": "2026-11-01T01:58:02.497Z",
-      "key": "whoop:652d1ff1-6aa4-4f4e-b28f-ae929a5adc39",
-      "company": "WHOOP",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-01T02:00:27.490Z"
     },
     {
       "id": "JR2005597",
