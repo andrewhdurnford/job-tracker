@@ -1,11 +1,8 @@
 {
-  "generatedAt": "2026-12-01T05:20:18.958Z",
+  "generatedAt": "2026-12-01T05:30:23.750Z",
   "bootstrap": false,
-  "lastRunNewCount": 2,
-  "newKeys": [
-    "dropbox:8328530",
-    "dropbox:8328529"
-  ],
+  "lastRunNewCount": 0,
+  "newKeys": [],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -4694,10 +4691,10 @@
     },
     {
       "name": "SpaceX",
-      "ok": false,
+      "ok": true,
       "jobCount": 262,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Speak",
@@ -4729,10 +4726,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
