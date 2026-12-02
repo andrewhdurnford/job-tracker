@@ -1,16 +1,19 @@
 {
-  "generatedAt": "2026-12-02T18:40:21.038Z",
+  "generatedAt": "2026-12-02T18:50:26.290Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 2,
+  "newKeys": [
+    "peloton:8304700",
+    "substack:c03094d4-9164-4cec-98d2-04d3e22da07d"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
     "intern": 103,
-    "new-grad": 7,
-    "experienced": 2272
+    "new-grad": 6,
+    "experienced": 2274
   },
   "companies": [
     {
@@ -3186,10 +3189,10 @@
     },
     {
       "name": "Mytos",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "n8n",
@@ -3628,7 +3631,7 @@
     {
       "name": "Peloton",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -4691,10 +4694,10 @@
     },
     {
       "name": "SpaceX",
-      "ok": false,
+      "ok": true,
       "jobCount": 277,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Speak",
@@ -4818,7 +4821,7 @@
     {
       "name": "Substack",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -5371,7 +5374,7 @@
     {
       "name": "Verkada",
       "ok": true,
-      "jobCount": 18,
+      "jobCount": 17,
       "error": null,
       "stale": false
     },
@@ -5680,7 +5683,7 @@
       "name": "Zoom",
       "ok": false,
       "jobCount": 0,
-      "error": "response was not valid JSON",
+      "error": "HTTP 429 Too Many Requests",
       "stale": true
     },
     {
@@ -5699,6 +5702,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "c03094d4-9164-4cec-98d2-04d3e22da07d",
+      "title": "Full Stack Software Engineer - Enterprise",
+      "location": "New York",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/substack/c03094d4-9164-4cec-98d2-04d3e22da07d",
+      "postedAt": "2026-12-02T18:49:09.776Z",
+      "key": "substack:c03094d4-9164-4cec-98d2-04d3e22da07d",
+      "company": "Substack",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-02T18:50:26.290Z"
+    },
     {
       "id": "8412761",
       "title": "Staff Machine Learning Engineer, AI Platform",
@@ -15101,7 +15120,7 @@
     {
       "id": "8247588",
       "title": "Staff Software Engineer, Retirement Engineering",
-      "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+      "location": "New York, NY - Hybrid",
       "team": null,
       "url": "https://job-boards.greenhouse.io/gusto/jobs/8247588",
       "postedAt": "2026-11-23T05:05:08.000Z",
@@ -36649,6 +36668,22 @@
       "firstSeen": "2026-11-02T23:00:26.708Z"
     },
     {
+      "id": "8304700",
+      "title": "Sr. AI Engineer (Full Stack)",
+      "location": "New York, New York",
+      "team": null,
+      "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8304700",
+      "postedAt": "2026-11-02T22:22:40.000Z",
+      "key": "peloton:8304700",
+      "company": "Peloton",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-02T18:50:26.290Z"
+    },
+    {
       "id": "ca222ecd-b659-4e3e-aee5-d85655c7bbc8",
       "title": "Software Engineer - Applied AI, Defense Applications",
       "location": "Washington, D.C.",
@@ -37192,26 +37227,6 @@
         "us"
       ],
       "firstSeen": "2026-11-02T19:10:20.339Z"
-    },
-    {
-      "id": "5280545007",
-      "title": "Backend Software Engineer - University Graduate 2027",
-      "location": "San Mateo, CA United States",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5280545007",
-      "postedAt": "2026-11-02T18:47:29.000Z",
-      "key": "verkada:5280545007",
-      "company": "Verkada",
-      "level": "new-grad",
-      "term": {
-        "label": "2027",
-        "seasons": [],
-        "year": 2027
-      },
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-02T18:50:22.151Z"
     },
     {
       "id": "R1004708",
