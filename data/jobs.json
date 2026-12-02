@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-02T21:10:20.085Z",
+  "generatedAt": "2026-12-02T21:20:23.897Z",
   "bootstrap": false,
   "lastRunNewCount": 2,
   "newKeys": [
-    "billcom:6268076004",
-    "billcom:6268144004"
+    "anthropic:5499340008",
+    "astro-mechanica:690589a3-436c-4f23-b91a-94cb0389e17b"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,8 +12,8 @@
   "maxAgeDays": 30,
   "levelCounts": {
     "intern": 101,
-    "new-grad": 5,
-    "experienced": 2270
+    "new-grad": 6,
+    "experienced": 2269
   },
   "companies": [
     {
@@ -306,7 +306,7 @@
     {
       "name": "Anthropic",
       "ok": true,
-      "jobCount": 31,
+      "jobCount": 32,
       "error": null,
       "stale": false
     },
@@ -354,10 +354,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 2,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -439,7 +439,7 @@
     {
       "name": "Astro Mechanica",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -1048,7 +1048,7 @@
     {
       "name": "Cohere",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 5,
       "error": null,
       "stale": false
     },
@@ -1320,10 +1320,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -1524,7 +1524,7 @@
     {
       "name": "Elastic",
       "ok": true,
-      "jobCount": 37,
+      "jobCount": 36,
       "error": null,
       "stale": false
     },
@@ -4694,10 +4694,10 @@
     },
     {
       "name": "SpaceX",
-      "ok": true,
+      "ok": false,
       "jobCount": 275,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Speak",
@@ -5702,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "5499340008",
+      "title": "Staff+ Software Engineer, Fleet Observability & Telemetry",
+      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499340008",
+      "postedAt": "2026-12-02T21:18:34.000Z",
+      "key": "anthropic:5499340008",
+      "company": "Anthropic",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-02T21:20:23.897Z"
+    },
+    {
+      "id": "690589a3-436c-4f23-b91a-94cb0389e17b",
+      "title": "Airframe Build Engineer (Early Career)",
+      "location": "San Francisco",
+      "team": "Manufacturing",
+      "url": "https://jobs.ashbyhq.com/Astro-Mechanica/690589a3-436c-4f23-b91a-94cb0389e17b",
+      "postedAt": "2026-12-02T21:16:13.691Z",
+      "key": "astro-mechanica:690589a3-436c-4f23-b91a-94cb0389e17b",
+      "company": "Astro Mechanica",
+      "level": "new-grad",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-02T21:20:23.897Z"
+    },
     {
       "id": "6268076004",
       "title": "Senior Staff Engineer, BE -AI Rewards",
@@ -37059,39 +37091,6 @@
       "postedAt": "2026-11-02T21:20:22.687Z",
       "key": "Capital One:R1002512",
       "company": "Capital One",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-02T21:20:19.617Z"
-    },
-    {
-      "id": "1a765f7b-ba66-43b1-8b17-86467a897ac4",
-      "title": "Senior Security Operations Engineer",
-      "location": "United States (+1 more)",
-      "team": "Security",
-      "url": "https://jobs.ashbyhq.com/cohere/1a765f7b-ba66-43b1-8b17-86467a897ac4",
-      "postedAt": "2026-11-02T21:18:19.070Z",
-      "key": "cohere:1a765f7b-ba66-43b1-8b17-86467a897ac4",
-      "company": "Cohere",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us",
-        "canada"
-      ],
-      "firstSeen": "2026-11-02T21:20:19.617Z"
-    },
-    {
-      "id": "8347901",
-      "title": "Senior Security Research Engineer",
-      "location": "United States",
-      "team": null,
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8347901&gh_jid=8347901",
-      "postedAt": "2026-11-02T21:11:23.000Z",
-      "key": "elastic:8347901",
-      "company": "Elastic",
       "level": "experienced",
       "term": null,
       "regions": [
