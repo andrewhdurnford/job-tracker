@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T22:40:20.474Z",
+  "generatedAt": "2026-12-02T22:50:19.313Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -9,8 +9,8 @@
   "maxAgeDays": 30,
   "levelCounts": {
     "intern": 101,
-    "new-grad": 6,
-    "experienced": 2285
+    "new-grad": 5,
+    "experienced": 2284
   },
   "companies": [
     {
@@ -1277,7 +1277,7 @@
       "name": "Cursor",
       "ok": false,
       "jobCount": 7,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1661,7 +1661,7 @@
     {
       "name": "Factory",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -1774,7 +1774,7 @@
       "name": "Firetiger",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -3411,7 +3411,7 @@
     {
       "name": "Nuro",
       "ok": true,
-      "jobCount": 9,
+      "jobCount": 8,
       "error": null,
       "stale": false
     },
@@ -4691,10 +4691,10 @@
     },
     {
       "name": "SpaceX",
-      "ok": true,
+      "ok": false,
       "jobCount": 282,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Speak",
@@ -25586,26 +25586,6 @@
       "firstSeen": "2026-11-12T19:50:19.643Z"
     },
     {
-      "id": "8360415",
-      "title": "Systems Engineering, New Grad 2027",
-      "location": "Mountain View, California (HQ)",
-      "team": null,
-      "url": "https://nuro.ai/careersitem?gh_jid=8360415",
-      "postedAt": "2026-11-12T19:34:27.000Z",
-      "key": "nuro:8360415",
-      "company": "Nuro",
-      "level": "new-grad",
-      "term": {
-        "label": "2027",
-        "seasons": [],
-        "year": 2027
-      },
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-12T19:40:21.156Z"
-    },
-    {
       "id": "8383795",
       "title": "Director of Engineering, Technical Infrastructure",
       "location": "Bellevue; Boca Raton; Boston; New York City",
@@ -37255,22 +37235,6 @@
         "us"
       ],
       "firstSeen": "2026-11-02T23:20:24.654Z"
-    },
-    {
-      "id": "48962b15-6796-4f34-a4ca-4cebe142103d",
-      "title": "Software Engineer, Federal",
-      "location": "United States",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/factory/48962b15-6796-4f34-a4ca-4cebe142103d",
-      "postedAt": "2026-11-02T22:50:18.406Z",
-      "key": "factory:48962b15-6796-4f34-a4ca-4cebe142103d",
-      "company": "Factory",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-02T23:00:26.708Z"
     },
     {
       "id": "R0019009",
