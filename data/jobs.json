@@ -1,11 +1,8 @@
 {
-  "generatedAt": "2026-12-02T17:10:20.707Z",
+  "generatedAt": "2026-12-02T17:20:19.326Z",
   "bootstrap": false,
-  "lastRunNewCount": 2,
-  "newKeys": [
-    "carrotfertility:6270410004",
-    "natera:6272204004"
-  ],
+  "lastRunNewCount": 0,
+  "newKeys": [],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -354,10 +351,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": false,
+      "ok": true,
       "jobCount": 2,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Arini",
@@ -1320,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -2951,10 +2948,10 @@
     },
     {
       "name": "Meesho",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "response was not valid JSON",
+      "stale": true
     },
     {
       "name": "Melio",
@@ -3086,7 +3083,7 @@
       "name": "Mistral AI",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 502 Bad Gateway",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -4479,7 +4476,7 @@
       "name": "Shiru",
       "ok": false,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -5681,10 +5678,10 @@
     },
     {
       "name": "Zoom",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Zscaler",
@@ -29070,7 +29067,7 @@
     },
     {
       "id": "8360497",
-      "title": "Software Engineer,  Financial Data & Payments",
+      "title": "Staff Software Engineer,  Financial Data & Payments",
       "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
       "team": null,
       "url": "https://job-boards.greenhouse.io/gusto/jobs/8360497",
