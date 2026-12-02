@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-02T15:51:02.030Z",
+  "generatedAt": "2026-12-02T16:00:40.049Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "kaizenlabs:e7d6c0e3-7d00-473e-b8aa-7ab70f61c101"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 103,
     "new-grad": 7,
-    "experienced": 2271
+    "experienced": 2272
   },
   "companies": [
     {
@@ -1317,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -2493,10 +2495,10 @@
     },
     {
       "name": "Jito",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Juicebox",
@@ -2536,7 +2538,7 @@
     {
       "name": "Kaizen Labs",
       "ok": true,
-      "jobCount": 4,
+      "jobCount": 5,
       "error": null,
       "stale": false
     },
@@ -4476,7 +4478,7 @@
       "name": "Shiru",
       "ok": false,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "e7d6c0e3-7d00-473e-b8aa-7ab70f61c101",
+      "title": "Cloud Security Engineer",
+      "location": "Washington, D.C.",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/kaizenlabs/e7d6c0e3-7d00-473e-b8aa-7ab70f61c101",
+      "postedAt": "2026-12-02T15:59:16.493Z",
+      "key": "kaizenlabs:e7d6c0e3-7d00-473e-b8aa-7ab70f61c101",
+      "company": "Kaizen Labs",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-02T16:00:40.049Z"
+    },
     {
       "id": "2902251d-8dba-49af-b6f8-8924e1033547",
       "title": "Senior Android Engineer, Connectivity ",
@@ -28370,7 +28388,7 @@
     {
       "id": "72330cb7-0357-4729-93d5-a19163567ea1",
       "title": "Senior Director, Engineering - ICM",
-      "location": "Remote (+1 more)",
+      "location": "Remote USA (+1 more)",
       "team": "Engineering Management Team",
       "url": "https://jobs.lever.co/captivateiq/72330cb7-0357-4729-93d5-a19163567ea1",
       "postedAt": "2026-11-10T01:06:39.664Z",
@@ -28380,8 +28398,7 @@
       "term": null,
       "regions": [
         "us",
-        "canada",
-        "remote"
+        "canada"
       ],
       "firstSeen": "2026-11-10T01:10:19.742Z"
     },
