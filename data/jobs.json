@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-02T15:10:22.114Z",
+  "generatedAt": "2026-12-02T15:20:20.719Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "affirm:8208590003"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -79,7 +81,7 @@
     {
       "name": "Affirm",
       "ok": true,
-      "jobCount": 38,
+      "jobCount": 39,
       "error": null,
       "stale": false
     },
@@ -351,10 +353,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 2,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -4691,10 +4693,10 @@
     },
     {
       "name": "SpaceX",
-      "ok": false,
-      "jobCount": 279,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "ok": true,
+      "jobCount": 278,
+      "error": null,
+      "stale": false
     },
     {
       "name": "Speak",
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8208590003",
+      "title": "Staff Software Engineer, Frontend (Marketing and Privacy Engineering)",
+      "location": "Remote Canada",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8208590003",
+      "postedAt": "2026-12-02T15:14:29.000Z",
+      "key": "affirm:8208590003",
+      "company": "Affirm",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-02T15:20:20.719Z"
+    },
     {
       "id": "06c9f91e-095a-461a-9144-8c3f2217edf6",
       "title": "Site Reliability Engineer - SWE",
@@ -8935,22 +8953,6 @@
         "us"
       ],
       "firstSeen": "2026-11-30T21:20:20.726Z"
-    },
-    {
-      "id": "8962668002",
-      "title": "Site Reliability Engineer (Hardware) ",
-      "location": "Memphis, TN",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8962668002?gh_jid=8962668002",
-      "postedAt": "2026-11-30T21:03:08.000Z",
-      "key": "spacex:8962668002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T21:10:22.341Z"
     },
     {
       "id": "8946067002",
