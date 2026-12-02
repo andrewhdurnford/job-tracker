@@ -1,19 +1,18 @@
 {
-  "generatedAt": "2026-12-02T16:30:25.620Z",
+  "generatedAt": "2026-12-02T16:40:21.240Z",
   "bootstrap": false,
-  "lastRunNewCount": 2,
+  "lastRunNewCount": 1,
   "newKeys": [
-    "docker:938da791-49e3-41e7-90d8-666f5fbe5753",
-    "toast:8403418"
+    "DocuSign:30510"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
-    "intern": 103,
+    "intern": 104,
     "new-grad": 7,
-    "experienced": 2271
+    "experienced": 2269
   },
   "companies": [
     {
@@ -677,7 +676,7 @@
     {
       "name": "Box",
       "ok": true,
-      "jobCount": 8,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -1426,7 +1425,7 @@
     {
       "name": "DocuSign",
       "ok": true,
-      "jobCount": 7,
+      "jobCount": 8,
       "error": null,
       "stale": false
     },
@@ -3772,7 +3771,7 @@
       "name": "Plaid",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -4829,7 +4828,7 @@
       "name": "Suger",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -5689,7 +5688,7 @@
     {
       "name": "Zscaler",
       "ok": true,
-      "jobCount": 22,
+      "jobCount": 21,
       "error": null,
       "stale": false
     },
@@ -5697,11 +5696,27 @@
       "name": "Zuma",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     }
   ],
   "jobs": [
+    {
+      "id": "30510",
+      "title": "Software Engineer Intern - Observability (Platform)",
+      "location": "US-Seattle-3rd",
+      "team": "University",
+      "url": "https://uscareers-docusign.icims.com/jobs/30510/login",
+      "postedAt": "2026-12-02T16:30:00.000Z",
+      "key": "DocuSign:30510",
+      "company": "DocuSign",
+      "level": "intern",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-02T16:40:21.240Z"
+    },
     {
       "id": "938da791-49e3-41e7-90d8-666f5fbe5753",
       "title": "Manager, Engineering, Infrastructure & Platform (West Coast Preferred)",
@@ -7492,22 +7507,6 @@
         "us"
       ],
       "firstSeen": "2026-12-01T15:50:21.564Z"
-    },
-    {
-      "id": "8351020",
-      "title": "Software Engineer III, Metadata Platform",
-      "location": "Redwood City, CA, United States",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/boxinc/jobs/8351020",
-      "postedAt": "2026-12-01T15:36:40.000Z",
-      "key": "boxinc:8351020",
-      "company": "Box",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-01T15:40:20.589Z"
     },
     {
       "id": "600d023f-734a-4d2b-a1cf-a4f47f711570",
@@ -37198,22 +37197,6 @@
         "us"
       ],
       "firstSeen": "2026-11-02T17:00:28.532Z"
-    },
-    {
-      "id": "5271597007",
-      "title": "Principal Software Development Engineer",
-      "location": "Santa Clara, California, USA",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5271597007",
-      "postedAt": "2026-11-02T16:30:41.000Z",
-      "key": "zscaler:5271597007",
-      "company": "Zscaler",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-02T16:40:26.989Z"
     },
     {
       "id": "R1004036",
