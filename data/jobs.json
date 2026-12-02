@@ -1,12 +1,9 @@
 {
-  "generatedAt": "2026-12-02T00:50:21.754Z",
+  "generatedAt": "2026-12-02T01:00:28.203Z",
   "bootstrap": false,
-  "lastRunNewCount": 4,
+  "lastRunNewCount": 1,
   "newKeys": [
-    "affirm:8207835003",
-    "affirm:8207833003",
-    "coupang:8416347",
-    "spacex:8967956002"
+    "coupang:8416336"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -15,7 +12,7 @@
   "levelCounts": {
     "intern": 104,
     "new-grad": 7,
-    "experienced": 2259
+    "experienced": 2260
   },
   "companies": [
     {
@@ -1204,7 +1201,7 @@
     {
       "name": "Coupang",
       "ok": true,
-      "jobCount": 8,
+      "jobCount": 9,
       "error": null,
       "stale": false
     },
@@ -4696,10 +4693,10 @@
     },
     {
       "name": "SpaceX",
-      "ok": true,
+      "ok": false,
       "jobCount": 274,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Speak",
@@ -5704,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8416336",
+      "title": "Senior Enterprise Data Governance Platform Engineer",
+      "location": "Mountain View, USA; Seattle, USA",
+      "team": null,
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8416336",
+      "postedAt": "2026-12-02T00:53:19.000Z",
+      "key": "coupang:8416336",
+      "company": "Coupang",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-02T01:00:28.203Z"
+    },
     {
       "id": "8207835003",
       "title": "Software Engineer II, Fullstack (Zero to One Labs)",
