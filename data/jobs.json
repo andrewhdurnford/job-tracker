@@ -1,8 +1,13 @@
 {
-  "generatedAt": "2026-12-02T01:50:17.846Z",
+  "generatedAt": "2026-12-02T02:00:31.338Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 4,
+  "newKeys": [
+    "affirm:8221921003",
+    "spacex:8967666002",
+    "spacex:8967954002",
+    "spacex:8967960002"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +15,7 @@
   "levelCounts": {
     "intern": 104,
     "new-grad": 7,
-    "experienced": 2263
+    "experienced": 2267
   },
   "companies": [
     {
@@ -79,7 +84,7 @@
     {
       "name": "Affirm",
       "ok": true,
-      "jobCount": 37,
+      "jobCount": 38,
       "error": null,
       "stale": false
     },
@@ -591,7 +596,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -780,7 +785,7 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -4691,10 +4696,10 @@
     },
     {
       "name": "SpaceX",
-      "ok": false,
-      "jobCount": 274,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "ok": true,
+      "jobCount": 277,
+      "error": null,
+      "stale": false
     },
     {
       "name": "Speak",
@@ -5699,6 +5704,70 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8967960002",
+      "title": "Sr. Software Engineer, Ads Serving",
+      "location": "Palo Alto, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8967960002?gh_jid=8967960002",
+      "postedAt": "2026-12-02T01:53:44.000Z",
+      "key": "spacex:8967960002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-02T02:00:31.338Z"
+    },
+    {
+      "id": "8221921003",
+      "title": "Software Engineer I, Fullstack (Disputes Platform)",
+      "location": "Remote US",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003",
+      "postedAt": "2026-12-02T01:53:33.000Z",
+      "key": "affirm:8221921003",
+      "company": "Affirm",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-02T02:00:31.338Z"
+    },
+    {
+      "id": "8967954002",
+      "title": "Sr. GNC Software Engineer (Starship)",
+      "location": "Starbase, TX",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8967954002?gh_jid=8967954002",
+      "postedAt": "2026-12-02T01:41:24.000Z",
+      "key": "spacex:8967954002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-02T02:00:31.338Z"
+    },
+    {
+      "id": "8967666002",
+      "title": "GNC Software Engineer (Starship)",
+      "location": "Starbase, TX",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8967666002?gh_jid=8967666002",
+      "postedAt": "2026-12-02T01:37:16.000Z",
+      "key": "spacex:8967666002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-02T02:00:31.338Z"
+    },
     {
       "id": "8431808",
       "title": "Sr. Manager, Platform and Detection Engineering",
