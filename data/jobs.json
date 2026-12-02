@@ -1,10 +1,8 @@
 {
-  "generatedAt": "2026-12-02T20:30:26.209Z",
+  "generatedAt": "2026-12-02T20:40:20.659Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
-  "newKeys": [
-    "temporal:ac5ef34f-98d9-4135-b1fd-697f8563a777"
-  ],
+  "lastRunNewCount": 0,
+  "newKeys": [],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -12,7 +10,7 @@
   "levelCounts": {
     "intern": 101,
     "new-grad": 5,
-    "experienced": 2274
+    "experienced": 2273
   },
   "companies": [
     {
@@ -4596,7 +4594,7 @@
     {
       "name": "Smartsheet",
       "ok": true,
-      "jobCount": 4,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -4693,10 +4691,10 @@
     },
     {
       "name": "SpaceX",
-      "ok": true,
+      "ok": false,
       "jobCount": 275,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Speak",
@@ -5638,10 +5636,10 @@
     },
     {
       "name": "Zendesk",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zerocater",
@@ -5680,10 +5678,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -37091,22 +37089,6 @@
       "postedAt": "2026-11-02T20:40:23.682Z",
       "key": "Nvidia:JR2023429",
       "company": "Nvidia",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-02T20:40:19.315Z"
-    },
-    {
-      "id": "8347710",
-      "title": "Software Engineer I (Remote Eligible) ",
-      "location": " -REMOTE, USA-",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8347710",
-      "postedAt": "2026-11-02T20:37:51.000Z",
-      "key": "smartsheet:8347710",
-      "company": "Smartsheet",
       "level": "experienced",
       "term": null,
       "regions": [
