@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-02T18:10:23.147Z",
+  "generatedAt": "2026-12-02T18:20:35.430Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "airbnb:8412761"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -114,7 +116,7 @@
     {
       "name": "Airbnb",
       "ok": true,
-      "jobCount": 8,
+      "jobCount": 9,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4726,10 +4728,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -5105,7 +5107,7 @@
     {
       "name": "Toast",
       "ok": true,
-      "jobCount": 14,
+      "jobCount": 13,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8412761",
+      "title": "Staff Machine Learning Engineer, AI Platform",
+      "location": "United States",
+      "team": null,
+      "url": "https://careers.airbnb.com/positions/8412761?gh_jid=8412761",
+      "postedAt": "2026-12-02T18:12:41.000Z",
+      "key": "airbnb:8412761",
+      "company": "Airbnb",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-02T18:20:35.430Z"
+    },
     {
       "id": "c1dc8243-f96e-4b32-8c83-9d993c648efb",
       "title": "Platform Engineer",
@@ -14691,22 +14709,6 @@
         "remote"
       ],
       "firstSeen": "2026-11-23T19:10:20.076Z"
-    },
-    {
-      "id": "8164283",
-      "title": "Software Engineer II, Consumer",
-      "location": "Remote, US",
-      "team": null,
-      "url": "https://careers.toasttab.com/jobs?gh_jid=8164283",
-      "postedAt": "2026-11-23T18:54:42.000Z",
-      "key": "toast:8164283",
-      "company": "Toast",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-02T17:50:25.224Z"
     },
     {
       "id": "5303374007",
