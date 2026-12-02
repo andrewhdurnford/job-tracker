@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-02T16:40:21.240Z",
+  "generatedAt": "2026-12-02T16:50:21.083Z",
   "bootstrap": false,
   "lastRunNewCount": 1,
   "newKeys": [
-    "DocuSign:30510"
+    "langchain:1c297289-0fab-442e-8382-ecb30241a2e2"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +12,7 @@
   "levelCounts": {
     "intern": 104,
     "new-grad": 7,
-    "experienced": 2269
+    "experienced": 2270
   },
   "companies": [
     {
@@ -1319,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -2678,7 +2678,7 @@
     {
       "name": "LangChain",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -3771,7 +3771,7 @@
       "name": "Plaid",
       "ok": false,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -4828,7 +4828,7 @@
       "name": "Suger",
       "ok": false,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -5696,11 +5696,27 @@
       "name": "Zuma",
       "ok": false,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
+      "error": "HTTP 404 Not Found",
       "stale": true
     }
   ],
   "jobs": [
+    {
+      "id": "1c297289-0fab-442e-8382-ecb30241a2e2",
+      "title": "Senior Front End Engineer, Enterprise Readiness & Identity",
+      "location": "New York, NY",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/langchain/1c297289-0fab-442e-8382-ecb30241a2e2",
+      "postedAt": "2026-12-02T16:44:39.036Z",
+      "key": "langchain:1c297289-0fab-442e-8382-ecb30241a2e2",
+      "company": "LangChain",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-02T16:50:21.083Z"
+    },
     {
       "id": "30510",
       "title": "Software Engineer Intern - Observability (Platform)",
@@ -17982,7 +17998,7 @@
     {
       "id": "d191fb3a-8489-4a49-89c1-b3df198e4671",
       "title": "Cleared Forward Deployed Engineer",
-      "location": "Denver, CO (+2 more)",
+      "location": "Denver, CO (+1 more)",
       "team": "Forward Deployed Engineering",
       "url": "https://jobs.ashbyhq.com/quindar/d191fb3a-8489-4a49-89c1-b3df198e4671",
       "postedAt": "2026-11-19T16:51:14.590Z",
