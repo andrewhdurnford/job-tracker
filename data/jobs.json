@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-02T17:20:19.326Z",
+  "generatedAt": "2026-12-02T17:30:29.230Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "cloudflare:8415925"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -351,10 +353,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 2,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -1010,7 +1012,7 @@
     {
       "name": "Cloudflare",
       "ok": true,
-      "jobCount": 30,
+      "jobCount": 31,
       "error": null,
       "stale": false
     },
@@ -2948,10 +2950,10 @@
     },
     {
       "name": "Meesho",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "response was not valid JSON",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Melio",
@@ -3769,7 +3771,7 @@
       "name": "Plaid",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -5343,7 +5345,7 @@
     {
       "name": "Vercel",
       "ok": true,
-      "jobCount": 7,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -5678,10 +5680,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8415925",
+      "title": "Head of Developer GTM",
+      "location": "AMER (+2 more)",
+      "team": "Developer Relations",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8415925?gh_jid=8415925",
+      "postedAt": "2026-12-02T17:27:04.000Z",
+      "key": "cloudflare:8415925",
+      "company": "Cloudflare",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "remote"
+      ],
+      "firstSeen": "2026-12-02T17:30:29.230Z"
+    },
     {
       "id": "6270410004",
       "title": "Software Engineer",
@@ -37196,22 +37214,6 @@
         "canada"
       ],
       "firstSeen": "2026-11-02T18:10:20.829Z"
-    },
-    {
-      "id": "6240736004",
-      "title": "Software Engineer, Compute",
-      "location": "Hybrid - San Francisco",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/6240736004",
-      "postedAt": "2026-11-02T17:26:43.000Z",
-      "key": "vercel:6240736004",
-      "company": "Vercel",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-02T17:30:25.725Z"
     },
     {
       "id": "R1004708",
