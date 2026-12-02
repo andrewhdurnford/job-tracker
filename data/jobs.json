@@ -1,8 +1,13 @@
 {
-  "generatedAt": "2026-12-02T17:40:28.941Z",
+  "generatedAt": "2026-12-02T17:50:25.224Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 4,
+  "newKeys": [
+    "openai:e9cf36bb-7663-4dd7-a3a4-f18628bb4703",
+    "rowspace:c1dc8243-f96e-4b32-8c83-9d993c648efb",
+    "rowspace:5245d6ee-ab14-494d-aa18-2619a59d3951",
+    "toast:8164283"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +15,7 @@
   "levelCounts": {
     "intern": 103,
     "new-grad": 7,
-    "experienced": 2270
+    "experienced": 2273
   },
   "companies": [
     {
@@ -1891,10 +1896,10 @@
     },
     {
       "name": "Freshworks",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Fulcrum",
@@ -3509,7 +3514,7 @@
     {
       "name": "OpenAI",
       "ok": true,
-      "jobCount": 56,
+      "jobCount": 57,
       "error": null,
       "stale": false
     },
@@ -4272,7 +4277,7 @@
     {
       "name": "Rowspace",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -4476,7 +4481,7 @@
       "name": "Shiru",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -5105,7 +5110,7 @@
     {
       "name": "Toast",
       "ok": true,
-      "jobCount": 13,
+      "jobCount": 14,
       "error": null,
       "stale": false
     },
@@ -5224,7 +5229,7 @@
     {
       "name": "Twilio",
       "ok": true,
-      "jobCount": 8,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5704,54 @@
     }
   ],
   "jobs": [
+    {
+      "id": "c1dc8243-f96e-4b32-8c83-9d993c648efb",
+      "title": "Platform Engineer",
+      "location": "San Francisco",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/rowspace/c1dc8243-f96e-4b32-8c83-9d993c648efb",
+      "postedAt": "2026-12-02T17:48:51.420Z",
+      "key": "rowspace:c1dc8243-f96e-4b32-8c83-9d993c648efb",
+      "company": "Rowspace",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-02T17:50:25.224Z"
+    },
+    {
+      "id": "5245d6ee-ab14-494d-aa18-2619a59d3951",
+      "title": "Platform Engineer",
+      "location": "New York City",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/rowspace/5245d6ee-ab14-494d-aa18-2619a59d3951",
+      "postedAt": "2026-12-02T17:48:38.402Z",
+      "key": "rowspace:5245d6ee-ab14-494d-aa18-2619a59d3951",
+      "company": "Rowspace",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-02T17:50:25.224Z"
+    },
+    {
+      "id": "e9cf36bb-7663-4dd7-a3a4-f18628bb4703",
+      "title": "Software Engineer, Workload Validation",
+      "location": "San Francisco",
+      "team": "Workload",
+      "url": "https://jobs.ashbyhq.com/openai/e9cf36bb-7663-4dd7-a3a4-f18628bb4703",
+      "postedAt": "2026-12-02T17:40:28.989Z",
+      "key": "openai:e9cf36bb-7663-4dd7-a3a4-f18628bb4703",
+      "company": "OpenAI",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-02T17:50:25.224Z"
+    },
     {
       "id": "8415925",
       "title": "Head of Developer GTM",
@@ -6849,22 +6902,6 @@
       "postedAt": "2026-12-01T20:20:22.473Z",
       "key": "ServiceTitan:JR116319",
       "company": "ServiceTitan",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-01T20:20:19.295Z"
-    },
-    {
-      "id": "8419044",
-      "title": "Software Engineer Platform Access L3",
-      "location": "Remote - US",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8419044",
-      "postedAt": "2026-12-01T20:15:21.000Z",
-      "key": "twilio:8419044",
-      "company": "Twilio",
       "level": "experienced",
       "term": null,
       "regions": [
@@ -14659,6 +14696,22 @@
         "remote"
       ],
       "firstSeen": "2026-11-23T19:10:20.076Z"
+    },
+    {
+      "id": "8164283",
+      "title": "Software Engineer II, Consumer",
+      "location": "Remote, US",
+      "team": null,
+      "url": "https://careers.toasttab.com/jobs?gh_jid=8164283",
+      "postedAt": "2026-11-23T18:54:42.000Z",
+      "key": "toast:8164283",
+      "company": "Toast",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-02T17:50:25.224Z"
     },
     {
       "id": "5303374007",
