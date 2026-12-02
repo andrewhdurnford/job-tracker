@@ -1,9 +1,10 @@
 {
-  "generatedAt": "2026-12-02T17:00:36.692Z",
+  "generatedAt": "2026-12-02T17:10:20.707Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 2,
   "newKeys": [
-    "natera:6272206004"
+    "carrotfertility:6270410004",
+    "natera:6272204004"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +13,7 @@
   "levelCounts": {
     "intern": 104,
     "new-grad": 7,
-    "experienced": 2270
+    "experienced": 2271
   },
   "companies": [
     {
@@ -830,7 +831,7 @@
     {
       "name": "Carrot Fertility",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -3085,7 +3086,7 @@
       "name": "Mistral AI",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "HTTP 502 Bad Gateway",
       "stale": true
     },
     {
@@ -3245,7 +3246,7 @@
     {
       "name": "Natera",
       "ok": true,
-      "jobCount": 13,
+      "jobCount": 14,
       "error": null,
       "stale": false
     },
@@ -4407,7 +4408,7 @@
     {
       "name": "SentinelOne",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -4478,7 +4479,7 @@
       "name": "Shiru",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -5701,6 +5702,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "6270410004",
+      "title": "Software Engineer",
+      "location": "Remote",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/carrotfertility/jobs/6270410004",
+      "postedAt": "2026-12-02T17:03:14.000Z",
+      "key": "carrotfertility:6270410004",
+      "company": "Carrot Fertility",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "remote"
+      ],
+      "firstSeen": "2026-12-02T17:10:20.707Z"
+    },
     {
       "id": "1c297289-0fab-442e-8382-ecb30241a2e2",
       "title": "Senior Front End Engineer, Enterprise Readiness & Identity",
@@ -7087,6 +7104,22 @@
         "us"
       ],
       "firstSeen": "2026-12-01T18:10:21.377Z"
+    },
+    {
+      "id": "6272204004",
+      "title": "Senior Software Engineer, Test Automation",
+      "location": "US Remote",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/natera/jobs/6272204004",
+      "postedAt": "2026-12-01T18:05:52.000Z",
+      "key": "natera:6272204004",
+      "company": "Natera",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-02T17:10:20.707Z"
     },
     {
       "id": "5298961007",
@@ -12112,7 +12145,7 @@
       "id": "fdb92624-9df4-4a0f-bc23-bfb60b69d7cb",
       "title": "Software Engineer, Safety Platform",
       "location": "San Francisco",
-      "team": "Security & IT",
+      "team": "Security",
       "url": "https://jobs.ashbyhq.com/ThinkingMachines/fdb92624-9df4-4a0f-bc23-bfb60b69d7cb",
       "postedAt": "2026-11-25T20:34:25.459Z",
       "key": "thinkingmachines:fdb92624-9df4-4a0f-bc23-bfb60b69d7cb",
@@ -37192,22 +37225,6 @@
       "postedAt": "2026-11-02T17:10:27.986Z",
       "key": "Capital One:R1004708",
       "company": "Capital One",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-02T17:10:24.466Z"
-    },
-    {
-      "id": "8161794003",
-      "title": "Director, Software Engineering, Agent Platform",
-      "location": "United States - Remote",
-      "team": null,
-      "url": "https://www.sentinelone.com/jobs/?gh_jid=8161794003",
-      "postedAt": "2026-11-02T17:02:35.000Z",
-      "key": "sentinellabs:8161794003",
-      "company": "SentinelOne",
       "level": "experienced",
       "term": null,
       "regions": [
