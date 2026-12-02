@@ -1,10 +1,8 @@
 {
-  "generatedAt": "2026-12-02T16:00:40.049Z",
+  "generatedAt": "2026-12-02T16:10:20.326Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
-  "newKeys": [
-    "kaizenlabs:e7d6c0e3-7d00-473e-b8aa-7ab70f61c101"
-  ],
+  "lastRunNewCount": 0,
+  "newKeys": [],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -12,7 +10,7 @@
   "levelCounts": {
     "intern": 103,
     "new-grad": 7,
-    "experienced": 2272
+    "experienced": 2271
   },
   "companies": [
     {
@@ -1319,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -2495,10 +2493,10 @@
     },
     {
       "name": "Jito",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Juicebox",
@@ -2901,10 +2899,10 @@
     },
     {
       "name": "Mashgin",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Mastra",
@@ -3643,10 +3641,10 @@
     },
     {
       "name": "Pendulum",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Pennylane",
@@ -4694,7 +4692,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 278,
+      "jobCount": 277,
       "error": null,
       "stale": false
     },
@@ -4828,7 +4826,7 @@
       "name": "Suger",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -5134,10 +5132,10 @@
     },
     {
       "name": "Tovala",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Town",
@@ -36834,22 +36832,6 @@
       "postedAt": "2026-11-02T20:37:51.000Z",
       "key": "smartsheet:8347710",
       "company": "Smartsheet",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-02T20:40:19.315Z"
-    },
-    {
-      "id": "8922361002",
-      "title": "Software Engineer (Starlink)",
-      "location": "Redmond, WA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8922361002?gh_jid=8922361002",
-      "postedAt": "2026-11-02T20:33:43.000Z",
-      "key": "spacex:8922361002",
-      "company": "SpaceX",
       "level": "experienced",
       "term": null,
       "regions": [
