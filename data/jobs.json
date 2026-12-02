@@ -1,8 +1,12 @@
 {
-  "generatedAt": "2026-12-02T14:20:23.390Z",
+  "generatedAt": "2026-12-02T14:30:25.714Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 3,
+  "newKeys": [
+    "peloton:8399965",
+    "revenuecat:06c9f91e-095a-461a-9144-8c3f2217edf6",
+    "snyk:fe5e0943-9f50-4061-b406-5c4d4b1a6610"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +14,7 @@
   "levelCounts": {
     "intern": 103,
     "new-grad": 7,
-    "experienced": 2269
+    "experienced": 2271
   },
   "companies": [
     {
@@ -591,7 +595,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -4181,7 +4185,7 @@
     {
       "name": "RevenueCat",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -4643,7 +4647,7 @@
     {
       "name": "Snyk",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -5678,10 +5682,10 @@
     },
     {
       "name": "Zoom",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Zscaler",
@@ -5699,6 +5703,54 @@
     }
   ],
   "jobs": [
+    {
+      "id": "06c9f91e-095a-461a-9144-8c3f2217edf6",
+      "title": "Site Reliability Engineer - SWE",
+      "location": "EMEA (+2 more)",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6",
+      "postedAt": "2026-12-02T14:28:33.855Z",
+      "key": "revenuecat:06c9f91e-095a-461a-9144-8c3f2217edf6",
+      "company": "RevenueCat",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-02T14:30:25.714Z"
+    },
+    {
+      "id": "8399965",
+      "title": "Data Scientist",
+      "location": "New York, New York",
+      "team": null,
+      "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399965",
+      "postedAt": "2026-12-02T14:26:32.000Z",
+      "key": "peloton:8399965",
+      "company": "Peloton",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-02T14:30:25.714Z"
+    },
+    {
+      "id": "fe5e0943-9f50-4061-b406-5c4d4b1a6610",
+      "title": "Senior Software Engineer",
+      "location": "United States - Boston Local",
+      "team": "R&D",
+      "url": "https://jobs.ashbyhq.com/Snyk/fe5e0943-9f50-4061-b406-5c4d4b1a6610",
+      "postedAt": "2026-12-02T14:24:00.679Z",
+      "key": "snyk:fe5e0943-9f50-4061-b406-5c4d4b1a6610",
+      "company": "Snyk",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-02T14:30:25.714Z"
+    },
     {
       "id": "32871",
       "title": "Software Engineer",
@@ -36454,22 +36506,6 @@
         "us"
       ],
       "firstSeen": "2026-11-02T23:00:26.708Z"
-    },
-    {
-      "id": "8304700",
-      "title": "Sr. AI Engineer (Full Stack)",
-      "location": "New York, New York",
-      "team": null,
-      "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8304700",
-      "postedAt": "2026-11-02T22:22:40.000Z",
-      "key": "peloton:8304700",
-      "company": "Peloton",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-02T22:30:24.103Z"
     },
     {
       "id": "ca222ecd-b659-4e3e-aee5-d85655c7bbc8",
