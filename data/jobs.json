@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-02T20:00:32.358Z",
+  "generatedAt": "2026-12-02T20:10:20.976Z",
   "bootstrap": false,
   "lastRunNewCount": 1,
   "newKeys": [
-    "coupang:8356962"
+    "zscaler:5290009007"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
-    "intern": 103,
+    "intern": 101,
     "new-grad": 5,
     "experienced": 2271
   },
@@ -438,7 +438,7 @@
     {
       "name": "Astro Mechanica",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 0,
       "error": null,
       "stale": false
     },
@@ -593,7 +593,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -782,7 +782,7 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -859,7 +859,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -2811,7 +2811,7 @@
     {
       "name": "Lucid Motors",
       "ok": true,
-      "jobCount": 19,
+      "jobCount": 18,
       "error": null,
       "stale": false
     },
@@ -3587,10 +3587,10 @@
     },
     {
       "name": "Palantir",
-      "ok": false,
+      "ok": true,
       "jobCount": 10,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Paradigm",
@@ -4693,10 +4693,10 @@
     },
     {
       "name": "SpaceX",
-      "ok": true,
+      "ok": false,
       "jobCount": 275,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Speak",
@@ -5688,7 +5688,7 @@
     {
       "name": "Zscaler",
       "ok": true,
-      "jobCount": 20,
+      "jobCount": 21,
       "error": null,
       "stale": false
     },
@@ -5701,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "5290009007",
+      "title": "Principal Software Development Engineer",
+      "location": "Santa Clara, California, USA",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5290009007",
+      "postedAt": "2026-12-02T20:05:51.000Z",
+      "key": "zscaler:5290009007",
+      "company": "Zscaler",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-02T20:10:20.976Z"
+    },
     {
       "id": "4760188005",
       "title": "Senior Platform Engineer",
@@ -6981,7 +6997,6 @@
       "level": "experienced",
       "term": null,
       "regions": [
-        "us",
         "canada"
       ],
       "firstSeen": "2026-12-01T20:40:22.350Z"
@@ -37050,54 +37065,6 @@
         "us"
       ],
       "firstSeen": "2026-11-02T20:40:19.315Z"
-    },
-    {
-      "id": "740cedb6-3c69-49c2-8662-7997799b8c87",
-      "title": "Software Engineering Intern",
-      "location": "San Francisco",
-      "team": "Internships",
-      "url": "https://jobs.ashbyhq.com/Astro-Mechanica/740cedb6-3c69-49c2-8662-7997799b8c87",
-      "postedAt": "2026-11-02T20:07:06.716Z",
-      "key": "astro-mechanica:740cedb6-3c69-49c2-8662-7997799b8c87",
-      "company": "Astro Mechanica",
-      "level": "intern",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-02T20:10:19.125Z"
-    },
-    {
-      "id": "746a6647-a07d-41ef-91e4-0dfe3a10800b",
-      "title": "Airframe/Structures Engineering Intern",
-      "location": "San Francisco",
-      "team": "Internships",
-      "url": "https://jobs.ashbyhq.com/Astro-Mechanica/746a6647-a07d-41ef-91e4-0dfe3a10800b",
-      "postedAt": "2026-11-02T20:07:04.888Z",
-      "key": "astro-mechanica:746a6647-a07d-41ef-91e4-0dfe3a10800b",
-      "company": "Astro Mechanica",
-      "level": "intern",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-02T20:10:19.125Z"
-    },
-    {
-      "id": "5279158007",
-      "title": "Staff Software Development Engineer In Test, Platform Software",
-      "location": "Newark, CA",
-      "team": null,
-      "url": "https://lucidmotors.com/careers/search/5279158007?gh_jid=5279158007",
-      "postedAt": "2026-11-02T20:02:08.000Z",
-      "key": "lucidmotors:5279158007",
-      "company": "Lucid Motors",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-02T20:10:19.125Z"
     },
     {
       "id": "JR2024713",
