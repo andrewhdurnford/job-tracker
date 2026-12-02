@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-02T02:50:21.822Z",
+  "generatedAt": "2026-12-02T03:00:39.724Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "strava:8f4937e3-fe33-4fc2-a97d-4b9e90f77e2f"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 104,
     "new-grad": 7,
-    "experienced": 2268
+    "experienced": 2269
   },
   "companies": [
     {
@@ -1317,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4691,10 +4693,10 @@
     },
     {
       "name": "SpaceX",
-      "ok": false,
+      "ok": true,
       "jobCount": 277,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Speak",
@@ -4790,7 +4792,7 @@
     {
       "name": "Strava",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8f4937e3-fe33-4fc2-a97d-4b9e90f77e2f",
+      "title": "Senior Engineer II, Privacy and Identity (Fullstack)",
+      "location": "Strava SF",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/Strava/8f4937e3-fe33-4fc2-a97d-4b9e90f77e2f",
+      "postedAt": "2026-12-02T03:00:04.983Z",
+      "key": "strava:8f4937e3-fe33-4fc2-a97d-4b9e90f77e2f",
+      "company": "Strava",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-02T03:00:39.724Z"
+    },
     {
       "id": "8329091",
       "title": "Senior Software Engineer, Developer Infrastructure -I5",
