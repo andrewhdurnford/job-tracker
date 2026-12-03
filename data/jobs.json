@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-03T17:10:19.915Z",
+  "generatedAt": "2026-12-03T17:20:38.546Z",
   "bootstrap": false,
   "lastRunNewCount": 2,
   "newKeys": [
-    "duolingo:8970778002",
-    "fastly:8441910"
+    "coinbase:8431811",
+    "uipath:5bcb660f-696d-4649-a3fd-e91b3addcdea"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -13,7 +13,7 @@
   "levelCounts": {
     "intern": 100,
     "new-grad": 5,
-    "experienced": 2286
+    "experienced": 2288
   },
   "companies": [
     {
@@ -1055,7 +1055,7 @@
     {
       "name": "Coinbase",
       "ok": true,
-      "jobCount": 20,
+      "jobCount": 21,
       "error": null,
       "stale": false
     },
@@ -4829,7 +4829,7 @@
       "name": "Suger",
       "ok": false,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -5255,7 +5255,7 @@
     {
       "name": "UiPath",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -5422,10 +5422,10 @@
     },
     {
       "name": "Volta Labs",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Vori",
@@ -5702,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8431811",
+      "title": "Staff Software Engineer, Security Platform",
+      "location": "Remote - USA",
+      "team": null,
+      "url": "https://www.coinbase.com/careers/positions/8431811?gh_jid=8431811",
+      "postedAt": "2026-12-03T17:17:30.000Z",
+      "key": "coinbase:8431811",
+      "company": "Coinbase",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-03T17:20:38.546Z"
+    },
+    {
+      "id": "5bcb660f-696d-4649-a3fd-e91b3addcdea",
+      "title": "Senior Director of Engineering, SRE",
+      "location": "Bellevue",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/uipath/5bcb660f-696d-4649-a3fd-e91b3addcdea",
+      "postedAt": "2026-12-03T17:14:15.823Z",
+      "key": "uipath:5bcb660f-696d-4649-a3fd-e91b3addcdea",
+      "company": "UiPath",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-03T17:20:38.546Z"
+    },
     {
       "id": "8970778002",
       "title": "Senior Engineering Manager, Client Platform - Application Stability and Performance",
