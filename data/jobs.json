@@ -1,8 +1,12 @@
 {
-  "generatedAt": "2026-12-03T15:50:23.281Z",
+  "generatedAt": "2026-12-03T16:00:34.933Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 3,
+  "newKeys": [
+    "thetradedesk:5316022007",
+    "thetradedesk:5306725007",
+    "thetradedesk:5316020007"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +14,7 @@
   "levelCounts": {
     "intern": 100,
     "new-grad": 5,
-    "experienced": 2289
+    "experienced": 2292
   },
   "companies": [
     {
@@ -757,10 +761,10 @@
     },
     {
       "name": "Canary Technologies",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Candid Health",
@@ -2248,10 +2252,10 @@
     },
     {
       "name": "Houzz",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "HubSpot",
@@ -3151,10 +3155,10 @@
     },
     {
       "name": "Multiply Labs",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Mutiny",
@@ -3991,10 +3995,10 @@
     },
     {
       "name": "Quartzy",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Quicknode",
@@ -4476,7 +4480,7 @@
       "name": "Shiru",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -4691,10 +4695,10 @@
     },
     {
       "name": "SpaceX",
-      "ok": false,
+      "ok": true,
       "jobCount": 288,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Speak",
@@ -5034,10 +5038,10 @@
     },
     {
       "name": "Tempus AI",
-      "ok": false,
+      "ok": true,
       "jobCount": 2,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Tennr",
@@ -5056,7 +5060,7 @@
     {
       "name": "The Trade Desk",
       "ok": true,
-      "jobCount": 17,
+      "jobCount": 20,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5703,54 @@
     }
   ],
   "jobs": [
+    {
+      "id": "5316022007",
+      "title": " Senior Applied Scientist, Predictive Clearing ",
+      "location": "Bellevue",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5316022007",
+      "postedAt": "2026-12-03T15:53:08.000Z",
+      "key": "thetradedesk:5316022007",
+      "company": "The Trade Desk",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-03T16:00:34.933Z"
+    },
+    {
+      "id": "5316020007",
+      "title": "Senior Applied Scientist, Predictive Clearing ",
+      "location": "Boulder",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5316020007",
+      "postedAt": "2026-12-03T15:52:37.000Z",
+      "key": "thetradedesk:5316020007",
+      "company": "The Trade Desk",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-03T16:00:34.933Z"
+    },
+    {
+      "id": "5306725007",
+      "title": "Senior Applied Scientist, Predictive Clearing ",
+      "location": "New York",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5306725007",
+      "postedAt": "2026-12-03T15:51:56.000Z",
+      "key": "thetradedesk:5306725007",
+      "company": "The Trade Desk",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-03T16:00:34.933Z"
+    },
     {
       "id": "2c5a7784-5f89-44f8-bea1-8db56f585fad",
       "title": "Value Engineering Lead, East",
