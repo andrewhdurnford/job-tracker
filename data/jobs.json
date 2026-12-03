@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-03T03:40:23.325Z",
+  "generatedAt": "2026-12-03T03:50:27.886Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "chainguard:4733549006"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 101,
     "new-grad": 5,
-    "experienced": 2285
+    "experienced": 2286
   },
   "companies": [
     {
@@ -351,10 +353,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": false,
+      "ok": true,
       "jobCount": 2,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Arini",
@@ -877,7 +879,7 @@
     {
       "name": "Chainguard",
       "ok": true,
-      "jobCount": 8,
+      "jobCount": 9,
       "error": null,
       "stale": false
     },
@@ -1485,10 +1487,10 @@
     },
     {
       "name": "Duolingo",
-      "ok": false,
+      "ok": true,
       "jobCount": 5,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Dyneti Technologies",
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "4733549006",
+      "title": "Senior Software Engineer, Developer Platform",
+      "location": "United States - Remote",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/chainguard/jobs/4733549006",
+      "postedAt": "2026-12-03T03:43:27.000Z",
+      "key": "chainguard:4733549006",
+      "company": "Chainguard",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-03T03:50:27.886Z"
+    },
     {
       "id": "1fcff8ac-eb85-47f9-9206-62937dcb1f3b",
       "title": "Software Engineer, Inference Services - Multicloud",
