@@ -1,9 +1,12 @@
 {
-  "generatedAt": "2026-12-03T17:50:21.127Z",
+  "generatedAt": "2026-12-03T18:00:34.979Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 4,
   "newKeys": [
-    "pronto:8970875002"
+    "cloudflare:8435199",
+    "gusto:8230900",
+    "thumbtack:f8e13e37-c559-49e1-9b52-5871ce5cf2ae",
+    "thumbtack:a642325b-bda0-4279-b285-455168f19e70"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +15,7 @@
   "levelCounts": {
     "intern": 100,
     "new-grad": 4,
-    "experienced": 2287
+    "experienced": 2290
   },
   "companies": [
     {
@@ -158,7 +161,7 @@
     {
       "name": "Albedo",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 0,
       "error": null,
       "stale": false
     },
@@ -1012,7 +1015,7 @@
     {
       "name": "Cloudflare",
       "ok": true,
-      "jobCount": 33,
+      "jobCount": 34,
       "error": null,
       "stale": false
     },
@@ -1319,10 +1322,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -2104,7 +2107,7 @@
     {
       "name": "Gusto",
       "ok": true,
-      "jobCount": 10,
+      "jobCount": 11,
       "error": null,
       "stale": false
     },
@@ -5079,7 +5082,7 @@
     {
       "name": "Thumbtack",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 8,
       "error": null,
       "stale": false
     },
@@ -5701,6 +5704,70 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8435199",
+      "title": "Zero Day Engineer",
+      "location": "Austin, TX (+3 more)",
+      "team": "Engineering",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8435199?gh_jid=8435199",
+      "postedAt": "2026-12-03T17:56:27.000Z",
+      "key": "cloudflare:8435199",
+      "company": "Cloudflare",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-03T18:00:34.979Z"
+    },
+    {
+      "id": "a642325b-bda0-4279-b285-455168f19e70",
+      "title": "Full-Stack Engineer, AI Platform",
+      "location": "Remote, Ontario (+1 more)",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/thumbtack/a642325b-bda0-4279-b285-455168f19e70",
+      "postedAt": "2026-12-03T17:53:18.588Z",
+      "key": "thumbtack:a642325b-bda0-4279-b285-455168f19e70",
+      "company": "Thumbtack",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-03T18:00:34.979Z"
+    },
+    {
+      "id": "f8e13e37-c559-49e1-9b52-5871ce5cf2ae",
+      "title": "Full-Stack Engineer, AI Platform",
+      "location": "Remote, United States",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/thumbtack/f8e13e37-c559-49e1-9b52-5871ce5cf2ae",
+      "postedAt": "2026-12-03T17:53:15.385Z",
+      "key": "thumbtack:f8e13e37-c559-49e1-9b52-5871ce5cf2ae",
+      "company": "Thumbtack",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-03T18:00:34.979Z"
+    },
+    {
+      "id": "8230900",
+      "title": "Staff Software Engineer, Unified Service Platform",
+      "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8230900",
+      "postedAt": "2026-12-03T17:51:00.000Z",
+      "key": "gusto:8230900",
+      "company": "Gusto",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-03T18:00:34.979Z"
+    },
     {
       "id": "8970875002",
       "title": "Staff Firmware Engineer",
@@ -19516,22 +19583,6 @@
         "us"
       ],
       "firstSeen": "2026-11-19T16:40:20.683Z"
-    },
-    {
-      "id": "4514680009",
-      "title": "Flight Software Engineer",
-      "location": "Broomfield, CO",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/albedo/jobs/4514680009",
-      "postedAt": "2026-11-19T16:23:41.000Z",
-      "key": "albedo:4514680009",
-      "company": "Albedo",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-19T16:30:24.526Z"
     },
     {
       "id": "fe895753-ca89-4266-ab5c-85cb39950cee",
