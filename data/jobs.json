@@ -1,11 +1,9 @@
 {
-  "generatedAt": "2026-12-03T01:40:18.699Z",
+  "generatedAt": "2026-12-03T01:50:18.785Z",
   "bootstrap": false,
-  "lastRunNewCount": 3,
+  "lastRunNewCount": 1,
   "newKeys": [
-    "openai:6a54037b-0a71-497c-b665-a9c35a806a19",
-    "spacex:8970010002",
-    "stabilityai:5057663101"
+    "spacex:8969606002"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -14,7 +12,7 @@
   "levelCounts": {
     "intern": 101,
     "new-grad": 5,
-    "experienced": 2290
+    "experienced": 2289
   },
   "companies": [
     {
@@ -1321,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -2295,7 +2293,7 @@
     {
       "name": "Human Interest",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 0,
       "error": null,
       "stale": false
     },
@@ -4108,7 +4106,7 @@
     {
       "name": "Reddit",
       "ok": true,
-      "jobCount": 13,
+      "jobCount": 12,
       "error": null,
       "stale": false
     },
@@ -4696,7 +4694,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 287,
+      "jobCount": 288,
       "error": null,
       "stale": false
     },
@@ -5703,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8969606002",
+      "title": "Build Engineer (Enterprise Products)",
+      "location": "Redmond, WA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8969606002?gh_jid=8969606002",
+      "postedAt": "2026-12-03T01:41:58.000Z",
+      "key": "spacex:8969606002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-03T01:50:18.785Z"
+    },
     {
       "id": "6a54037b-0a71-497c-b665-a9c35a806a19",
       "title": "Learning Specialist, Forward-Deployed Engineering",
@@ -27759,22 +27773,6 @@
       "firstSeen": "2026-11-11T06:50:20.174Z"
     },
     {
-      "id": "8360535",
-      "title": "Sr Software Engineer - Builder Tools",
-      "location": "United States, Remote",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/humaninterest/jobs/8360535",
-      "postedAt": "2026-11-11T06:36:47.000Z",
-      "key": "humaninterest:8360535",
-      "company": "Human Interest",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-11T06:40:19.676Z"
-    },
-    {
       "id": "6255083004",
       "title": "Staff Applied AI Engineer - Pre-Sales",
       "location": "New York City, NY (Hybrid); San Francisco, CA (Hybrid); United States (Remote)",
@@ -37271,22 +37269,6 @@
         "canada"
       ],
       "firstSeen": "2026-11-03T02:20:19.544Z"
-    },
-    {
-      "id": "8282748",
-      "title": "Senior Staff Applied Scientist, Science Platform",
-      "location": "Remote - United States",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8282748",
-      "postedAt": "2026-11-03T01:41:23.000Z",
-      "key": "reddit:8282748",
-      "company": "Reddit",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-03T01:50:19.446Z"
     },
     {
       "id": "JR2026396",
