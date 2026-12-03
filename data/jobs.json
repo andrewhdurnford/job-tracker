@@ -1,15 +1,8 @@
 {
-  "generatedAt": "2026-12-03T09:50:22.339Z",
+  "generatedAt": "2026-12-03T10:00:30.740Z",
   "bootstrap": false,
-  "lastRunNewCount": 6,
-  "newKeys": [
-    "grafanalabs:6256075004",
-    "grafanalabs:6256078004",
-    "grafanalabs:6261013004",
-    "grafanalabs:6256077004",
-    "grafanalabs:6256187004",
-    "grafanalabs:6256074004"
-  ],
+  "lastRunNewCount": 0,
+  "newKeys": [],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -1324,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -4483,7 +4476,7 @@
       "name": "Shiru",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
