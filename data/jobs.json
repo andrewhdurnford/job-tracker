@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-03T19:30:26.346Z",
+  "generatedAt": "2026-12-03T19:40:20.058Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "block:5485151008"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 100,
     "new-grad": 4,
-    "experienced": 2285
+    "experienced": 2284
   },
   "companies": [
     {
@@ -611,7 +613,7 @@
     {
       "name": "Block",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -1521,7 +1523,7 @@
     {
       "name": "Elastic",
       "ok": true,
-      "jobCount": 36,
+      "jobCount": 35,
       "error": null,
       "stale": false
     },
@@ -3886,10 +3888,10 @@
     },
     {
       "name": "Procore",
-      "ok": true,
+      "ok": false,
       "jobCount": 11,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Prodigal",
@@ -4237,7 +4239,7 @@
     {
       "name": "Roblox",
       "ok": true,
-      "jobCount": 43,
+      "jobCount": 42,
       "error": null,
       "stale": false
     },
@@ -4432,10 +4434,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": false,
+      "ok": true,
       "jobCount": 3,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Sesame",
@@ -4726,10 +4728,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Spruce Systems",
@@ -12633,22 +12635,6 @@
         "us"
       ],
       "firstSeen": "2026-11-30T04:10:19.340Z"
-    },
-    {
-      "id": "8412060",
-      "title": "Senior Developer Experience (DevEx) Engineer - AI Tooling - Platform Engineering Productivity",
-      "location": "United States",
-      "team": null,
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8412060&gh_jid=8412060",
-      "postedAt": "2026-11-30T03:38:23.000Z",
-      "key": "elastic:8412060",
-      "company": "Elastic",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-03T14:50:20.589Z"
     },
     {
       "id": "5309022007",
@@ -22269,6 +22255,22 @@
         "remote"
       ],
       "firstSeen": "2026-11-17T16:00:32.824Z"
+    },
+    {
+      "id": "5485151008",
+      "title": "Sales Compensation Systems & Data Engineer",
+      "location": "Bay Area, CA, United States of America",
+      "team": null,
+      "url": "http://block.xyz/careers/jobs/5485151008?gh_jid=5485151008",
+      "postedAt": "2026-11-17T15:46:55.000Z",
+      "key": "block:5485151008",
+      "company": "Block",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-03T19:40:20.058Z"
     },
     {
       "id": "8383586",
@@ -37002,22 +37004,6 @@
         "us"
       ],
       "firstSeen": "2026-11-03T19:50:28.249Z"
-    },
-    {
-      "id": "8325759",
-      "title": "Software Engineer, Engine Productivity",
-      "location": "San Mateo, CA, United States",
-      "team": null,
-      "url": "https://careers.roblox.com/jobs/8325759?gh_jid=8325759",
-      "postedAt": "2026-11-03T19:34:49.000Z",
-      "key": "roblox:8325759",
-      "company": "Roblox",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-03T19:40:26.859Z"
     },
     {
       "id": "R1005054",
