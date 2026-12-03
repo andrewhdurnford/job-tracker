@@ -1,9 +1,11 @@
 {
-  "generatedAt": "2026-12-03T01:30:25.798Z",
+  "generatedAt": "2026-12-03T01:40:18.699Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 3,
   "newKeys": [
-    "supabase:e734d69e-0fc4-4081-8c93-8de0f36f53bc"
+    "openai:6a54037b-0a71-497c-b665-a9c35a806a19",
+    "spacex:8970010002",
+    "stabilityai:5057663101"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +14,7 @@
   "levelCounts": {
     "intern": 101,
     "new-grad": 5,
-    "experienced": 2288
+    "experienced": 2290
   },
   "companies": [
     {
@@ -200,7 +202,7 @@
     {
       "name": "Alpaca",
       "ok": true,
-      "jobCount": 4,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -1319,10 +1321,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -3511,7 +3513,7 @@
     {
       "name": "OpenAI",
       "ok": true,
-      "jobCount": 59,
+      "jobCount": 60,
       "error": null,
       "stale": false
     },
@@ -4693,10 +4695,10 @@
     },
     {
       "name": "SpaceX",
-      "ok": false,
-      "jobCount": 286,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "ok": true,
+      "jobCount": 287,
+      "error": null,
+      "stale": false
     },
     {
       "name": "Speak",
@@ -4757,7 +4759,7 @@
     {
       "name": "Stability AI",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -5701,6 +5703,54 @@
     }
   ],
   "jobs": [
+    {
+      "id": "6a54037b-0a71-497c-b665-a9c35a806a19",
+      "title": "Learning Specialist, Forward-Deployed Engineering",
+      "location": "San Francisco",
+      "team": "Technical Success",
+      "url": "https://jobs.ashbyhq.com/openai/6a54037b-0a71-497c-b665-a9c35a806a19",
+      "postedAt": "2026-12-03T01:36:25.535Z",
+      "key": "openai:6a54037b-0a71-497c-b665-a9c35a806a19",
+      "company": "OpenAI",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-03T01:40:18.699Z"
+    },
+    {
+      "id": "5057663101",
+      "title": "Senior Backend Engineer, Platform & API",
+      "location": "United States ",
+      "team": null,
+      "url": "https://job-boards.eu.greenhouse.io/stabilityai/jobs/5057663101",
+      "postedAt": "2026-12-03T01:36:17.000Z",
+      "key": "stabilityai:5057663101",
+      "company": "Stability AI",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-03T01:40:18.699Z"
+    },
+    {
+      "id": "8970010002",
+      "title": "RF Front-End Module Design Engineer (RFIC Engineering)",
+      "location": "Redmond, WA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8970010002?gh_jid=8970010002",
+      "postedAt": "2026-12-03T01:29:56.000Z",
+      "key": "spacex:8970010002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-03T01:40:18.699Z"
+    },
     {
       "id": "e734d69e-0fc4-4081-8c93-8de0f36f53bc",
       "title": "Engineering Manager - Data API",
@@ -37237,22 +37287,6 @@
         "us"
       ],
       "firstSeen": "2026-11-03T01:50:19.446Z"
-    },
-    {
-      "id": "6241656004",
-      "title": "AI Security Engineer",
-      "location": "Remote -  Americas ",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/alpaca/jobs/6241656004",
-      "postedAt": "2026-11-03T01:32:57.000Z",
-      "key": "alpaca:6241656004",
-      "company": "Alpaca",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "remote"
-      ],
-      "firstSeen": "2026-11-03T01:40:19.386Z"
     },
     {
       "id": "JR2026396",
