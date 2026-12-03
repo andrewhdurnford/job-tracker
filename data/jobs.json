@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:20:19.246Z",
+  "generatedAt": "2026-12-03T07:30:36.116Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 100,
     "new-grad": 5,
-    "experienced": 2286
+    "experienced": 2285
   },
   "companies": [
     {
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -3915,7 +3915,7 @@
     {
       "name": "Promise",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -4691,10 +4691,10 @@
     },
     {
       "name": "SpaceX",
-      "ok": false,
+      "ok": true,
       "jobCount": 288,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Speak",
@@ -4726,10 +4726,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -37162,22 +37162,6 @@
         "us"
       ],
       "firstSeen": "2026-11-03T08:00:28.718Z"
-    },
-    {
-      "id": "ac4259d7-1276-440f-b918-851ef3e0faa5",
-      "title": "Forward Deployed Engineer",
-      "location": "San Francisco",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/Promise/ac4259d7-1276-440f-b918-851ef3e0faa5",
-      "postedAt": "2026-11-03T07:29:39.150Z",
-      "key": "promise:ac4259d7-1276-440f-b918-851ef3e0faa5",
-      "company": "Promise",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-03T07:40:19.549Z"
     },
     {
       "id": "R30528",
