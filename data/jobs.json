@@ -1,10 +1,8 @@
 {
-  "generatedAt": "2026-12-03T20:50:26.121Z",
+  "generatedAt": "2026-12-03T21:00:29.766Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
-  "newKeys": [
-    "fieldguide:a6d776ef-a66f-47b8-bcaf-ecdee5cf8651"
-  ],
+  "lastRunNewCount": 0,
+  "newKeys": [],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -12,7 +10,7 @@
   "levelCounts": {
     "intern": 100,
     "new-grad": 4,
-    "experienced": 2282
+    "experienced": 2278
   },
   "companies": [
     {
@@ -305,7 +303,7 @@
     {
       "name": "Anthropic",
       "ok": true,
-      "jobCount": 31,
+      "jobCount": 30,
       "error": null,
       "stale": false
     },
@@ -1887,7 +1885,7 @@
     {
       "name": "Freshpaint",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 0,
       "error": null,
       "stale": false
     },
@@ -2033,10 +2031,10 @@
     },
     {
       "name": "Gopuff",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "GovDash",
@@ -3329,7 +3327,7 @@
     {
       "name": "Nextdoor",
       "ok": true,
-      "jobCount": 7,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -4659,7 +4657,7 @@
     {
       "name": "SoFi",
       "ok": true,
-      "jobCount": 4,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -5680,10 +5678,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -28810,22 +28808,6 @@
       "firstSeen": "2026-11-30T20:20:20.640Z"
     },
     {
-      "id": "8198249003",
-      "title": "Staff Software Engineer, Streaming and Workflows",
-      "location": "WA - Seattle;  CA - San Francisco",
-      "team": null,
-      "url": "https://sofi.com/careers/job/8198249003?gh_jid=8198249003",
-      "postedAt": "2026-11-10T23:07:18.000Z",
-      "key": "sofi:8198249003",
-      "company": "SoFi",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-10T23:09:37.050Z"
-    },
-    {
       "id": "JR2029541",
       "title": "Performance Engineering Intern, Platform Performance and Power -  Spring 2027",
       "location": "US, CA, Santa Clara",
@@ -36876,54 +36858,6 @@
         "us"
       ],
       "firstSeen": "2026-11-03T21:10:34.513Z"
-    },
-    {
-      "id": "8350937",
-      "title": "Senior Staff Software Engineer - Monetization",
-      "location": "US Remote",
-      "team": null,
-      "url": "https://about.nextdoor.com/careers-list/?gh_jid=8350937",
-      "postedAt": "2026-11-03T20:59:50.000Z",
-      "key": "nextdoor:8350937",
-      "company": "Nextdoor",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-03T21:00:30.492Z"
-    },
-    {
-      "id": "d6f0af53-fbd9-400f-ba46-26f65ee26478",
-      "title": "Support Engineer",
-      "location": "Remote - US",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/freshpaint/d6f0af53-fbd9-400f-ba46-26f65ee26478",
-      "postedAt": "2026-11-03T20:54:49.031Z",
-      "key": "freshpaint:d6f0af53-fbd9-400f-ba46-26f65ee26478",
-      "company": "Freshpaint",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-03T21:00:30.492Z"
-    },
-    {
-      "id": "5471361008",
-      "title": "Applied AI Architect, Beneficial Deployments (Global & Public Health)",
-      "location": "San Francisco, CA | New York City, NY",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471361008",
-      "postedAt": "2026-11-03T20:54:35.000Z",
-      "key": "anthropic:5471361008",
-      "company": "Anthropic",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-03T21:00:30.492Z"
     },
     {
       "id": "R1005036",
