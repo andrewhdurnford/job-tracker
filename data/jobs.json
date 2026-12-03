@@ -1,10 +1,9 @@
 {
-  "generatedAt": "2026-12-03T21:40:21.930Z",
+  "generatedAt": "2026-12-03T21:50:24.686Z",
   "bootstrap": false,
-  "lastRunNewCount": 2,
+  "lastRunNewCount": 1,
   "newKeys": [
-    "town:b93d4d6d-3d14-4793-aba6-3edda16151b1",
-    "town:00fb7080-3d11-404e-aff2-5794eef64d52"
+    "coupang:8436646"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -13,7 +12,7 @@
   "levelCounts": {
     "intern": 100,
     "new-grad": 4,
-    "experienced": 2275
+    "experienced": 2276
   },
   "companies": [
     {
@@ -1202,7 +1201,7 @@
     {
       "name": "Coupang",
       "ok": true,
-      "jobCount": 9,
+      "jobCount": 10,
       "error": null,
       "stale": false
     },
@@ -2659,7 +2658,7 @@
       "name": "Lago",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -2743,7 +2742,7 @@
       "name": "Lingo.dev",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -5702,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8436646",
+      "title": "Senior Staff Cloud Backend Engineer",
+      "location": "Seattle, USA",
+      "team": null,
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8436646",
+      "postedAt": "2026-12-03T21:43:23.000Z",
+      "key": "coupang:8436646",
+      "company": "Coupang",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-03T21:50:24.686Z"
+    },
     {
       "id": "00fb7080-3d11-404e-aff2-5794eef64d52",
       "title": "Security Engineer, AI Fraud and Abuse",
@@ -33135,7 +33150,7 @@
     },
     {
       "id": "735f26a3-9456-49e2-8f84-23804534cfe4",
-      "title": "Software Engineer, GPU Infrastructure",
+      "title": "Software Engineer, GPU Infrastructure ",
       "location": "Seattle (+3 more)",
       "team": "Engineering & Infra",
       "url": "https://jobs.ashbyhq.com/cohere/735f26a3-9456-49e2-8f84-23804534cfe4",
