@@ -1,9 +1,10 @@
 {
-  "generatedAt": "2026-12-03T15:20:21.293Z",
+  "generatedAt": "2026-12-03T15:30:25.366Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 2,
   "newKeys": [
-    "fivetran:8221931003"
+    "openai:2c5a7784-5f89-44f8-bea1-8db56f585fad",
+    "twilio:8419044"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +13,7 @@
   "levelCounts": {
     "intern": 100,
     "new-grad": 5,
-    "experienced": 2289
+    "experienced": 2290
   },
   "companies": [
     {
@@ -1564,10 +1565,10 @@
     },
     {
       "name": "Emi Labs",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Encord",
@@ -1789,7 +1790,7 @@
     {
       "name": "Fivetran",
       "ok": true,
-      "jobCount": 7,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -3511,7 +3512,7 @@
     {
       "name": "OpenAI",
       "ok": true,
-      "jobCount": 62,
+      "jobCount": 63,
       "error": null,
       "stale": false
     },
@@ -4693,10 +4694,10 @@
     },
     {
       "name": "SpaceX",
-      "ok": false,
+      "ok": true,
       "jobCount": 288,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Speak",
@@ -5226,7 +5227,7 @@
     {
       "name": "Twilio",
       "ok": true,
-      "jobCount": 7,
+      "jobCount": 8,
       "error": null,
       "stale": false
     },
@@ -5702,20 +5703,20 @@
   ],
   "jobs": [
     {
-      "id": "8221931003",
-      "title": "Principal Software Engineer",
-      "location": "Remote, Arizona, United States, AMER",
-      "team": null,
-      "url": "https://www.fivetran.com/careers/job?gh_jid=8221931003",
-      "postedAt": "2026-12-03T15:13:40.000Z",
-      "key": "fivetran:8221931003",
-      "company": "Fivetran",
+      "id": "2c5a7784-5f89-44f8-bea1-8db56f585fad",
+      "title": "Value Engineering Lead, East",
+      "location": "New York City",
+      "team": "Technical Success",
+      "url": "https://jobs.ashbyhq.com/openai/2c5a7784-5f89-44f8-bea1-8db56f585fad",
+      "postedAt": "2026-12-03T15:27:30.368Z",
+      "key": "openai:2c5a7784-5f89-44f8-bea1-8db56f585fad",
+      "company": "OpenAI",
       "level": "experienced",
       "term": null,
       "regions": [
         "us"
       ],
-      "firstSeen": "2026-12-03T15:20:21.293Z"
+      "firstSeen": "2026-12-03T15:30:25.366Z"
     },
     {
       "id": "f818fdb4-7802-4bbd-9d0b-b3deb883cf4a",
@@ -8201,6 +8202,22 @@
         "us"
       ],
       "firstSeen": "2026-12-01T20:30:22.730Z"
+    },
+    {
+      "id": "8419044",
+      "title": "Software Engineer Platform Access L3",
+      "location": "Remote - US",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8419044",
+      "postedAt": "2026-12-01T20:15:21.000Z",
+      "key": "twilio:8419044",
+      "company": "Twilio",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-03T15:30:25.366Z"
     },
     {
       "id": "d2df8a36-c628-4f39-9b18-f1ca9cc603ac",
