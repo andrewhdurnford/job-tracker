@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T04:40:23.652Z",
+  "generatedAt": "2026-12-03T04:50:19.678Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -8,7 +8,7 @@
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
-    "intern": 101,
+    "intern": 100,
     "new-grad": 5,
     "experienced": 2286
   },
@@ -114,7 +114,7 @@
     {
       "name": "Airbnb",
       "ok": true,
-      "jobCount": 8,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -5636,10 +5636,10 @@
     },
     {
       "name": "Zendesk",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zerocater",
@@ -20628,22 +20628,6 @@
         "us"
       ],
       "firstSeen": "2026-11-18T06:10:29.266Z"
-    },
-    {
-      "id": "8360478",
-      "title": "Software Engineering Intern (BS/MS)",
-      "location": "San Francisco, California",
-      "team": null,
-      "url": "https://careers.airbnb.com/positions/8360478?gh_jid=8360478",
-      "postedAt": "2026-11-18T05:00:14.000Z",
-      "key": "airbnb:8360478",
-      "company": "Airbnb",
-      "level": "intern",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-18T05:00:26.299Z"
     },
     {
       "id": "R_106870",
