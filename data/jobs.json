@@ -1,8 +1,11 @@
 {
-  "generatedAt": "2026-12-03T17:00:36.274Z",
+  "generatedAt": "2026-12-03T17:10:19.915Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 2,
+  "newKeys": [
+    "duolingo:8970778002",
+    "fastly:8441910"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -1317,10 +1320,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -1486,7 +1489,7 @@
     {
       "name": "Duolingo",
       "ok": true,
-      "jobCount": 5,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -1689,7 +1692,7 @@
     {
       "name": "Fastly",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -2172,7 +2175,7 @@
     {
       "name": "Harvey",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 5,
       "error": null,
       "stale": false
     },
@@ -2340,7 +2343,7 @@
     {
       "name": "Illumio",
       "ok": true,
-      "jobCount": 9,
+      "jobCount": 8,
       "error": null,
       "stale": false
     },
@@ -4476,7 +4479,7 @@
       "name": "Shiru",
       "ok": false,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -4826,7 +4829,7 @@
       "name": "Suger",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -5419,10 +5422,10 @@
     },
     {
       "name": "Volta Labs",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Vori",
@@ -5699,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8970778002",
+      "title": "Senior Engineering Manager, Client Platform - Application Stability and Performance",
+      "location": "New York, NY; Pittsburgh, PA",
+      "team": null,
+      "url": "https://careers.duolingo.com/jobs/8970778002?gh_jid=8970778002",
+      "postedAt": "2026-12-03T17:05:55.000Z",
+      "key": "duolingo:8970778002",
+      "company": "Duolingo",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-03T17:10:19.915Z"
+    },
+    {
+      "id": "8441910",
+      "title": "Senior Security Architect (FedRAMP)",
+      "location": "San Francisco, CA",
+      "team": null,
+      "url": "https://www.fastly.com/about/jobs/apply?gh_jid=8441910",
+      "postedAt": "2026-12-03T17:04:49.000Z",
+      "key": "fastly:8441910",
+      "company": "Fastly",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-03T17:10:19.915Z"
+    },
     {
       "id": "9f84f79a-a49a-421e-8844-01f698497b4b",
       "title": "Senior Robotics Infrastructure Engineer",
@@ -37098,38 +37133,6 @@
         "us"
       ],
       "firstSeen": "2026-11-03T17:24:06.445Z"
-    },
-    {
-      "id": "eb81e246-8f83-4d10-84d3-36e48c7470cf",
-      "title": "Staff Software Engineer",
-      "location": "HQ - Sunnyvale (Office)",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/illumio/eb81e246-8f83-4d10-84d3-36e48c7470cf",
-      "postedAt": "2026-11-03T17:01:45.218Z",
-      "key": "illumio:eb81e246-8f83-4d10-84d3-36e48c7470cf",
-      "company": "Illumio",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-03T17:10:22.123Z"
-    },
-    {
-      "id": "d18248c2-06dc-4e04-9ba6-965cfa9ba72b",
-      "title": "Staff Software Engineer, Full Stack (Frontend)",
-      "location": "San Francisco",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/harvey/d18248c2-06dc-4e04-9ba6-965cfa9ba72b",
-      "postedAt": "2026-11-03T17:00:44.421Z",
-      "key": "harvey:d18248c2-06dc-4e04-9ba6-965cfa9ba72b",
-      "company": "Harvey",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-03T17:10:22.123Z"
     },
     {
       "id": "JR202601180",
