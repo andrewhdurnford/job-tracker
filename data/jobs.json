@@ -1,12 +1,10 @@
 {
-  "generatedAt": "2026-12-03T18:00:34.979Z",
+  "generatedAt": "2026-12-03T18:10:21.274Z",
   "bootstrap": false,
-  "lastRunNewCount": 4,
+  "lastRunNewCount": 2,
   "newKeys": [
-    "cloudflare:8435199",
-    "gusto:8230900",
-    "thumbtack:f8e13e37-c559-49e1-9b52-5871ce5cf2ae",
-    "thumbtack:a642325b-bda0-4279-b285-455168f19e70"
+    "natera:6272204004",
+    "render:73de6dd2-1c55-4061-ae71-275e6dead00d"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -15,7 +13,7 @@
   "levelCounts": {
     "intern": 100,
     "new-grad": 4,
-    "experienced": 2290
+    "experienced": 2291
   },
   "companies": [
     {
@@ -1322,10 +1320,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -3248,7 +3246,7 @@
     {
       "name": "Natera",
       "ok": true,
-      "jobCount": 12,
+      "jobCount": 13,
       "error": null,
       "stale": false
     },
@@ -4158,7 +4156,7 @@
     {
       "name": "Render",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -5026,7 +5024,7 @@
     {
       "name": "Temporal",
       "ok": true,
-      "jobCount": 12,
+      "jobCount": 11,
       "error": null,
       "stale": false
     },
@@ -5704,6 +5702,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "73de6dd2-1c55-4061-ae71-275e6dead00d",
+      "title": "Software Engineer, Build Performance",
+      "location": "SF or Remote (US/Canada)",
+      "team": "Expansion",
+      "url": "https://jobs.ashbyhq.com/render/73de6dd2-1c55-4061-ae71-275e6dead00d",
+      "postedAt": "2026-12-03T18:04:49.198Z",
+      "key": "render:73de6dd2-1c55-4061-ae71-275e6dead00d",
+      "company": "Render",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-03T18:10:21.274Z"
+    },
     {
       "id": "8435199",
       "title": "Zero Day Engineer",
@@ -8739,6 +8753,22 @@
         "us"
       ],
       "firstSeen": "2026-12-01T18:10:21.377Z"
+    },
+    {
+      "id": "6272204004",
+      "title": "Senior Software Engineer, Test Automation",
+      "location": "US Remote",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/natera/jobs/6272204004",
+      "postedAt": "2026-12-01T18:05:52.000Z",
+      "key": "natera:6272204004",
+      "company": "Natera",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-03T18:10:21.274Z"
     },
     {
       "id": "5298961007",
@@ -37135,22 +37165,6 @@
         "us"
       ],
       "firstSeen": "2026-11-03T18:30:26.281Z"
-    },
-    {
-      "id": "25ab987b-b07e-424b-8ce9-eb10de739a7f",
-      "title": "Staff Software Engineer, Infrastructure Foundations",
-      "location": "United States (Remote)",
-      "team": "Foundations",
-      "url": "https://jobs.ashbyhq.com/temporal/25ab987b-b07e-424b-8ce9-eb10de739a7f",
-      "postedAt": "2026-11-03T18:08:38.335Z",
-      "key": "temporal:25ab987b-b07e-424b-8ce9-eb10de739a7f",
-      "company": "Temporal",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-03T18:10:26.442Z"
     },
     {
       "id": "R0018693",
