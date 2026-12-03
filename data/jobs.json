@@ -1,11 +1,9 @@
 {
-  "generatedAt": "2026-12-03T02:10:20.480Z",
+  "generatedAt": "2026-12-03T02:20:20.357Z",
   "bootstrap": false,
-  "lastRunNewCount": 3,
+  "lastRunNewCount": 1,
   "newKeys": [
-    "lucidmotors:5315211007",
-    "northwoodspace:37ca661e-e3ba-40af-875f-934c12bc82d6",
-    "northwoodspace:bf5f2418-3f14-4b89-8e2b-e286371f10f2"
+    "thinkingmachines:76b65cbd-7c47-4c59-bb7a-0763b1138131"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -1321,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4480,7 +4478,7 @@
       "name": "Shiru",
       "ok": false,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -4730,10 +4728,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -5025,7 +5023,7 @@
     {
       "name": "Temporal",
       "ok": true,
-      "jobCount": 15,
+      "jobCount": 14,
       "error": null,
       "stale": false
     },
@@ -5067,7 +5065,7 @@
     {
       "name": "Thinking Machines Lab",
       "ok": true,
-      "jobCount": 7,
+      "jobCount": 8,
       "error": null,
       "stale": false
     },
@@ -5682,10 +5680,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5703,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "76b65cbd-7c47-4c59-bb7a-0763b1138131",
+      "title": "Software Engineer, Safety Platform",
+      "location": "San Francisco",
+      "team": "Core Engineering",
+      "url": "https://jobs.ashbyhq.com/ThinkingMachines/76b65cbd-7c47-4c59-bb7a-0763b1138131",
+      "postedAt": "2026-12-03T02:12:28.303Z",
+      "key": "thinkingmachines:76b65cbd-7c47-4c59-bb7a-0763b1138131",
+      "company": "Thinking Machines Lab",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-03T02:20:20.357Z"
+    },
     {
       "id": "bf5f2418-3f14-4b89-8e2b-e286371f10f2",
       "title": "DevSecOps Engineer",
@@ -37302,23 +37316,6 @@
         "canada"
       ],
       "firstSeen": "2026-11-03T02:28:55.050Z"
-    },
-    {
-      "id": "86db065f-0f55-4985-b0f1-ce6a5e75f622",
-      "title": "Senior Software Engineer, Builder Platform",
-      "location": "United States (Remote) (+3 more)",
-      "team": "Builder Tools",
-      "url": "https://jobs.ashbyhq.com/temporal/86db065f-0f55-4985-b0f1-ce6a5e75f622",
-      "postedAt": "2026-11-03T02:19:42.315Z",
-      "key": "temporal:86db065f-0f55-4985-b0f1-ce6a5e75f622",
-      "company": "Temporal",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us",
-        "canada"
-      ],
-      "firstSeen": "2026-11-03T02:20:19.544Z"
     },
     {
       "id": "JR2026396",
