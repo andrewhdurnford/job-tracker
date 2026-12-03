@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-03T19:40:20.058Z",
+  "generatedAt": "2026-12-03T19:50:21.082Z",
   "bootstrap": false,
   "lastRunNewCount": 1,
   "newKeys": [
-    "block:5485151008"
+    "strava:c8b118fc-2c97-4826-99f4-0d1e61660462"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -1319,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -2342,7 +2342,7 @@
     {
       "name": "Illumio",
       "ok": true,
-      "jobCount": 8,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -3085,7 +3085,7 @@
       "name": "Mistral AI",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "HTTP 502 Bad Gateway",
       "stale": true
     },
     {
@@ -4434,10 +4434,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 3,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -4728,10 +4728,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -4792,7 +4792,7 @@
     {
       "name": "Strava",
       "ok": true,
-      "jobCount": 4,
+      "jobCount": 5,
       "error": null,
       "stale": false
     },
@@ -5701,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "c8b118fc-2c97-4826-99f4-0d1e61660462",
+      "title": "Senior Data Scientist ",
+      "location": "Strava SF",
+      "team": "Data and Insights",
+      "url": "https://jobs.ashbyhq.com/Strava/c8b118fc-2c97-4826-99f4-0d1e61660462",
+      "postedAt": "2026-12-03T19:40:59.318Z",
+      "key": "strava:c8b118fc-2c97-4826-99f4-0d1e61660462",
+      "company": "Strava",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-03T19:50:21.082Z"
+    },
     {
       "id": "8443378",
       "title": "Software Engineer II - Core Experience, Growth",
@@ -36982,22 +36998,6 @@
       "postedAt": "2026-11-03T19:50:32.023Z",
       "key": "Capital One:R1004925",
       "company": "Capital One",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-03T19:50:28.249Z"
-    },
-    {
-      "id": "182ad295-5ce7-4dfc-987b-19ad9b1040e0",
-      "title": "Sr. Staff Engineer",
-      "location": "HQ - Sunnyvale (Office)",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/illumio/182ad295-5ce7-4dfc-987b-19ad9b1040e0",
-      "postedAt": "2026-11-03T19:48:50.306Z",
-      "key": "illumio:182ad295-5ce7-4dfc-987b-19ad9b1040e0",
-      "company": "Illumio",
       "level": "experienced",
       "term": null,
       "regions": [
