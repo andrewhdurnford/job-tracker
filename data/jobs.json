@@ -1,13 +1,8 @@
 {
-  "generatedAt": "2026-12-04T17:50:19.937Z",
+  "generatedAt": "2026-12-04T17:59:39.145Z",
   "bootstrap": false,
-  "lastRunNewCount": 4,
-  "newKeys": [
-    "multiplylabs:1a6cf0ff-dcf9-4199-9637-c56f93255f7d",
-    "spotify:c71bde83-3569-4602-95ef-8bd438f24e56",
-    "spotify:47c5651e-c37c-4bcd-bee5-2a1e701b0c94",
-    "thetradedesk:5311354007"
-  ],
+  "lastRunNewCount": 0,
+  "newKeys": [],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -15,7 +10,7 @@
   "levelCounts": {
     "intern": 102,
     "new-grad": 4,
-    "experienced": 2242
+    "experienced": 2240
   },
   "companies": [
     {
@@ -596,7 +591,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -785,7 +780,7 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1322,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -3800,10 +3795,10 @@
     },
     {
       "name": "Poll Everywhere",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Polymath",
@@ -4697,7 +4692,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 285,
+      "jobCount": 283,
       "error": null,
       "stale": false
     },
@@ -5683,10 +5678,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -35993,38 +35988,6 @@
         "us"
       ],
       "firstSeen": "2026-11-04T18:10:31.756Z"
-    },
-    {
-      "id": "8928979002",
-      "title": "Sr. Software Engineer",
-      "location": "Bastrop, TX",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8928979002?gh_jid=8928979002",
-      "postedAt": "2026-11-04T17:56:26.000Z",
-      "key": "spacex:8928979002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-04T18:00:34.188Z"
-    },
-    {
-      "id": "8928938002",
-      "title": "Sr. Application Software Engineer, Manufacturing Systems",
-      "location": "Bastrop, TX",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8928938002?gh_jid=8928938002",
-      "postedAt": "2026-11-04T17:56:24.000Z",
-      "key": "spacex:8928938002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-04T18:00:34.188Z"
     },
     {
       "id": "JR2014995",
