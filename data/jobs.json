@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-04T15:20:20.211Z",
+  "generatedAt": "2026-12-04T15:30:24.245Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "lyft:8971624002"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 100,
     "new-grad": 4,
-    "experienced": 2255
+    "experienced": 2256
   },
   "companies": [
     {
@@ -351,10 +353,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 2,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -1317,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -2844,7 +2846,7 @@
     {
       "name": "Lyft",
       "ok": true,
-      "jobCount": 8,
+      "jobCount": 9,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8971624002",
+      "title": "Data Engineer - Corporate Data, Analytics & AI ",
+      "location": "Toronto, Canada",
+      "team": null,
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8971624002?gh_jid=8971624002",
+      "postedAt": "2026-12-04T15:26:20.000Z",
+      "key": "lyft:8971624002",
+      "company": "Lyft",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-04T15:30:24.245Z"
+    },
     {
       "id": "8216741003",
       "title": "Manager, Software Engineering (Capacity Modeling)",
