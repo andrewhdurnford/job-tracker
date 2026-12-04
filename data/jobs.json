@@ -1,8 +1,11 @@
 {
-  "generatedAt": "2026-12-04T03:40:19.720Z",
+  "generatedAt": "2026-12-04T03:50:20.473Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 2,
+  "newKeys": [
+    "boxinc:8306361",
+    "coupang:8439983"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +13,7 @@
   "levelCounts": {
     "intern": 100,
     "new-grad": 4,
-    "experienced": 2266
+    "experienced": 2267
   },
   "companies": [
     {
@@ -303,7 +306,7 @@
     {
       "name": "Anthropic",
       "ok": true,
-      "jobCount": 30,
+      "jobCount": 29,
       "error": null,
       "stale": false
     },
@@ -674,7 +677,7 @@
     {
       "name": "Box",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -1199,7 +1202,7 @@
     {
       "name": "Coupang",
       "ok": true,
-      "jobCount": 10,
+      "jobCount": 11,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1320,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -5699,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8306361",
+      "title": "Senior Software Engineer, Partner Integrations",
+      "location": "Redwood City, CA",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/boxinc/jobs/8306361",
+      "postedAt": "2026-12-04T03:47:52.000Z",
+      "key": "boxinc:8306361",
+      "company": "Box",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-04T03:50:20.473Z"
+    },
+    {
+      "id": "8439983",
+      "title": "Sr Staff Applied Scientist - Fulfillment Optimization (GOT)",
+      "location": "Seattle, USA",
+      "team": null,
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8439983",
+      "postedAt": "2026-12-04T03:42:17.000Z",
+      "key": "coupang:8439983",
+      "company": "Coupang",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-04T03:50:20.473Z"
+    },
     {
       "id": "5311682007",
       "title": "Software Support Engineer",
@@ -36525,22 +36560,6 @@
         "us"
       ],
       "firstSeen": "2026-11-04T06:10:18.760Z"
-    },
-    {
-      "id": "5472201008",
-      "title": "Staff+ Software Engineer, Platform Intelligence",
-      "location": "San Francisco, CA | New York City, NY",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5472201008",
-      "postedAt": "2026-11-04T03:49:38.000Z",
-      "key": "anthropic:5472201008",
-      "company": "Anthropic",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-04T03:50:19.153Z"
     },
     {
       "id": "JR2029104",
