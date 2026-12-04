@@ -1,9 +1,11 @@
 {
-  "generatedAt": "2026-12-04T20:50:26.796Z",
+  "generatedAt": "2026-12-04T21:00:35.874Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 3,
   "newKeys": [
-    "peloton:8399975"
+    "pagerduty:6268690004",
+    "thinkingmachines:998becdd-611f-44e5-a36d-bbfc13328ed9",
+    "thinkingmachines:61e7846c-afc3-41a1-93f5-37642f6a72a6"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -11,7 +13,7 @@
   "maxAgeDays": 30,
   "levelCounts": {
     "intern": 100,
-    "new-grad": 4,
+    "new-grad": 3,
     "experienced": 2227
   },
   "companies": [
@@ -438,7 +440,7 @@
     {
       "name": "Astro Mechanica",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -2671,7 +2673,7 @@
     {
       "name": "LanceDB",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -2811,7 +2813,7 @@
     {
       "name": "Lucid Motors",
       "ok": true,
-      "jobCount": 19,
+      "jobCount": 18,
       "error": null,
       "stale": false
     },
@@ -2950,10 +2952,10 @@
     },
     {
       "name": "Meesho",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Melio",
@@ -3574,7 +3576,7 @@
     {
       "name": "PagerDuty",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -3588,7 +3590,7 @@
     {
       "name": "Palantir",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 5,
       "error": null,
       "stale": false
     },
@@ -5065,7 +5067,7 @@
     {
       "name": "Thinking Machines Lab",
       "ok": true,
-      "jobCount": 7,
+      "jobCount": 9,
       "error": null,
       "stale": false
     },
@@ -5702,6 +5704,54 @@
   ],
   "jobs": [
     {
+      "id": "6268690004",
+      "title": "Senior Software Engineer - Notifications Experience Team ",
+      "location": "Toronto",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6268690004",
+      "postedAt": "2026-12-04T20:55:04.000Z",
+      "key": "pagerduty:6268690004",
+      "company": "PagerDuty",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-04T21:00:35.874Z"
+    },
+    {
+      "id": "61e7846c-afc3-41a1-93f5-37642f6a72a6",
+      "title": "Software Engineer, Systems Generalist",
+      "location": "San Francisco (+1 more)",
+      "team": "Core Engineering",
+      "url": "https://jobs.ashbyhq.com/ThinkingMachines/61e7846c-afc3-41a1-93f5-37642f6a72a6",
+      "postedAt": "2026-12-04T20:53:43.559Z",
+      "key": "thinkingmachines:61e7846c-afc3-41a1-93f5-37642f6a72a6",
+      "company": "Thinking Machines Lab",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-04T21:00:35.874Z"
+    },
+    {
+      "id": "998becdd-611f-44e5-a36d-bbfc13328ed9",
+      "title": "Software Engineer, Infrastructure",
+      "location": "San Francisco (+1 more)",
+      "team": "Core Engineering",
+      "url": "https://jobs.ashbyhq.com/ThinkingMachines/998becdd-611f-44e5-a36d-bbfc13328ed9",
+      "postedAt": "2026-12-04T20:53:24.064Z",
+      "key": "thinkingmachines:998becdd-611f-44e5-a36d-bbfc13328ed9",
+      "company": "Thinking Machines Lab",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-04T21:00:35.874Z"
+    },
+    {
       "id": "8399975",
       "title": "Field Quality Engineer III",
       "location": "New York, New York",
@@ -6197,22 +6247,6 @@
         "us"
       ],
       "firstSeen": "2026-12-04T03:50:20.473Z"
-    },
-    {
-      "id": "5311682007",
-      "title": "Software Support Engineer",
-      "location": "Newark, CA",
-      "team": null,
-      "url": "https://lucidmotors.com/careers/search/5311682007?gh_jid=5311682007",
-      "postedAt": "2026-12-04T02:55:37.000Z",
-      "key": "lucidmotors:5311682007",
-      "company": "Lucid Motors",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-04T03:00:32.429Z"
     },
     {
       "id": "438e399c-2976-4897-b796-1f1daba2be50",
@@ -7821,22 +7855,6 @@
         "us"
       ],
       "firstSeen": "2026-12-02T21:30:30.669Z"
-    },
-    {
-      "id": "690589a3-436c-4f23-b91a-94cb0389e17b",
-      "title": "Airframe Build Engineer (Early Career)",
-      "location": "San Francisco",
-      "team": "Manufacturing",
-      "url": "https://jobs.ashbyhq.com/Astro-Mechanica/690589a3-436c-4f23-b91a-94cb0389e17b",
-      "postedAt": "2026-12-02T21:16:13.691Z",
-      "key": "astro-mechanica:690589a3-436c-4f23-b91a-94cb0389e17b",
-      "company": "Astro Mechanica",
-      "level": "new-grad",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-02T21:20:23.897Z"
     },
     {
       "id": "8969430002",
@@ -35615,38 +35633,6 @@
       "postedAt": "2026-11-04T21:00:35.481Z",
       "key": "Capital One:R1005190",
       "company": "Capital One",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-04T21:00:31.710Z"
-    },
-    {
-      "id": "9aadca04-df88-4b46-95d8-c3b2628b30b0",
-      "title": "Backend Software Engineer - Data Connectors",
-      "location": "New York, NY",
-      "team": "Dev",
-      "url": "https://jobs.lever.co/palantir/9aadca04-df88-4b46-95d8-c3b2628b30b0",
-      "postedAt": "2026-11-04T20:57:06.330Z",
-      "key": "palantir:9aadca04-df88-4b46-95d8-c3b2628b30b0",
-      "company": "Palantir",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-05T20:30:25.737Z"
-    },
-    {
-      "id": "be8a0e53-8e8e-4493-9e64-a91c0d330fbd",
-      "title": "Senior Software Engineer",
-      "location": "Americas or APAC",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/lancedb/be8a0e53-8e8e-4493-9e64-a91c0d330fbd",
-      "postedAt": "2026-11-04T20:53:13.305Z",
-      "key": "lancedb:be8a0e53-8e8e-4493-9e64-a91c0d330fbd",
-      "company": "LanceDB",
       "level": "experienced",
       "term": null,
       "regions": [
