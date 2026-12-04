@@ -1,18 +1,21 @@
 {
-  "generatedAt": "2026-12-04T16:40:21.545Z",
+  "generatedAt": "2026-12-04T16:50:20.011Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 4,
   "newKeys": [
-    "stripe:8289422"
+    "aon3d:4504702009",
+    "coinbase:8443733",
+    "dropbox:8430025",
+    "dropbox:8430026"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
-    "intern": 100,
+    "intern": 101,
     "new-grad": 4,
-    "experienced": 2236
+    "experienced": 2238
   },
   "companies": [
     {
@@ -319,7 +322,7 @@
     {
       "name": "AON3D",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -1054,7 +1057,7 @@
     {
       "name": "Coinbase",
       "ok": true,
-      "jobCount": 23,
+      "jobCount": 24,
       "error": null,
       "stale": false
     },
@@ -1319,10 +1322,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -1474,7 +1477,7 @@
     {
       "name": "Dropbox",
       "ok": true,
-      "jobCount": 11,
+      "jobCount": 13,
       "error": null,
       "stale": false
     },
@@ -2986,7 +2989,7 @@
     {
       "name": "Mercury",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -3587,10 +3590,10 @@
     },
     {
       "name": "Palantir",
-      "ok": false,
+      "ok": true,
       "jobCount": 8,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Paradigm",
@@ -4728,10 +4731,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Spruce Systems",
@@ -5680,10 +5683,10 @@
     },
     {
       "name": "Zoom",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Zscaler",
@@ -5701,6 +5704,54 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8443733",
+      "title": "Software Engineer",
+      "location": "Remote - USA",
+      "team": null,
+      "url": "https://www.coinbase.com/careers/positions/8443733?gh_jid=8443733",
+      "postedAt": "2026-12-04T16:46:04.000Z",
+      "key": "coinbase:8443733",
+      "company": "Coinbase",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-04T16:50:20.011Z"
+    },
+    {
+      "id": "8430025",
+      "title": "Senior Developer Support Engineer, Object Storage",
+      "location": "Remote - US: Select locations",
+      "team": null,
+      "url": "https://jobs.dropbox.com/listing/8430025?gh_jid=8430025",
+      "postedAt": "2026-12-04T16:44:12.000Z",
+      "key": "dropbox:8430025",
+      "company": "Dropbox",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-04T16:50:20.011Z"
+    },
+    {
+      "id": "8430026",
+      "title": "Senior Developer Support Engineer, Object Storage",
+      "location": "Remote - Canada: Select locations",
+      "team": null,
+      "url": "https://jobs.dropbox.com/listing/8430026?gh_jid=8430026",
+      "postedAt": "2026-12-04T16:44:10.000Z",
+      "key": "dropbox:8430026",
+      "company": "Dropbox",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-04T16:50:20.011Z"
+    },
     {
       "id": "8289422",
       "title": "Frontend Engineer, Payments & Risk",
@@ -19026,6 +19077,22 @@
         "remote"
       ],
       "firstSeen": "2026-11-25T10:00:27.114Z"
+    },
+    {
+      "id": "4504702009",
+      "title": "Software Developer Intern",
+      "location": "Montréal, Quebec, Canada",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/aon3d/jobs/4504702009",
+      "postedAt": "2026-11-20T13:30:07.000Z",
+      "key": "aon3d:4504702009",
+      "company": "AON3D",
+      "level": "intern",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-04T16:50:20.011Z"
     },
     {
       "id": "8950137002",
@@ -35917,23 +35984,6 @@
         "us"
       ],
       "firstSeen": "2026-11-04T17:00:29.128Z"
-    },
-    {
-      "id": "6248646004",
-      "title": "Staff Data Scientist - Credit and Lending ML",
-      "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/mercury/jobs/6248646004",
-      "postedAt": "2026-11-04T16:44:21.000Z",
-      "key": "mercury:6248646004",
-      "company": "Mercury",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us",
-        "canada"
-      ],
-      "firstSeen": "2026-11-04T16:50:20.210Z"
     },
     {
       "id": "R26_1203",
