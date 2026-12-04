@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-04T15:50:20.356Z",
+  "generatedAt": "2026-12-04T16:00:31.868Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "baseten:114188ad-ce2b-4cbf-afd1-c1ce118dd6b9"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 100,
     "new-grad": 4,
-    "experienced": 2252
+    "experienced": 2247
   },
   "companies": [
     {
@@ -351,10 +353,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": false,
+      "ok": true,
       "jobCount": 2,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Arini",
@@ -520,7 +522,7 @@
     {
       "name": "Baseten",
       "ok": true,
-      "jobCount": 7,
+      "jobCount": 8,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -2053,7 +2055,7 @@
     {
       "name": "Grafana Labs",
       "ok": true,
-      "jobCount": 37,
+      "jobCount": 31,
       "error": null,
       "stale": false
     },
@@ -2222,7 +2224,7 @@
       "name": "Hilbert",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -2656,7 +2658,7 @@
       "name": "Lago",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -2740,7 +2742,7 @@
       "name": "Lingo.dev",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -2915,7 +2917,7 @@
       "name": "Material Security",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -3977,10 +3979,10 @@
     },
     {
       "name": "Pyka",
-      "ok": false,
+      "ok": true,
       "jobCount": 1,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Pylon",
@@ -5699,6 +5701,24 @@
     }
   ],
   "jobs": [
+    {
+      "id": "114188ad-ce2b-4cbf-afd1-c1ce118dd6b9",
+      "title": "Engineering Manager, Forward Deployed Engineering (LLM)",
+      "location": "New York (+5 more)",
+      "team": "Forward Deployed Engineering",
+      "url": "https://jobs.ashbyhq.com/baseten/114188ad-ce2b-4cbf-afd1-c1ce118dd6b9",
+      "postedAt": "2026-12-04T15:55:17.261Z",
+      "key": "baseten:114188ad-ce2b-4cbf-afd1-c1ce118dd6b9",
+      "company": "Baseten",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us",
+        "canada",
+        "remote"
+      ],
+      "firstSeen": "2026-12-04T16:00:31.868Z"
+    },
     {
       "id": "8971624002",
       "title": "Data Engineer - Corporate Data, Analytics & AI ",
@@ -25827,22 +25847,6 @@
       "firstSeen": "2026-11-13T12:50:17.892Z"
     },
     {
-      "id": "6261013004",
-      "title": "Senior Full Stack Engineer | Experimentation - Product Analytics | NASA | Remote",
-      "location": "United States (Remote)",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6261013004",
-      "postedAt": "2026-11-13T11:38:25.000Z",
-      "key": "grafanalabs:6261013004",
-      "company": "Grafana Labs",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-03T09:50:22.339Z"
-    },
-    {
       "id": "20f76384-83a0-4e49-b3d8-5bde14c7d0f2",
       "title": "Engineering Manager, Data Platform",
       "location": "San Francisco, California",
@@ -27317,86 +27321,6 @@
         "us"
       ],
       "firstSeen": "2026-11-12T16:00:28.822Z"
-    },
-    {
-      "id": "6256187004",
-      "title": "Senior Full Stack Engineer | Experimentation - Product Analytics | Sweden | Remote",
-      "location": "Sweden (Remote)",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6256187004",
-      "postedAt": "2026-11-12T15:47:11.000Z",
-      "key": "grafanalabs:6256187004",
-      "company": "Grafana Labs",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "remote"
-      ],
-      "firstSeen": "2026-12-03T09:50:22.339Z"
-    },
-    {
-      "id": "6256075004",
-      "title": "Senior Full Stack Engineer | Experimentation - Product Analytics | Germany | Remote",
-      "location": "Germany (Remote)",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6256075004",
-      "postedAt": "2026-11-12T15:44:03.000Z",
-      "key": "grafanalabs:6256075004",
-      "company": "Grafana Labs",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "remote"
-      ],
-      "firstSeen": "2026-12-03T09:50:22.339Z"
-    },
-    {
-      "id": "6256077004",
-      "title": "Senior Full Stack Engineer | Experimentation - Product Analytics | Spain | Remote",
-      "location": "Spain (Remote)",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6256077004",
-      "postedAt": "2026-11-12T15:43:26.000Z",
-      "key": "grafanalabs:6256077004",
-      "company": "Grafana Labs",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "remote"
-      ],
-      "firstSeen": "2026-12-03T09:50:22.339Z"
-    },
-    {
-      "id": "6256078004",
-      "title": "Senior Full Stack Engineer | Experimentation - Product Analytics | Ireland | Remote",
-      "location": "Republic of Ireland (Remote)",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6256078004",
-      "postedAt": "2026-11-12T15:42:55.000Z",
-      "key": "grafanalabs:6256078004",
-      "company": "Grafana Labs",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "remote"
-      ],
-      "firstSeen": "2026-12-03T09:50:22.339Z"
-    },
-    {
-      "id": "6256074004",
-      "title": "Senior Full Stack Engineer | Experimentation - Product Analytics | UK | Remote",
-      "location": "United Kingdom (Remote)",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6256074004",
-      "postedAt": "2026-11-12T15:42:10.000Z",
-      "key": "grafanalabs:6256074004",
-      "company": "Grafana Labs",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "remote"
-      ],
-      "firstSeen": "2026-12-03T09:50:22.339Z"
     },
     {
       "id": "R1005289",
