@@ -1,18 +1,21 @@
 {
-  "generatedAt": "2026-12-04T17:40:22.667Z",
+  "generatedAt": "2026-12-04T17:50:19.937Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 4,
   "newKeys": [
-    "thumbtack:d76c08fc-b3c7-4243-8510-2bdbf15a69fa"
+    "multiplylabs:1a6cf0ff-dcf9-4199-9637-c56f93255f7d",
+    "spotify:c71bde83-3569-4602-95ef-8bd438f24e56",
+    "spotify:47c5651e-c37c-4bcd-bee5-2a1e701b0c94",
+    "thetradedesk:5311354007"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
-    "intern": 100,
+    "intern": 102,
     "new-grad": 4,
-    "experienced": 2240
+    "experienced": 2242
   },
   "companies": [
     {
@@ -3154,7 +3157,7 @@
     {
       "name": "Multiply Labs",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -3797,10 +3800,10 @@
     },
     {
       "name": "Poll Everywhere",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Polymath",
@@ -4722,7 +4725,7 @@
     {
       "name": "Spotify",
       "ok": true,
-      "jobCount": 4,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -5058,7 +5061,7 @@
     {
       "name": "The Trade Desk",
       "ok": true,
-      "jobCount": 19,
+      "jobCount": 20,
       "error": null,
       "stale": false
     },
@@ -5701,6 +5704,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "1a6cf0ff-dcf9-4199-9637-c56f93255f7d",
+      "title": "Advanced Systems Integration Engineer",
+      "location": "San Francisco",
+      "team": "Robotics Software",
+      "url": "https://jobs.lever.co/multiplylabs/1a6cf0ff-dcf9-4199-9637-c56f93255f7d",
+      "postedAt": "2026-12-04T17:44:03.991Z",
+      "key": "multiplylabs:1a6cf0ff-dcf9-4199-9637-c56f93255f7d",
+      "company": "Multiply Labs",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-04T17:50:19.937Z"
+    },
     {
       "id": "d76c08fc-b3c7-4243-8510-2bdbf15a69fa",
       "title": "IT Systems Engineer",
@@ -11475,6 +11494,28 @@
       "firstSeen": "2026-11-30T21:00:28.523Z"
     },
     {
+      "id": "c71bde83-3569-4602-95ef-8bd438f24e56",
+      "title": "2027 Summer Internship, Research Scientist - PhD, Content Platform (New York City)",
+      "location": "New York, NY",
+      "team": "Students",
+      "url": "https://jobs.lever.co/spotify/c71bde83-3569-4602-95ef-8bd438f24e56",
+      "postedAt": "2026-11-30T20:54:57.465Z",
+      "key": "spotify:c71bde83-3569-4602-95ef-8bd438f24e56",
+      "company": "Spotify",
+      "level": "intern",
+      "term": {
+        "label": "Summer 2027",
+        "seasons": [
+          "summer"
+        ],
+        "year": 2027
+      },
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-04T17:50:19.937Z"
+    },
+    {
       "id": "8946075002",
       "title": "Software Engineer, Evaluation Infrastructure",
       "location": "Palo Alto, CA",
@@ -11553,6 +11594,28 @@
         "us"
       ],
       "firstSeen": "2026-11-30T21:00:28.523Z"
+    },
+    {
+      "id": "47c5651e-c37c-4bcd-bee5-2a1e701b0c94",
+      "title": "2027 Summer Internship, Research Scientist - PhD, Personalization (New York City)",
+      "location": "New York, NY",
+      "team": "Students",
+      "url": "https://jobs.lever.co/spotify/47c5651e-c37c-4bcd-bee5-2a1e701b0c94",
+      "postedAt": "2026-11-30T20:53:05.490Z",
+      "key": "spotify:47c5651e-c37c-4bcd-bee5-2a1e701b0c94",
+      "company": "Spotify",
+      "level": "intern",
+      "term": {
+        "label": "Summer 2027",
+        "seasons": [
+          "summer"
+        ],
+        "year": 2027
+      },
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-04T17:50:19.937Z"
     },
     {
       "id": "e06c4730-59e6-42d0-997c-1c51d863d33b",
@@ -12623,6 +12686,23 @@
         "us"
       ],
       "firstSeen": "2026-11-30T18:00:30.451Z"
+    },
+    {
+      "id": "5311354007",
+      "title": "Senior Software Engineer - Features",
+      "location": "Boston; New York; Toronto",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5311354007",
+      "postedAt": "2026-11-30T17:54:46.000Z",
+      "key": "thetradedesk:5311354007",
+      "company": "The Trade Desk",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us",
+        "canada"
+      ],
+      "firstSeen": "2026-12-04T17:50:19.937Z"
     },
     {
       "id": "JR202601275",
