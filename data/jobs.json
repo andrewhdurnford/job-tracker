@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T13:30:25.155Z",
+  "generatedAt": "2026-12-04T13:40:19.119Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 100,
     "new-grad": 4,
-    "experienced": 2260
+    "experienced": 2259
   },
   "companies": [
     {
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -2424,7 +2424,7 @@
     {
       "name": "Intercom",
       "ok": true,
-      "jobCount": 5,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -18942,22 +18942,6 @@
       "regions": [
         "us",
         "canada"
-      ],
-      "firstSeen": "2026-11-20T14:40:29.287Z"
-    },
-    {
-      "id": "8405770",
-      "title": "Forward Deployed Engineer",
-      "location": "New York, New York",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/intercom/jobs/8405770",
-      "postedAt": "2026-11-20T14:33:55.000Z",
-      "key": "intercom:8405770",
-      "company": "Intercom",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
       ],
       "firstSeen": "2026-11-20T14:40:29.287Z"
     },
