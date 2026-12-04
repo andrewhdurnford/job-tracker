@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-04T16:30:29.651Z",
+  "generatedAt": "2026-12-04T16:40:21.545Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "stripe:8289422"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 100,
     "new-grad": 4,
-    "experienced": 2243
+    "experienced": 2236
   },
   "companies": [
     {
@@ -2222,7 +2224,7 @@
       "name": "Hilbert",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -2984,7 +2986,7 @@
     {
       "name": "Mercury",
       "ok": true,
-      "jobCount": 4,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -3585,10 +3587,10 @@
     },
     {
       "name": "Palantir",
-      "ok": true,
+      "ok": false,
       "jobCount": 8,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Paradigm",
@@ -4398,7 +4400,7 @@
     {
       "name": "SentiLink",
       "ok": true,
-      "jobCount": 9,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -4797,7 +4799,7 @@
     {
       "name": "Stripe",
       "ok": true,
-      "jobCount": 21,
+      "jobCount": 18,
       "error": null,
       "stale": false
     },
@@ -4826,7 +4828,7 @@
       "name": "Suger",
       "ok": false,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -5700,6 +5702,22 @@
   ],
   "jobs": [
     {
+      "id": "8289422",
+      "title": "Frontend Engineer, Payments & Risk",
+      "location": "US",
+      "team": "8582 Optimized Checkout - Eng",
+      "url": "https://stripe.com/jobs/search?gh_jid=8289422",
+      "postedAt": "2026-12-04T16:33:00.000Z",
+      "key": "stripe:8289422",
+      "company": "Stripe",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-04T16:40:21.545Z"
+    },
+    {
       "id": "6a2c70cc-6106-4df8-ab2d-5cc550acc572",
       "title": "Senior Software Engineer -AI",
       "location": "Bellevue",
@@ -5718,7 +5736,7 @@
     {
       "id": "114188ad-ce2b-4cbf-afd1-c1ce118dd6b9",
       "title": "Engineering Manager, Forward Deployed Engineering (LLM)",
-      "location": "New York (+5 more)",
+      "location": "New York (+1 more)",
       "team": "Forward Deployed Engineering",
       "url": "https://jobs.ashbyhq.com/baseten/114188ad-ce2b-4cbf-afd1-c1ce118dd6b9",
       "postedAt": "2026-12-04T15:55:17.261Z",
@@ -5727,9 +5745,7 @@
       "level": "experienced",
       "term": null,
       "regions": [
-        "us",
-        "canada",
-        "remote"
+        "us"
       ],
       "firstSeen": "2026-12-04T16:00:31.868Z"
     },
@@ -13218,38 +13234,6 @@
       "firstSeen": "2026-11-27T21:20:22.359Z"
     },
     {
-      "id": "8421387",
-      "title": "Software Engineer, Backend ",
-      "location": "South San Francisco, CA",
-      "team": "Global Operations",
-      "url": "https://stripe.com/jobs/search?gh_jid=8421387",
-      "postedAt": "2026-11-27T19:57:35.000Z",
-      "key": "stripe:8421387",
-      "company": "Stripe",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-27T20:00:27.923Z"
-    },
-    {
-      "id": "8421367",
-      "title": "Software Engineer, Reporting Platform",
-      "location": "New York, NY",
-      "team": "Global Operations",
-      "url": "https://stripe.com/jobs/search?gh_jid=8421367",
-      "postedAt": "2026-11-27T19:44:36.000Z",
-      "key": "stripe:8421367",
-      "company": "Stripe",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-27T19:50:19.558Z"
-    },
-    {
       "id": "03eb3439-68a5-44fb-b42d-a12e44f6357c",
       "title": "Machine Learning Engineer Manager",
       "location": "Virginia (+1 more)",
@@ -13280,38 +13264,6 @@
         "us"
       ],
       "firstSeen": "2026-11-27T17:40:19.837Z"
-    },
-    {
-      "id": "8421091",
-      "title": "Software Engineer, Backend",
-      "location": "Seattle, WA",
-      "team": "Global Operations",
-      "url": "https://stripe.com/jobs/search?gh_jid=8421091",
-      "postedAt": "2026-11-27T17:11:31.000Z",
-      "key": "stripe:8421091",
-      "company": "Stripe",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-27T17:20:22.744Z"
-    },
-    {
-      "id": "8421000",
-      "title": "Software Engineer, Full Stack Atlas",
-      "location": "South San Francisco, CA",
-      "team": "Global Operations",
-      "url": "https://stripe.com/jobs/search?gh_jid=8421000",
-      "postedAt": "2026-11-27T16:39:02.000Z",
-      "key": "stripe:8421000",
-      "company": "Stripe",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-27T16:40:18.782Z"
     },
     {
       "id": "8199163003",
@@ -35982,71 +35934,6 @@
         "canada"
       ],
       "firstSeen": "2026-11-04T16:50:20.210Z"
-    },
-    {
-      "id": "a6e68750-7a2e-4296-baab-2e08ca95dac7",
-      "title": "Senior Software Engineer, Frontend",
-      "location": "United States",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/sentilink/a6e68750-7a2e-4296-baab-2e08ca95dac7",
-      "postedAt": "2026-11-04T16:37:47.283Z",
-      "key": "sentilink:a6e68750-7a2e-4296-baab-2e08ca95dac7",
-      "company": "SentiLink",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-04T16:40:27.068Z"
-    },
-    {
-      "id": "dd839e2c-19fc-4496-8172-0adf786a8798",
-      "title": "Senior Product Engineer, Full Stack",
-      "location": "United States",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/sentilink/dd839e2c-19fc-4496-8172-0adf786a8798",
-      "postedAt": "2026-11-04T16:37:44.633Z",
-      "key": "sentilink:dd839e2c-19fc-4496-8172-0adf786a8798",
-      "company": "SentiLink",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-04T16:40:27.068Z"
-    },
-    {
-      "id": "dd69100c-8482-4583-9075-e81d4b8f906b",
-      "title": "Senior Software Engineer, Full Stack",
-      "location": "United States",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/sentilink/dd69100c-8482-4583-9075-e81d4b8f906b",
-      "postedAt": "2026-11-04T16:37:39.152Z",
-      "key": "sentilink:dd69100c-8482-4583-9075-e81d4b8f906b",
-      "company": "SentiLink",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-04T16:40:27.068Z"
-    },
-    {
-      "id": "6248613004",
-      "title": "Senior Data Scientist - Credit and Lending ML",
-      "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/mercury/jobs/6248613004",
-      "postedAt": "2026-11-04T16:33:11.000Z",
-      "key": "mercury:6248613004",
-      "company": "Mercury",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us",
-        "canada"
-      ],
-      "firstSeen": "2026-11-30T18:50:19.642Z"
     },
     {
       "id": "R26_1203",
