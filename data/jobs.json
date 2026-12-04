@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T21:30:25.252Z",
+  "generatedAt": "2026-12-04T21:40:17.997Z",
   "bootstrap": false,
   "lastRunNewCount": 4,
   "newKeys": [
-    "fivetran:8207717003",
-    "sambanovasystems:6268733004",
-    "snowflake:33082967-4ade-4094-a267-9bb670c70ec7",
-    "spacex:8973113002"
+    "anthropic:5500970008",
+    "etched:47070c8a-568b-4ae0-8ba9-0cdfc9ae038e",
+    "justworks:8236879",
+    "okta:8447941"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -15,7 +15,7 @@
   "levelCounts": {
     "intern": 100,
     "new-grad": 4,
-    "experienced": 2231
+    "experienced": 2235
   },
   "companies": [
     {
@@ -308,7 +308,7 @@
     {
       "name": "Anthropic",
       "ok": true,
-      "jobCount": 30,
+      "jobCount": 31,
       "error": null,
       "stale": false
     },
@@ -1631,7 +1631,7 @@
     {
       "name": "Etched",
       "ok": true,
-      "jobCount": 5,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -2534,7 +2534,7 @@
     {
       "name": "Justworks",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -2661,7 +2661,7 @@
       "name": "Lago",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -2745,7 +2745,7 @@
       "name": "Lingo.dev",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -2920,7 +2920,7 @@
       "name": "Material Security",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -3472,7 +3472,7 @@
     {
       "name": "Okta",
       "ok": true,
-      "jobCount": 39,
+      "jobCount": 40,
       "error": null,
       "stale": false
     },
@@ -5704,6 +5704,70 @@
     }
   ],
   "jobs": [
+    {
+      "id": "47070c8a-568b-4ae0-8ba9-0cdfc9ae038e",
+      "title": "FATP Lead Engineer",
+      "location": "San Jose",
+      "team": "Platform",
+      "url": "https://jobs.ashbyhq.com/Etched/47070c8a-568b-4ae0-8ba9-0cdfc9ae038e",
+      "postedAt": "2026-12-04T21:39:38.739Z",
+      "key": "etched:47070c8a-568b-4ae0-8ba9-0cdfc9ae038e",
+      "company": "Etched",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-04T21:40:17.997Z"
+    },
+    {
+      "id": "8236879",
+      "title": "Senior Software Engineer, Shared Services",
+      "location": "Toronto, Canada",
+      "team": null,
+      "url": "https://boards.greenhouse.io/justworks/jobs/8236879?gh_jid=8236879",
+      "postedAt": "2026-12-04T21:35:30.000Z",
+      "key": "justworks:8236879",
+      "company": "Justworks",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-04T21:40:17.997Z"
+    },
+    {
+      "id": "5500970008",
+      "title": "Frontend Chip Design Engineer",
+      "location": "San Francisco, CA",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5500970008",
+      "postedAt": "2026-12-04T21:34:11.000Z",
+      "key": "anthropic:5500970008",
+      "company": "Anthropic",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-04T21:40:17.997Z"
+    },
+    {
+      "id": "8447941",
+      "title": "Software Engineer II, Streaming Foundations",
+      "location": "Toronto, ON, Canada",
+      "team": null,
+      "url": "https://www.okta.com/company/careers/opportunity/8447941?gh_jid=8447941",
+      "postedAt": "2026-12-04T21:31:28.000Z",
+      "key": "okta:8447941",
+      "company": "Okta",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-04T21:40:17.997Z"
+    },
     {
       "id": "6268733004",
       "title": "DevOps Architect",
