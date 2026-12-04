@@ -1,8 +1,11 @@
 {
-  "generatedAt": "2026-12-04T23:20:19.347Z",
+  "generatedAt": "2026-12-04T23:30:23.671Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 2,
+  "newKeys": [
+    "openai:cac51f7d-d5d8-482b-96c0-beb3aabf5ff5",
+    "sunday:cec429ef-0567-433a-9c48-d892e32f3700"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +13,7 @@
   "levelCounts": {
     "intern": 99,
     "new-grad": 4,
-    "experienced": 2231
+    "experienced": 2213
   },
   "companies": [
     {
@@ -591,7 +594,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -780,7 +783,7 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -857,7 +860,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -934,7 +937,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1277,7 +1280,7 @@
       "name": "Cursor",
       "ok": false,
       "jobCount": 7,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -3243,7 +3246,7 @@
     {
       "name": "Natera",
       "ok": true,
-      "jobCount": 13,
+      "jobCount": 11,
       "error": null,
       "stale": false
     },
@@ -3509,7 +3512,7 @@
     {
       "name": "OpenAI",
       "ok": true,
-      "jobCount": 64,
+      "jobCount": 65,
       "error": null,
       "stale": false
     },
@@ -4692,7 +4695,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 280,
+      "jobCount": 262,
       "error": null,
       "stale": false
     },
@@ -4846,7 +4849,7 @@
     {
       "name": "Sunday",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -5700,6 +5703,38 @@
   ],
   "jobs": [
     {
+      "id": "cac51f7d-d5d8-482b-96c0-beb3aabf5ff5",
+      "title": "Engineering Manager, AI for Law",
+      "location": "San Francisco",
+      "team": "Applied AI Engineering",
+      "url": "https://jobs.ashbyhq.com/openai/cac51f7d-d5d8-482b-96c0-beb3aabf5ff5",
+      "postedAt": "2026-12-04T23:29:20.385Z",
+      "key": "openai:cac51f7d-d5d8-482b-96c0-beb3aabf5ff5",
+      "company": "OpenAI",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-04T23:30:23.671Z"
+    },
+    {
+      "id": "cec429ef-0567-433a-9c48-d892e32f3700",
+      "title": "Developer Infrastructure Engineer",
+      "location": "Redwood City, CA",
+      "team": "ML & Robotics Infra",
+      "url": "https://jobs.ashbyhq.com/sunday/cec429ef-0567-433a-9c48-d892e32f3700",
+      "postedAt": "2026-12-04T23:22:06.461Z",
+      "key": "sunday:cec429ef-0567-433a-9c48-d892e32f3700",
+      "company": "Sunday",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-04T23:30:23.671Z"
+    },
+    {
       "id": "cc51d660-e03a-498f-bd45-44525ba3dffa",
       "title": "Software Engineer, Safety Data Flywheel",
       "location": "San Francisco",
@@ -5781,7 +5816,7 @@
     },
     {
       "id": "8447760",
-      "title": "Staff Software Engineer, Developer Success",
+      "title": "Staff Software Engineer, Backend",
       "location": "Remote - US",
       "team": null,
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8447760",
@@ -24195,102 +24230,6 @@
       "firstSeen": "2026-11-16T19:50:18.940Z"
     },
     {
-      "id": "8940471002",
-      "title": "Software Engineer (Platform Team)",
-      "location": "Bastrop, TX",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8940471002?gh_jid=8940471002",
-      "postedAt": "2026-11-16T19:40:05.000Z",
-      "key": "spacex:8940471002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T20:00:27.857Z"
-    },
-    {
-      "id": "8940470002",
-      "title": "Software Engineer (Platform Team)",
-      "location": "Starbase, TX",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8940470002?gh_jid=8940470002",
-      "postedAt": "2026-11-16T19:40:03.000Z",
-      "key": "spacex:8940470002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T20:00:27.857Z"
-    },
-    {
-      "id": "8940469002",
-      "title": "Software Engineer (Platform Team)",
-      "location": "Palo Alto, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8940469002?gh_jid=8940469002",
-      "postedAt": "2026-11-16T19:40:01.000Z",
-      "key": "spacex:8940469002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T20:00:27.857Z"
-    },
-    {
-      "id": "8940468002",
-      "title": "Software Engineer (Platform Team)",
-      "location": "Sunnyvale, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8940468002?gh_jid=8940468002",
-      "postedAt": "2026-11-16T19:40:00.000Z",
-      "key": "spacex:8940468002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T20:00:27.857Z"
-    },
-    {
-      "id": "8940465002",
-      "title": "Software Engineer (Platform Team)",
-      "location": "Redmond, WA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8940465002?gh_jid=8940465002",
-      "postedAt": "2026-11-16T19:39:58.000Z",
-      "key": "spacex:8940465002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T20:00:27.857Z"
-    },
-    {
-      "id": "8940459002",
-      "title": "Software Engineer (Platform Team)",
-      "location": "Hawthorne, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8940459002?gh_jid=8940459002",
-      "postedAt": "2026-11-16T19:39:56.000Z",
-      "key": "spacex:8940459002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T20:00:27.857Z"
-    },
-    {
       "id": "3882fc2b-6d28-4498-b6e3-ef53e22f8f03",
       "title": "Software Engineer, Frameworks & Libraries",
       "location": "San Francisco (+1 more)",
@@ -24379,198 +24318,6 @@
       "postedAt": "2026-11-16T18:44:15.687Z",
       "key": "openai:2d1901e0-e5ad-4c2e-88f8-dd9d21257f62",
       "company": "OpenAI",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T18:50:32.260Z"
-    },
-    {
-      "id": "8940206002",
-      "title": "Principal Software Engineer (Platform Team)",
-      "location": "Bastrop, TX",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8940206002?gh_jid=8940206002",
-      "postedAt": "2026-11-16T18:44:12.000Z",
-      "key": "spacex:8940206002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T18:50:32.260Z"
-    },
-    {
-      "id": "8940205002",
-      "title": "Principal Software Engineer (Platform Team)",
-      "location": "Starbase, TX",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8940205002?gh_jid=8940205002",
-      "postedAt": "2026-11-16T18:44:09.000Z",
-      "key": "spacex:8940205002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T18:50:32.260Z"
-    },
-    {
-      "id": "8940195002",
-      "title": "Principal Software Engineer (Platform Team)",
-      "location": "Palo Alto, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8940195002?gh_jid=8940195002",
-      "postedAt": "2026-11-16T18:44:07.000Z",
-      "key": "spacex:8940195002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T18:50:32.260Z"
-    },
-    {
-      "id": "8940176002",
-      "title": "Principal Software Engineer (Platform Team)",
-      "location": "Sunnyvale, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8940176002?gh_jid=8940176002",
-      "postedAt": "2026-11-16T18:44:05.000Z",
-      "key": "spacex:8940176002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T18:50:32.260Z"
-    },
-    {
-      "id": "8940164002",
-      "title": "Principal Software Engineer (Platform Team)",
-      "location": "Redmond, WA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8940164002?gh_jid=8940164002",
-      "postedAt": "2026-11-16T18:44:03.000Z",
-      "key": "spacex:8940164002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T18:50:32.260Z"
-    },
-    {
-      "id": "8939867002",
-      "title": "Principal Software Engineer (Platform Team)",
-      "location": "Hawthorne, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8939867002?gh_jid=8939867002",
-      "postedAt": "2026-11-16T18:44:01.000Z",
-      "key": "spacex:8939867002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T18:50:32.260Z"
-    },
-    {
-      "id": "8940444002",
-      "title": "Sr. Software Engineer (Platform Team)",
-      "location": "Bastrop, TX",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8940444002?gh_jid=8940444002",
-      "postedAt": "2026-11-16T18:43:37.000Z",
-      "key": "spacex:8940444002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T18:50:32.260Z"
-    },
-    {
-      "id": "8940443002",
-      "title": "Sr. Software Engineer (Platform Team)",
-      "location": "Starbase, TX",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8940443002?gh_jid=8940443002",
-      "postedAt": "2026-11-16T18:43:35.000Z",
-      "key": "spacex:8940443002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T18:50:32.260Z"
-    },
-    {
-      "id": "8940442002",
-      "title": "Sr. Software Engineer (Platform Team)",
-      "location": "Palo Alto, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8940442002?gh_jid=8940442002",
-      "postedAt": "2026-11-16T18:43:32.000Z",
-      "key": "spacex:8940442002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T18:50:32.260Z"
-    },
-    {
-      "id": "8940441002",
-      "title": "Sr. Software Engineer (Platform Team)",
-      "location": "Sunnyvale, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8940441002?gh_jid=8940441002",
-      "postedAt": "2026-11-16T18:43:30.000Z",
-      "key": "spacex:8940441002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T18:50:32.260Z"
-    },
-    {
-      "id": "8940438002",
-      "title": "Sr. Software Engineer (Platform Team)",
-      "location": "Redmond, WA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8940438002?gh_jid=8940438002",
-      "postedAt": "2026-11-16T18:43:29.000Z",
-      "key": "spacex:8940438002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T18:50:32.260Z"
-    },
-    {
-      "id": "8940083002",
-      "title": "Sr. Software Engineer (Platform Team)",
-      "location": "Hawthorne, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8940083002?gh_jid=8940083002",
-      "postedAt": "2026-11-16T18:43:26.000Z",
-      "key": "spacex:8940083002",
-      "company": "SpaceX",
       "level": "experienced",
       "term": null,
       "regions": [
@@ -35611,38 +35358,6 @@
         "us"
       ],
       "firstSeen": "2026-11-04T23:40:19.929Z"
-    },
-    {
-      "id": "6239427004",
-      "title": "Lead Bioinformatics & Machine Learning Scientist",
-      "location": "US Remote",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/natera/jobs/6239427004",
-      "postedAt": "2026-11-04T23:23:44.000Z",
-      "key": "natera:6239427004",
-      "company": "Natera",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-04T23:30:25.169Z"
-    },
-    {
-      "id": "6250248004",
-      "title": "Lead Bioinformatics & Machine Learning Scientist",
-      "location": "San Carlos, CA",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/natera/jobs/6250248004",
-      "postedAt": "2026-11-04T23:23:42.000Z",
-      "key": "natera:6250248004",
-      "company": "Natera",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-04T23:30:25.169Z"
     },
     {
       "id": "5280951007",
