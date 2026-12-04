@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-04T18:00:35.103Z",
+  "generatedAt": "2026-12-04T18:10:33.587Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "quindar:a28dd8b4-f90c-4a9c-945c-57536e5ce5b1"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 102,
     "new-grad": 4,
-    "experienced": 2240
+    "experienced": 2238
   },
   "companies": [
     {
@@ -793,7 +795,7 @@
     {
       "name": "CaptivateIQ",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 0,
       "error": null,
       "stale": false
     },
@@ -1156,10 +1158,10 @@
     },
     {
       "name": "Copia",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Cortex",
@@ -3083,7 +3085,7 @@
       "name": "Mistral AI",
       "ok": false,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -4692,7 +4694,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 283,
+      "jobCount": 282,
       "error": null,
       "stale": false
     },
@@ -4826,7 +4828,7 @@
       "name": "Suger",
       "ok": false,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -5678,10 +5680,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "a28dd8b4-f90c-4a9c-945c-57536e5ce5b1",
+      "title": "Senior Mission Integration Engineer, Solutions",
+      "location": "Denver, CO",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/quindar/a28dd8b4-f90c-4a9c-945c-57536e5ce5b1",
+      "postedAt": "2026-12-04T18:04:36.713Z",
+      "key": "quindar:a28dd8b4-f90c-4a9c-945c-57536e5ce5b1",
+      "company": "Quindar",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-04T18:10:33.587Z"
+    },
     {
       "id": "1a6cf0ff-dcf9-4199-9637-c56f93255f7d",
       "title": "Advanced Systems Integration Engineer",
@@ -23752,22 +23770,6 @@
       "firstSeen": "2026-11-16T20:30:24.804Z"
     },
     {
-      "id": "d98a966b-6657-42fc-a360-d2d184a14b04",
-      "title": "Mission Integration Engineer",
-      "location": "Denver, CO (+1 more)",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/quindar/d98a966b-6657-42fc-a360-d2d184a14b04",
-      "postedAt": "2026-11-16T20:21:48.017Z",
-      "key": "quindar:d98a966b-6657-42fc-a360-d2d184a14b04",
-      "company": "Quindar",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T20:30:24.804Z"
-    },
-    {
       "id": "be87a51f-067f-499c-a4df-97c145946ae6",
       "title": "Applied AI Architect",
       "location": "US - Remote",
@@ -30496,23 +30498,6 @@
       "firstSeen": "2026-11-10T01:20:19.535Z"
     },
     {
-      "id": "72330cb7-0357-4729-93d5-a19163567ea1",
-      "title": "Senior Director, Engineering - ICM",
-      "location": "Remote USA (+1 more)",
-      "team": "Engineering Management Team",
-      "url": "https://jobs.lever.co/captivateiq/72330cb7-0357-4729-93d5-a19163567ea1",
-      "postedAt": "2026-11-10T01:06:39.664Z",
-      "key": "captivateiq:72330cb7-0357-4729-93d5-a19163567ea1",
-      "company": "CaptivateIQ",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us",
-        "canada"
-      ],
-      "firstSeen": "2026-11-10T01:10:19.742Z"
-    },
-    {
       "id": "8369169",
       "title": "Senior Staff SRE, Site Experience",
       "location": "Remote - United States",
@@ -35972,22 +35957,6 @@
         "us"
       ],
       "firstSeen": "2026-11-04T18:20:19.487Z"
-    },
-    {
-      "id": "8930443002",
-      "title": "Site Reliability Engineer",
-      "location": "Bastrop, TX",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8930443002?gh_jid=8930443002",
-      "postedAt": "2026-11-04T18:03:26.000Z",
-      "key": "spacex:8930443002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-04T18:10:31.756Z"
     },
     {
       "id": "JR2014995",
