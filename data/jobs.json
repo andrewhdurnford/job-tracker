@@ -1,8 +1,13 @@
 {
-  "generatedAt": "2026-12-04T21:20:22.141Z",
+  "generatedAt": "2026-12-04T21:30:25.252Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 4,
+  "newKeys": [
+    "fivetran:8207717003",
+    "sambanovasystems:6268733004",
+    "snowflake:33082967-4ade-4094-a267-9bb670c70ec7",
+    "spacex:8973113002"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +15,7 @@
   "levelCounts": {
     "intern": 100,
     "new-grad": 4,
-    "experienced": 2227
+    "experienced": 2231
   },
   "companies": [
     {
@@ -1787,7 +1792,7 @@
     {
       "name": "Fivetran",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -2656,7 +2661,7 @@
       "name": "Lago",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -2740,7 +2745,7 @@
       "name": "Lingo.dev",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -2915,7 +2920,7 @@
       "name": "Material Security",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -4328,7 +4333,7 @@
     {
       "name": "SambaNova Systems",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -4636,7 +4641,7 @@
     {
       "name": "Snowflake",
       "ok": true,
-      "jobCount": 14,
+      "jobCount": 15,
       "error": null,
       "stale": false
     },
@@ -4692,7 +4697,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 280,
+      "jobCount": 281,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5704,70 @@
     }
   ],
   "jobs": [
+    {
+      "id": "6268733004",
+      "title": "DevOps Architect",
+      "location": "Austin, Texas, United States; San Jose, California, United States",
+      "team": null,
+      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6268733004",
+      "postedAt": "2026-12-04T21:25:37.000Z",
+      "key": "sambanovasystems:6268733004",
+      "company": "SambaNova Systems",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-04T21:30:25.252Z"
+    },
+    {
+      "id": "8207717003",
+      "title": "Senior Staff Software Engineer",
+      "location": "Oakland, California, United States, AMER",
+      "team": null,
+      "url": "https://www.fivetran.com/careers/job?gh_jid=8207717003",
+      "postedAt": "2026-12-04T21:22:25.000Z",
+      "key": "fivetran:8207717003",
+      "company": "Fivetran",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-04T21:30:25.252Z"
+    },
+    {
+      "id": "33082967-4ade-4094-a267-9bb670c70ec7",
+      "title": "Staff Forward Deployed Engineer, Frontier Engineering - Applied AI",
+      "location": "US-CA-Menlo Park",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/snowflake/33082967-4ade-4094-a267-9bb670c70ec7",
+      "postedAt": "2026-12-04T21:21:42.922Z",
+      "key": "snowflake:33082967-4ade-4094-a267-9bb670c70ec7",
+      "company": "Snowflake",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-04T21:30:25.252Z"
+    },
+    {
+      "id": "8973113002",
+      "title": "Site Reliability Engineer (Silicon Engineering)   ",
+      "location": "Redmond, WA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8973113002?gh_jid=8973113002",
+      "postedAt": "2026-12-04T21:20:27.000Z",
+      "key": "spacex:8973113002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-04T21:30:25.252Z"
+    },
     {
       "id": "ae3bd675-ad9d-4980-a1f5-56c3f1a6448a",
       "title": "Airframe Build Engineer (Early Career)",
