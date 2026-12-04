@@ -1,21 +1,20 @@
 {
-  "generatedAt": "2026-12-04T16:50:20.011Z",
+  "generatedAt": "2026-12-04T17:00:32.115Z",
   "bootstrap": false,
-  "lastRunNewCount": 4,
+  "lastRunNewCount": 3,
   "newKeys": [
-    "aon3d:4504702009",
-    "coinbase:8443733",
-    "dropbox:8430025",
-    "dropbox:8430026"
+    "affirm:8216745003",
+    "affirm:8216747003",
+    "withclutch:8f1aa776-2c8a-4367-be4d-e25ba5e25fd9"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
-    "intern": 101,
+    "intern": 100,
     "new-grad": 4,
-    "experienced": 2238
+    "experienced": 2241
   },
   "companies": [
     {
@@ -34,10 +33,10 @@
     },
     {
       "name": "Abnormal Security",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 404 Not Found",
+      "stale": true
     },
     {
       "name": "Abridge",
@@ -84,7 +83,7 @@
     {
       "name": "Affirm",
       "ok": true,
-      "jobCount": 38,
+      "jobCount": 40,
       "error": null,
       "stale": false
     },
@@ -862,7 +861,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -939,7 +938,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1022,7 +1021,7 @@
     {
       "name": "Clutch",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -1282,7 +1281,7 @@
       "name": "Cursor",
       "ok": false,
       "jobCount": 7,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1322,10 +1321,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -1708,7 +1707,7 @@
     {
       "name": "Figma",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -4731,10 +4730,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -5683,10 +5682,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5704,6 +5703,54 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8f1aa776-2c8a-4367-be4d-e25ba5e25fd9",
+      "title": "Senior Forward Deployed Engineer",
+      "location": "United States",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/withclutch/8f1aa776-2c8a-4367-be4d-e25ba5e25fd9",
+      "postedAt": "2026-12-04T16:53:20.315Z",
+      "key": "withclutch:8f1aa776-2c8a-4367-be4d-e25ba5e25fd9",
+      "company": "Clutch",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-04T17:00:32.115Z"
+    },
+    {
+      "id": "8216747003",
+      "title": "Staff Software Engineer, Full Stack (App Experience)",
+      "location": "Remote Canada",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8216747003",
+      "postedAt": "2026-12-04T16:51:09.000Z",
+      "key": "affirm:8216747003",
+      "company": "Affirm",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-04T17:00:32.115Z"
+    },
+    {
+      "id": "8216745003",
+      "title": "Staff Software Engineer, Full Stack (App Experience)",
+      "location": "Remote US",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8216745003",
+      "postedAt": "2026-12-04T16:51:07.000Z",
+      "key": "affirm:8216745003",
+      "company": "Affirm",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-04T17:00:32.115Z"
+    },
     {
       "id": "8443733",
       "title": "Software Engineer",
@@ -35964,26 +36011,6 @@
         "us"
       ],
       "firstSeen": "2026-11-04T17:20:22.798Z"
-    },
-    {
-      "id": "6241542004",
-      "title": "PhD Intern, Software Engineer - Interaction Design (2027)",
-      "location": "San Francisco, CA • New York, NY",
-      "team": null,
-      "url": "https://boards.greenhouse.io/figma/jobs/6241542004?gh_jid=6241542004",
-      "postedAt": "2026-11-04T16:53:19.000Z",
-      "key": "figma:6241542004",
-      "company": "Figma",
-      "level": "intern",
-      "term": {
-        "label": "2027",
-        "seasons": [],
-        "year": 2027
-      },
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-04T17:00:29.128Z"
     },
     {
       "id": "R26_1203",
