@@ -1,8 +1,11 @@
 {
-  "generatedAt": "2026-12-04T19:50:25.473Z",
+  "generatedAt": "2026-12-04T20:00:31.317Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 2,
+  "newKeys": [
+    "cognition:573974fd-64ec-479a-8d15-6bfbafaf0cbd",
+    "instacart:8447856"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +13,7 @@
   "levelCounts": {
     "intern": 101,
     "new-grad": 4,
-    "experienced": 2235
+    "experienced": 2228
   },
   "companies": [
     {
@@ -1038,7 +1041,7 @@
     {
       "name": "Cognition",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -1290,7 +1293,7 @@
     {
       "name": "Databricks",
       "ok": true,
-      "jobCount": 10,
+      "jobCount": 9,
       "error": null,
       "stale": false
     },
@@ -1409,7 +1412,7 @@
     {
       "name": "Discord",
       "ok": true,
-      "jobCount": 9,
+      "jobCount": 8,
       "error": null,
       "stale": false
     },
@@ -1674,10 +1677,10 @@
     },
     {
       "name": "FamPay",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Farel",
@@ -2053,7 +2056,7 @@
     {
       "name": "Grafana Labs",
       "ok": true,
-      "jobCount": 29,
+      "jobCount": 24,
       "error": null,
       "stale": false
     },
@@ -2417,7 +2420,7 @@
     {
       "name": "Instacart",
       "ok": true,
-      "jobCount": 14,
+      "jobCount": 15,
       "error": null,
       "stale": false
     },
@@ -2479,10 +2482,10 @@
     },
     {
       "name": "Jeeves",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "JFrog",
@@ -4034,7 +4037,7 @@
     {
       "name": "Ramp",
       "ok": true,
-      "jobCount": 12,
+      "jobCount": 11,
       "error": null,
       "stale": false
     },
@@ -4476,7 +4479,7 @@
       "name": "Shiru",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -4726,10 +4729,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -5252,7 +5255,7 @@
     {
       "name": "UiPath",
       "ok": true,
-      "jobCount": 4,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -5700,6 +5703,39 @@
   ],
   "jobs": [
     {
+      "id": "8447856",
+      "title": "Senior Software Engineer I - Data Infrastructure, Data Governance and Foundations Team",
+      "location": "Canada - Remote (ON, AB, BC, or NS Only)",
+      "team": null,
+      "url": "https://instacart.careers/job/?gh_jid=8447856",
+      "postedAt": "2026-12-04T19:56:59.000Z",
+      "key": "instacart:8447856",
+      "company": "Instacart",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-04T20:00:31.317Z"
+    },
+    {
+      "id": "573974fd-64ec-479a-8d15-6bfbafaf0cbd",
+      "title": "Developer Field Marketer",
+      "location": "North America | San Francisco, New York City",
+      "team": "Marketing",
+      "url": "https://jobs.ashbyhq.com/cognition/573974fd-64ec-479a-8d15-6bfbafaf0cbd",
+      "postedAt": "2026-12-04T19:50:16.361Z",
+      "key": "cognition:573974fd-64ec-479a-8d15-6bfbafaf0cbd",
+      "company": "Cognition",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us",
+        "canada"
+      ],
+      "firstSeen": "2026-12-04T20:00:31.317Z"
+    },
+    {
       "id": "8222698003",
       "title": "Software Engineer I, Backend ",
       "location": "Remote Canada",
@@ -5986,22 +6022,6 @@
         "us"
       ],
       "firstSeen": "2026-12-04T16:40:21.545Z"
-    },
-    {
-      "id": "6a2c70cc-6106-4df8-ab2d-5cc550acc572",
-      "title": "Senior Software Engineer -AI",
-      "location": "Bellevue",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/uipath/6a2c70cc-6106-4df8-ab2d-5cc550acc572",
-      "postedAt": "2026-12-04T16:12:07.181Z",
-      "key": "uipath:6a2c70cc-6106-4df8-ab2d-5cc550acc572",
-      "company": "UiPath",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-04T16:20:20.572Z"
     },
     {
       "id": "114188ad-ce2b-4cbf-afd1-c1ce118dd6b9",
@@ -7561,86 +7581,6 @@
         "us"
       ],
       "firstSeen": "2026-12-02T22:10:21.424Z"
-    },
-    {
-      "id": "6278574004",
-      "title": "Senior AI Engineer - Grafana AI/ML | Australia | Remote",
-      "location": "Australia (Remote)",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278574004",
-      "postedAt": "2026-12-02T22:04:23.000Z",
-      "key": "grafanalabs:6278574004",
-      "company": "Grafana Labs",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "remote"
-      ],
-      "firstSeen": "2026-12-02T22:10:21.424Z"
-    },
-    {
-      "id": "6278569004",
-      "title": "Senior AI Engineer - Grafana AI/ML | Ireland | Remote",
-      "location": "Republic of Ireland (Remote)",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278569004",
-      "postedAt": "2026-12-02T22:01:12.000Z",
-      "key": "grafanalabs:6278569004",
-      "company": "Grafana Labs",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "remote"
-      ],
-      "firstSeen": "2026-12-02T22:10:21.424Z"
-    },
-    {
-      "id": "6278568004",
-      "title": "Senior AI Engineer - Grafana AI/ML | Germany | Remote",
-      "location": "Germany (Remote)",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278568004",
-      "postedAt": "2026-12-02T22:00:15.000Z",
-      "key": "grafanalabs:6278568004",
-      "company": "Grafana Labs",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "remote"
-      ],
-      "firstSeen": "2026-12-02T22:00:32.813Z"
-    },
-    {
-      "id": "6278562004",
-      "title": "Senior AI Engineer - Grafana AI/ML | Spain | Remote",
-      "location": "Spain (Remote)",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278562004",
-      "postedAt": "2026-12-02T21:59:07.000Z",
-      "key": "grafanalabs:6278562004",
-      "company": "Grafana Labs",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "remote"
-      ],
-      "firstSeen": "2026-12-02T22:00:32.813Z"
-    },
-    {
-      "id": "6278559004",
-      "title": "Senior AI Engineer - Grafana AI/ML | United Kingdom | Remote",
-      "location": "United Kingdom (Remote)",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278559004",
-      "postedAt": "2026-12-02T21:57:35.000Z",
-      "key": "grafanalabs:6278559004",
-      "company": "Grafana Labs",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "remote"
-      ],
-      "firstSeen": "2026-12-02T22:00:32.813Z"
     },
     {
       "id": "6278552004",
@@ -35761,55 +35701,6 @@
         "us"
       ],
       "firstSeen": "2026-11-04T20:10:21.182Z"
-    },
-    {
-      "id": "6511d68f-b65d-4499-962f-7e2f75eabe3f",
-      "title": "Software Engineer, Frontend",
-      "location": "New York, NY (HQ) (+4 more)",
-      "team": "Frontend",
-      "url": "https://jobs.ashbyhq.com/ramp/6511d68f-b65d-4499-962f-7e2f75eabe3f",
-      "postedAt": "2026-11-04T19:56:37.701Z",
-      "key": "ramp:6511d68f-b65d-4499-962f-7e2f75eabe3f",
-      "company": "Ramp",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us",
-        "canada"
-      ],
-      "firstSeen": "2026-11-04T20:00:31.131Z"
-    },
-    {
-      "id": "8931033002",
-      "title": "Senior Software Engineer - Access Management",
-      "location": "Bellevue, Washington",
-      "team": null,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8931033002",
-      "postedAt": "2026-11-04T19:55:14.000Z",
-      "key": "databricks:8931033002",
-      "company": "Databricks",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-04T20:00:31.131Z"
-    },
-    {
-      "id": "8910013002",
-      "title": "Senior Machine Learning Engineer (Growth)",
-      "location": "San Francisco Bay Area",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/discord/jobs/8910013002",
-      "postedAt": "2026-11-04T19:52:48.000Z",
-      "key": "discord:8910013002",
-      "company": "Discord",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-04T20:00:31.131Z"
     },
     {
       "id": "JR2029056",
