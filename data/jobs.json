@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T21:50:18.858Z",
+  "generatedAt": "2026-12-05T22:00:28.141Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 98,
     "new-grad": 4,
-    "experienced": 2152
+    "experienced": 2150
   },
   "companies": [
     {
@@ -351,10 +351,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -2656,7 +2656,7 @@
       "name": "Lago",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -2740,7 +2740,7 @@
       "name": "Lingo.dev",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -2915,7 +2915,7 @@
       "name": "Material Security",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -4237,7 +4237,7 @@
     {
       "name": "Roblox",
       "ok": true,
-      "jobCount": 35,
+      "jobCount": 34,
       "error": null,
       "stale": false
     },
@@ -5371,7 +5371,7 @@
     {
       "name": "Verkada",
       "ok": true,
-      "jobCount": 17,
+      "jobCount": 16,
       "error": null,
       "stale": false
     },
@@ -35414,38 +35414,6 @@
       "postedAt": "2026-11-05T22:00:40.330Z",
       "key": "Nvidia:JR2013322",
       "company": "Nvidia",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-05T22:00:35.682Z"
-    },
-    {
-      "id": "8243631",
-      "title": "Software Engineer, Engine Harmony",
-      "location": "San Mateo, CA, United States",
-      "team": null,
-      "url": "https://careers.roblox.com/jobs/8243631?gh_jid=8243631",
-      "postedAt": "2026-11-05T21:51:41.000Z",
-      "key": "roblox:8243631",
-      "company": "Roblox",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-05T22:00:35.682Z"
-    },
-    {
-      "id": "5283655007",
-      "title": "Software Engineer, Cloud Infrastructure",
-      "location": "San Mateo, CA United States",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5283655007",
-      "postedAt": "2026-11-05T21:51:13.000Z",
-      "key": "verkada:5283655007",
-      "company": "Verkada",
       "level": "experienced",
       "term": null,
       "regions": [
