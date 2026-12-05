@@ -1,10 +1,8 @@
 {
-  "generatedAt": "2026-12-05T17:20:23.181Z",
+  "generatedAt": "2026-12-05T17:22:44.620Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
-  "newKeys": [
-    "regent:63ccc46a-4b4a-4543-88ac-1e2a75c7ba5a"
-  ],
+  "lastRunNewCount": 0,
+  "newKeys": [],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -12,7 +10,7 @@
   "levelCounts": {
     "intern": 99,
     "new-grad": 4,
-    "experienced": 2172
+    "experienced": 2171
   },
   "companies": [
     {
@@ -305,7 +303,7 @@
     {
       "name": "Anthropic",
       "ok": true,
-      "jobCount": 32,
+      "jobCount": 31,
       "error": null,
       "stale": false
     },
@@ -353,10 +351,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": false,
+      "ok": true,
       "jobCount": 1,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Arini",
@@ -859,7 +857,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1319,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -35887,22 +35885,6 @@
         "canada"
       ],
       "firstSeen": "2026-11-19T16:30:24.526Z"
-    },
-    {
-      "id": "5468939008",
-      "title": "Applied Scientist, Engineering",
-      "location": "San Francisco, CA",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468939008",
-      "postedAt": "2026-11-05T17:22:17.000Z",
-      "key": "anthropic:5468939008",
-      "company": "Anthropic",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-05T17:30:25.955Z"
     },
     {
       "id": "JR2028311",
