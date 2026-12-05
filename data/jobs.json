@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T00:50:22.591Z",
+  "generatedAt": "2026-12-05T01:00:27.139Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 99,
     "new-grad": 4,
-    "experienced": 2215
+    "experienced": 2214
   },
   "companies": [
     {
@@ -351,10 +351,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": false,
+      "ok": true,
       "jobCount": 2,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Arini",
@@ -1807,10 +1807,10 @@
     },
     {
       "name": "Fleetzero",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Flexport",
@@ -3769,7 +3769,7 @@
       "name": "Plaid",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -5476,7 +5476,7 @@
     {
       "name": "Waymo",
       "ok": true,
-      "jobCount": 18,
+      "jobCount": 17,
       "error": null,
       "stale": false
     },
@@ -5678,10 +5678,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -35355,22 +35355,6 @@
         "us"
       ],
       "firstSeen": "2026-11-05T01:10:18.254Z"
-    },
-    {
-      "id": "8354166",
-      "title": "PCBA Reliability Engineer ",
-      "location": "Mountain View, CA, USA ",
-      "team": null,
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8354166",
-      "postedAt": "2026-11-05T00:53:56.000Z",
-      "key": "waymo:8354166",
-      "company": "Waymo",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-05T01:00:28.230Z"
     },
     {
       "id": "JR2022613",
