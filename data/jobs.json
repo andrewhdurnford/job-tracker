@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T09:00:29.851Z",
+  "generatedAt": "2026-12-05T09:10:17.497Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -66,7 +66,7 @@
       "name": "Adobe",
       "ok": false,
       "jobCount": 6,
-      "error": "response was not valid JSON",
+      "error": "HTTP 429 Too Many Requests",
       "stale": true
     },
     {
@@ -353,7 +353,7 @@
       "name": "Arctic Wolf",
       "ok": false,
       "jobCount": 2,
-      "error": "response was not valid JSON",
+      "error": "HTTP 429 Too Many Requests",
       "stale": true
     },
     {
@@ -1242,7 +1242,7 @@
       "name": "CrowdStrike",
       "ok": false,
       "jobCount": 46,
-      "error": "response was not valid JSON",
+      "error": "HTTP 429 Too Many Requests",
       "stale": true
     },
     {
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "response was not valid JSON",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -4133,7 +4133,7 @@
       "name": "Remitly",
       "ok": false,
       "jobCount": 26,
-      "error": "response was not valid JSON",
+      "error": "HTTP 429 Too Many Requests",
       "stale": true
     },
     {
@@ -4728,7 +4728,7 @@
       "name": "Sprinklr",
       "ok": false,
       "jobCount": 0,
-      "error": "response was not valid JSON",
+      "error": "HTTP 429 Too Many Requests",
       "stale": true
     },
     {
@@ -5400,7 +5400,7 @@
       "name": "Visa",
       "ok": false,
       "jobCount": 20,
-      "error": "response was not valid JSON",
+      "error": "HTTP 429 Too Many Requests",
       "stale": true
     },
     {
@@ -5638,7 +5638,7 @@
       "name": "Zendesk",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
+      "error": "response was not valid JSON",
       "stale": true
     },
     {
@@ -5678,10 +5678,10 @@
     },
     {
       "name": "Zoom",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Zscaler",
@@ -5694,7 +5694,7 @@
       "name": "Zuma",
       "ok": false,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
+      "error": "HTTP 404 Not Found",
       "stale": true
     }
   ],
