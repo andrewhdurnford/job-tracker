@@ -1,10 +1,8 @@
 {
-  "generatedAt": "2026-12-05T02:50:19.072Z",
+  "generatedAt": "2026-12-05T03:00:33.179Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
-  "newKeys": [
-    "regent:70ae04ff-8c51-4979-a362-0707af34c67c"
-  ],
+  "lastRunNewCount": 0,
+  "newKeys": [],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -12,7 +10,7 @@
   "levelCounts": {
     "intern": 99,
     "new-grad": 4,
-    "experienced": 2208
+    "experienced": 2207
   },
   "companies": [
     {
@@ -74,7 +72,7 @@
     {
       "name": "Adyen",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -593,7 +591,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -859,7 +857,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1319,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -5680,10 +5678,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -35222,22 +35220,6 @@
         "us"
       ],
       "firstSeen": "2026-11-05T08:30:25.419Z"
-    },
-    {
-      "id": "8354657",
-      "title": "Staff Engineer - Mobile Payments & Terminal Experiences",
-      "location": "Chicago",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/adyen/jobs/8354657",
-      "postedAt": "2026-11-05T02:50:23.000Z",
-      "key": "adyen:8354657",
-      "company": "Adyen",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-04T04:40:20.335Z"
     },
     {
       "id": "JR2027548",
