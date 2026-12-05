@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T20:40:20.077Z",
+  "generatedAt": "2026-12-05T20:50:18.957Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 98,
     "new-grad": 4,
-    "experienced": 2159
+    "experienced": 2157
   },
   "companies": [
     {
@@ -591,7 +591,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -780,7 +780,7 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1290,7 +1290,7 @@
     {
       "name": "Databricks",
       "ok": true,
-      "jobCount": 9,
+      "jobCount": 8,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4237,7 +4237,7 @@
     {
       "name": "Roblox",
       "ok": true,
-      "jobCount": 36,
+      "jobCount": 35,
       "error": null,
       "stale": false
     },
@@ -35558,38 +35558,6 @@
       "postedAt": "2026-11-05T20:50:27.247Z",
       "key": "Visa:REF084840W",
       "company": "Visa",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-05T20:50:22.768Z"
-    },
-    {
-      "id": "8284037",
-      "title": "Principal Software Engineer, Languages & Compilers",
-      "location": "San Mateo, CA, United States",
-      "team": null,
-      "url": "https://careers.roblox.com/jobs/8284037?gh_jid=8284037",
-      "postedAt": "2026-11-05T20:48:35.000Z",
-      "key": "roblox:8284037",
-      "company": "Roblox",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-05T20:50:22.768Z"
-    },
-    {
-      "id": "8823788002",
-      "title": "Sr. Forward Deployed Engineer - Public Sector",
-      "location": "Alabama; Berkeley, California; Connecticut; Kansas City, Missouri; Maryland; New Hampshire; New Jersey; North Carolina; Remote - California; Remote - Colorado; Remote - Illinois; Remote - Massachusetts; Remote - Missouri; Remote - New York; Remote - Pennsylvania; Remote - Virginia; Remote - Washington; Remote - Washington D.C.; Rhode Island; San Diego, California; South Carolina",
-      "team": null,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8823788002",
-      "postedAt": "2026-11-05T20:41:38.000Z",
-      "key": "databricks:8823788002",
-      "company": "Databricks",
       "level": "experienced",
       "term": null,
       "regions": [
