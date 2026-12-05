@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-05T02:40:21.279Z",
+  "generatedAt": "2026-12-05T02:50:19.072Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "regent:70ae04ff-8c51-4979-a362-0707af34c67c"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 99,
     "new-grad": 4,
-    "experienced": 2207
+    "experienced": 2208
   },
   "companies": [
     {
@@ -591,7 +593,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -780,7 +782,7 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -857,7 +859,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -934,7 +936,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1464,10 +1466,10 @@
     },
     {
       "name": "Doxel",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Dropbox",
@@ -4125,7 +4127,7 @@
     {
       "name": "REGENT",
       "ok": true,
-      "jobCount": 8,
+      "jobCount": 9,
       "error": null,
       "stale": false
     },
@@ -5678,10 +5680,10 @@
     },
     {
       "name": "Zoom",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Zscaler",
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "70ae04ff-8c51-4979-a362-0707af34c67c",
+      "title": "Staff Model-Based Flight Software Engineer",
+      "location": "North Kingstown, Rhode Island, USA",
+      "team": "GNC",
+      "url": "https://jobs.ashbyhq.com/REGENT/70ae04ff-8c51-4979-a362-0707af34c67c",
+      "postedAt": "2026-12-05T02:46:20.943Z",
+      "key": "regent:70ae04ff-8c51-4979-a362-0707af34c67c",
+      "company": "REGENT",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-05T02:50:19.072Z"
+    },
     {
       "id": "f1e85db0-f0d2-462d-a509-329282a201dd",
       "title": "Senior Embedded Systems Software Engineer",
