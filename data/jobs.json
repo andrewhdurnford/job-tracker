@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T01:00:27.139Z",
+  "generatedAt": "2026-12-05T01:10:19.553Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 99,
     "new-grad": 4,
-    "experienced": 2214
+    "experienced": 2213
   },
   "companies": [
     {
@@ -351,10 +351,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 2,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -1807,10 +1807,10 @@
     },
     {
       "name": "Fleetzero",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Flexport",
@@ -3068,7 +3068,7 @@
     {
       "name": "Mirendil",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 0,
       "error": null,
       "stale": false
     },
@@ -3769,7 +3769,7 @@
       "name": "Plaid",
       "ok": false,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -35339,22 +35339,6 @@
         "us"
       ],
       "firstSeen": "2026-11-05T01:20:22.538Z"
-    },
-    {
-      "id": "ff6ad813-cf78-46fe-8bea-d8244e9d1042",
-      "title": "Member of Technical Staff, Security Engineer",
-      "location": "San Francisco",
-      "team": "Tech",
-      "url": "https://jobs.ashbyhq.com/mirendil/ff6ad813-cf78-46fe-8bea-d8244e9d1042",
-      "postedAt": "2026-11-05T01:08:30.192Z",
-      "key": "mirendil:ff6ad813-cf78-46fe-8bea-d8244e9d1042",
-      "company": "Mirendil",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-05T01:10:18.254Z"
     },
     {
       "id": "JR2022613",
