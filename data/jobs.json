@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T00:00:28.333Z",
+  "generatedAt": "2026-12-06T00:10:30.121Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,13 +10,13 @@
   "levelCounts": {
     "intern": 98,
     "new-grad": 4,
-    "experienced": 2138
+    "experienced": 2136
   },
   "companies": [
     {
       "name": "1Password",
       "ok": true,
-      "jobCount": 8,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -351,10 +351,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -1010,7 +1010,7 @@
     {
       "name": "Cloudflare",
       "ok": true,
-      "jobCount": 30,
+      "jobCount": 29,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -3083,7 +3083,7 @@
       "name": "Mistral AI",
       "ok": false,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -35147,39 +35147,6 @@
         "us"
       ],
       "firstSeen": "2026-11-06T00:40:21.599Z"
-    },
-    {
-      "id": "8263016",
-      "title": "Senior Software Engineer - Kubernetes Platform",
-      "location": "Distributed; Hybrid",
-      "team": "Engineering",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8263016?gh_jid=8263016",
-      "postedAt": "2026-11-06T00:01:53.000Z",
-      "key": "cloudflare:8263016",
-      "company": "Cloudflare",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "remote"
-      ],
-      "firstSeen": "2026-11-06T00:10:21.691Z"
-    },
-    {
-      "id": "59ca115c-3a05-417a-985f-a77246309d07",
-      "title": "Senior Developer, Trust Platforms",
-      "location": "Remote (United States | Canada)",
-      "team": "Platform Engineering",
-      "url": "https://jobs.ashbyhq.com/1password/59ca115c-3a05-417a-985f-a77246309d07",
-      "postedAt": "2026-11-06T00:01:36.889Z",
-      "key": "1password:59ca115c-3a05-417a-985f-a77246309d07",
-      "company": "1Password",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us",
-        "canada"
-      ],
-      "firstSeen": "2026-11-06T00:10:21.691Z"
     },
     {
       "id": "R1005300",
