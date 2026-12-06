@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T18:40:18.695Z",
+  "generatedAt": "2026-12-06T18:50:18.554Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -8,9 +8,9 @@
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
-    "intern": 96,
+    "intern": 93,
     "new-grad": 4,
-    "experienced": 2102
+    "experienced": 2101
   },
   "companies": [
     {
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -1486,7 +1486,7 @@
     {
       "name": "Duolingo",
       "ok": true,
-      "jobCount": 5,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -2382,7 +2382,7 @@
     {
       "name": "InfluxData",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 0,
       "error": null,
       "stale": false
     },
@@ -3369,7 +3369,7 @@
     {
       "name": "Notion",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -4131,10 +4131,10 @@
     },
     {
       "name": "Remitly",
-      "ok": true,
+      "ok": false,
       "jobCount": 32,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Remora",
@@ -4726,10 +4726,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -5034,10 +5034,10 @@
     },
     {
       "name": "Tempus AI",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Tennr",
@@ -5636,10 +5636,10 @@
     },
     {
       "name": "Zendesk",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zerocater",
@@ -34310,82 +34310,6 @@
         "us"
       ],
       "firstSeen": "2026-11-06T19:10:22.460Z"
-    },
-    {
-      "id": "e8924882-1020-440f-8a1b-511262040fcf",
-      "title": "Senior Software Engineer, Database",
-      "location": "Remote Canada (+2 more)",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/Influxdata/e8924882-1020-440f-8a1b-511262040fcf",
-      "postedAt": "2026-11-06T18:49:38.295Z",
-      "key": "influxdata:e8924882-1020-440f-8a1b-511262040fcf",
-      "company": "InfluxData",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "canada"
-      ],
-      "firstSeen": "2026-11-06T19:00:33.785Z"
-    },
-    {
-      "id": "8928712002",
-      "title": "AI Research Intern (PhD)",
-      "location": "New York, NY; Pittsburgh, PA",
-      "team": null,
-      "url": "https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002",
-      "postedAt": "2026-11-06T18:45:51.000Z",
-      "key": "duolingo:8928712002",
-      "company": "Duolingo",
-      "level": "intern",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-06T18:50:19.657Z"
-    },
-    {
-      "id": "43ffba97-b64a-4c6a-ac13-c803253c9413",
-      "title": "Software Engineering Intern, Frontend (Summer 2027)",
-      "location": "New York, New York (+1 more)",
-      "team": "Early Career",
-      "url": "https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413",
-      "postedAt": "2026-11-06T18:42:11.019Z",
-      "key": "notion:43ffba97-b64a-4c6a-ac13-c803253c9413",
-      "company": "Notion",
-      "level": "intern",
-      "term": {
-        "label": "Summer 2027",
-        "seasons": [
-          "summer"
-        ],
-        "year": 2027
-      },
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-06T18:50:19.657Z"
-    },
-    {
-      "id": "27090d0f-07d3-419b-adaa-837b5e22f947",
-      "title": "Software Engineering Intern, iOS (Summer 2027)",
-      "location": "New York, New York",
-      "team": "Early Career",
-      "url": "https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947",
-      "postedAt": "2026-11-06T18:41:27.009Z",
-      "key": "notion:27090d0f-07d3-419b-adaa-837b5e22f947",
-      "company": "Notion",
-      "level": "intern",
-      "term": {
-        "label": "Summer 2027",
-        "seasons": [
-          "summer"
-        ],
-        "year": 2027
-      },
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-06T18:50:19.657Z"
     },
     {
       "id": "JR2028267",
