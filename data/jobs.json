@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T00:30:23.429Z",
+  "generatedAt": "2026-12-06T00:40:20.681Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 98,
     "new-grad": 4,
-    "experienced": 2136
+    "experienced": 2135
   },
   "companies": [
     {
@@ -877,7 +877,7 @@
     {
       "name": "Chainguard",
       "ok": true,
-      "jobCount": 8,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -35125,22 +35125,6 @@
       "postedAt": "2026-11-06T00:40:25.894Z",
       "key": "Nvidia:JR2029419",
       "company": "Nvidia",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-06T00:40:21.599Z"
-    },
-    {
-      "id": "4727461006",
-      "title": "Staff Software Engineer, Chainguard Harness",
-      "location": "United States - Remote",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/chainguard/jobs/4727461006",
-      "postedAt": "2026-11-06T00:35:04.000Z",
-      "key": "chainguard:4727461006",
-      "company": "Chainguard",
       "level": "experienced",
       "term": null,
       "regions": [
