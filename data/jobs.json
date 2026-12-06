@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T22:20:21.863Z",
+  "generatedAt": "2026-12-06T22:30:24.917Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -8,9 +8,9 @@
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
-    "intern": 89,
+    "intern": 88,
     "new-grad": 4,
-    "experienced": 2082
+    "experienced": 2081
   },
   "companies": [
     {
@@ -429,7 +429,7 @@
     {
       "name": "Astranis",
       "ok": true,
-      "jobCount": 4,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -527,7 +527,7 @@
     {
       "name": "Bayesian Health",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 0,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -30324,22 +30324,6 @@
       "firstSeen": "2026-11-11T03:20:25.951Z"
     },
     {
-      "id": "3ea2fcfb-9a68-4b8d-a9aa-600a733ef655",
-      "title": "Software Engineer, Data & Analytics Platform",
-      "location": "Remote - US Only",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/bayesianhealth/3ea2fcfb-9a68-4b8d-a9aa-600a733ef655",
-      "postedAt": "2026-11-11T03:01:33.372Z",
-      "key": "bayesianhealth:3ea2fcfb-9a68-4b8d-a9aa-600a733ef655",
-      "company": "Bayesian Health",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-11T03:10:21.083Z"
-    },
-    {
       "id": "b8a87691-3b2a-4960-aa0e-cda34894039c",
       "title": "Deployment Engineer, Global Ops",
       "location": "San Francisco",
@@ -33860,28 +33844,6 @@
         "canada"
       ],
       "firstSeen": "2026-11-06T22:40:20.209Z"
-    },
-    {
-      "id": "4704571006",
-      "title": "Embedded Software Developer, Network/Payload Intern (Winter 2027)",
-      "location": "San Francisco",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/astranis/jobs/4704571006",
-      "postedAt": "2026-11-06T22:30:11.000Z",
-      "key": "astranis:4704571006",
-      "company": "Astranis",
-      "level": "intern",
-      "term": {
-        "label": "Winter 2027",
-        "seasons": [
-          "winter"
-        ],
-        "year": 2027
-      },
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-06T22:30:29.426Z"
     },
     {
       "id": "8197230003",
