@@ -1,8 +1,11 @@
 {
-  "generatedAt": "2026-12-06T23:30:24.402Z",
+  "generatedAt": "2026-12-06T23:40:19.632Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 2,
+  "newKeys": [
+    "harvey:50a8df2a-c50e-4326-ae90-0c9f8ee0cf1d",
+    "harvey:e791e8a0-10dc-4f6e-bcbd-8945c6884ed3"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +13,7 @@
   "levelCounts": {
     "intern": 88,
     "new-grad": 4,
-    "experienced": 2074
+    "experienced": 2075
   },
   "companies": [
     {
@@ -1317,10 +1320,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -2172,7 +2175,7 @@
     {
       "name": "Harvey",
       "ok": true,
-      "jobCount": 5,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -3089,7 +3092,7 @@
     {
       "name": "Mixpanel",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 0,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "e791e8a0-10dc-4f6e-bcbd-8945c6884ed3",
+      "title": "Senior Product Security Engineer",
+      "location": "New York",
+      "team": "Security",
+      "url": "https://jobs.ashbyhq.com/harvey/e791e8a0-10dc-4f6e-bcbd-8945c6884ed3",
+      "postedAt": "2026-12-06T23:32:30.353Z",
+      "key": "harvey:e791e8a0-10dc-4f6e-bcbd-8945c6884ed3",
+      "company": "Harvey",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-06T23:40:19.632Z"
+    },
+    {
+      "id": "50a8df2a-c50e-4326-ae90-0c9f8ee0cf1d",
+      "title": "Senior Product Security Engineer",
+      "location": "San Francisco (+1 more)",
+      "team": "Security",
+      "url": "https://jobs.ashbyhq.com/harvey/50a8df2a-c50e-4326-ae90-0c9f8ee0cf1d",
+      "postedAt": "2026-12-06T23:32:08.075Z",
+      "key": "harvey:50a8df2a-c50e-4326-ae90-0c9f8ee0cf1d",
+      "company": "Harvey",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-06T23:40:19.632Z"
+    },
     {
       "id": "R1007036",
       "title": "Data Engineer 5, Global Payment Network",
@@ -33715,22 +33750,6 @@
         "canada"
       ],
       "firstSeen": "2026-11-06T23:50:19.122Z"
-    },
-    {
-      "id": "8357923",
-      "title": "Senior Security Engineer",
-      "location": "San Francisco",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/mixpanel/jobs/8357923",
-      "postedAt": "2026-11-06T23:34:14.000Z",
-      "key": "mixpanel:8357923",
-      "company": "Mixpanel",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-19T18:20:19.979Z"
     },
     {
       "id": "8197230003",
