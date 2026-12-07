@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-07T21:50:24.489Z",
+  "generatedAt": "2026-12-07T22:00:28.590Z",
   "bootstrap": false,
   "lastRunNewCount": 2,
   "newKeys": [
-    "sambanovasystems:6268735004",
-    "sambanovasystems:6268174004"
+    "decagon:4a69b01d-6388-462a-8336-7cb288a87a0e",
+    "decagon:69fd28a8-0de2-45a5-9b98-33725515add4"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -13,7 +13,7 @@
   "levelCounts": {
     "intern": 90,
     "new-grad": 4,
-    "experienced": 2089
+    "experienced": 2091
   },
   "companies": [
     {
@@ -594,7 +594,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -783,7 +783,7 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -860,7 +860,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -937,7 +937,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1349,7 +1349,7 @@
     {
       "name": "Decagon",
       "ok": true,
-      "jobCount": 4,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -5681,10 +5681,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5702,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "69fd28a8-0de2-45a5-9b98-33725515add4",
+      "title": "Research Engineer, Speech Models",
+      "location": "San Francisco (+1 more)",
+      "team": "Research",
+      "url": "https://jobs.ashbyhq.com/decagon/69fd28a8-0de2-45a5-9b98-33725515add4",
+      "postedAt": "2026-12-07T21:51:06.138Z",
+      "key": "decagon:69fd28a8-0de2-45a5-9b98-33725515add4",
+      "company": "Decagon",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-07T22:00:28.590Z"
+    },
+    {
+      "id": "4a69b01d-6388-462a-8336-7cb288a87a0e",
+      "title": "Senior Research Engineer, Speech Models",
+      "location": "San Francisco (+1 more)",
+      "team": "Research",
+      "url": "https://jobs.ashbyhq.com/decagon/4a69b01d-6388-462a-8336-7cb288a87a0e",
+      "postedAt": "2026-12-07T21:51:02.896Z",
+      "key": "decagon:4a69b01d-6388-462a-8336-7cb288a87a0e",
+      "company": "Decagon",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-07T22:00:28.590Z"
+    },
     {
       "id": "6268735004",
       "title": "DevOps Engineer",
