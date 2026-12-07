@@ -1,9 +1,10 @@
 {
-  "generatedAt": "2026-12-07T16:10:20.994Z",
+  "generatedAt": "2026-12-07T16:20:20.956Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 2,
   "newKeys": [
-    "Capital One:R1001437"
+    "snowflake:c777f6ca-09f5-477c-80d9-39d5e677de83",
+    "snowflake:84a3407e-a18c-4c1c-bd74-8e57dbf71c8b"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +13,7 @@
   "levelCounts": {
     "intern": 89,
     "new-grad": 4,
-    "experienced": 2072
+    "experienced": 2074
   },
   "companies": [
     {
@@ -593,7 +594,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -782,7 +783,7 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -859,7 +860,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -936,7 +937,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1279,7 +1280,7 @@
       "name": "Cursor",
       "ok": false,
       "jobCount": 7,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1319,10 +1320,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4434,10 +4435,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -4638,7 +4639,7 @@
     {
       "name": "Snowflake",
       "ok": true,
-      "jobCount": 14,
+      "jobCount": 16,
       "error": null,
       "stale": false
     },
@@ -4728,10 +4729,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -5638,10 +5639,10 @@
     },
     {
       "name": "Zendesk",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zerocater",
@@ -5680,10 +5681,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5701,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "84a3407e-a18c-4c1c-bd74-8e57dbf71c8b",
+      "title": "Senior Software Engineer - Cortex Tools",
+      "location": "US-CA-Menlo Park",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/snowflake/84a3407e-a18c-4c1c-bd74-8e57dbf71c8b",
+      "postedAt": "2026-12-07T16:12:23.162Z",
+      "key": "snowflake:84a3407e-a18c-4c1c-bd74-8e57dbf71c8b",
+      "company": "Snowflake",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-07T16:20:20.956Z"
+    },
+    {
+      "id": "c777f6ca-09f5-477c-80d9-39d5e677de83",
+      "title": "Software Engineer - Cortex Tools",
+      "location": "US-CA-Menlo Park",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/snowflake/c777f6ca-09f5-477c-80d9-39d5e677de83",
+      "postedAt": "2026-12-07T16:10:10.661Z",
+      "key": "snowflake:c777f6ca-09f5-477c-80d9-39d5e677de83",
+      "company": "Snowflake",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-07T16:20:20.956Z"
+    },
     {
       "id": "R1007050",
       "title": "Full Stack Engineer 4",
@@ -14621,7 +14654,7 @@
     },
     {
       "id": "b1026ed1-1134-48cc-a8ad-780241ca7651",
-      "title": "Sr. Data Center Network Development Engineer",
+      "title": "Sr. Network Development Engineer",
       "location": "Sunnyvale, CA (+3 more)",
       "team": "Datacenters",
       "url": "https://jobs.ashbyhq.com/cerebras/b1026ed1-1134-48cc-a8ad-780241ca7651",
