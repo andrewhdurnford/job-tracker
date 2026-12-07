@@ -1,8 +1,12 @@
 {
-  "generatedAt": "2026-12-07T18:20:22.222Z",
+  "generatedAt": "2026-12-07T18:30:35.548Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 3,
+  "newKeys": [
+    "checkr:8457903",
+    "checkr:8457902",
+    "checkr:8457905"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +14,7 @@
   "levelCounts": {
     "intern": 90,
     "new-grad": 4,
-    "experienced": 2071
+    "experienced": 2069
   },
   "companies": [
     {
@@ -1052,7 +1056,7 @@
     {
       "name": "Coinbase",
       "ok": true,
-      "jobCount": 19,
+      "jobCount": 18,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1321,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -1409,7 +1413,7 @@
     {
       "name": "Discord",
       "ok": true,
-      "jobCount": 8,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -2031,10 +2035,10 @@
     },
     {
       "name": "Gopuff",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "GovDash",
@@ -3585,10 +3589,10 @@
     },
     {
       "name": "Palantir",
-      "ok": true,
+      "ok": false,
       "jobCount": 4,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Paradigm",
@@ -4726,10 +4730,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -5034,10 +5038,10 @@
     },
     {
       "name": "Tempus AI",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Tennr",
@@ -5678,10 +5682,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5699,6 +5703,54 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8457905",
+      "title": "Senior Software Engineer (Ruby/Rails), MVR",
+      "location": "San Francisco, California, United States",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/checkr/jobs/8457905",
+      "postedAt": "2026-12-07T18:26:51.000Z",
+      "key": "checkr:8457905",
+      "company": "Checkr",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-07T18:30:35.548Z"
+    },
+    {
+      "id": "8457903",
+      "title": "Senior IT Identity Automation Engineer",
+      "location": "San Francisco, California, United States",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/checkr/jobs/8457903",
+      "postedAt": "2026-12-07T18:26:04.000Z",
+      "key": "checkr:8457903",
+      "company": "Checkr",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-07T18:30:35.548Z"
+    },
+    {
+      "id": "8457902",
+      "title": "Senior Machine Learning Engineer",
+      "location": "San Francisco, California, United States",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/checkr/jobs/8457902",
+      "postedAt": "2026-12-07T18:25:12.000Z",
+      "key": "checkr:8457902",
+      "company": "Checkr",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-07T18:30:35.548Z"
+    },
     {
       "id": "8440674",
       "title": "Senior Network Engineer, AI Infra",
@@ -7010,7 +7062,7 @@
     },
     {
       "id": "8944925002",
-      "title": "Software Engineer",
+      "title": "Software Engineer, Deposits & Insights",
       "location": "San Francisco, CA, USA",
       "team": null,
       "url": "https://boards.greenhouse.io/chime/jobs/8944925002?gh_jid=8944925002",
@@ -12927,38 +12979,6 @@
       "firstSeen": "2026-11-30T21:30:28.587Z"
     },
     {
-      "id": "8431140",
-      "title": "Senior IT Identity Automation Engineer",
-      "location": "San Francisco, California, United States",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/checkr/jobs/8431140",
-      "postedAt": "2026-11-30T21:20:37.000Z",
-      "key": "checkr:8431140",
-      "company": "Checkr",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T21:30:28.587Z"
-    },
-    {
-      "id": "8431135",
-      "title": "Senior Machine Learning Engineer",
-      "location": "San Francisco, California, United States",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/checkr/jobs/8431135",
-      "postedAt": "2026-11-30T21:19:09.000Z",
-      "key": "checkr:8431135",
-      "company": "Checkr",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T21:20:20.726Z"
-    },
-    {
       "id": "0718d2d7-b3f6-4057-a053-459962ddf523",
       "title": "Full-Stack Software Developer 2",
       "location": "US Remote",
@@ -18159,22 +18179,6 @@
       "firstSeen": "2026-11-23T21:30:23.127Z"
     },
     {
-      "id": "8412514",
-      "title": "Senior Software Engineer (Ruby/Rails), MVR",
-      "location": "San Francisco, California, United States",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/checkr/jobs/8412514",
-      "postedAt": "2026-11-23T21:23:45.000Z",
-      "key": "checkr:8412514",
-      "company": "Checkr",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-23T21:30:23.127Z"
-    },
-    {
       "id": "8328568",
       "title": "Security Engineer, Offensive Security",
       "location": "Remote - US: Select locations",
@@ -22928,22 +22932,6 @@
       "url": "https://job-boards.greenhouse.io/discord/jobs/8948573002",
       "postedAt": "2026-11-18T21:06:55.000Z",
       "key": "discord:8948573002",
-      "company": "Discord",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-18T21:10:32.660Z"
-    },
-    {
-      "id": "8945979002",
-      "title": "Staff Software Engineer, Safety Processing",
-      "location": "San Francisco Bay Area or Remote (U.S.)",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/discord/jobs/8945979002",
-      "postedAt": "2026-11-18T21:06:46.000Z",
-      "key": "discord:8945979002",
       "company": "Discord",
       "level": "experienced",
       "term": null,
@@ -32777,22 +32765,6 @@
       "term": null,
       "regions": [
         "canada"
-      ],
-      "firstSeen": "2026-11-09T19:50:23.751Z"
-    },
-    {
-      "id": "8278991",
-      "title": "Software Engineer-1, Money Movement ",
-      "location": "Remote - USA",
-      "team": null,
-      "url": "https://www.coinbase.com/careers/positions/8278991?gh_jid=8278991",
-      "postedAt": "2026-11-09T19:43:45.000Z",
-      "key": "coinbase:8278991",
-      "company": "Coinbase",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
       ],
       "firstSeen": "2026-11-09T19:50:23.751Z"
     },
