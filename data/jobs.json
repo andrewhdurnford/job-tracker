@@ -1,10 +1,11 @@
 {
-  "generatedAt": "2026-12-07T19:50:19.292Z",
+  "generatedAt": "2026-12-07T20:00:28.422Z",
   "bootstrap": false,
-  "lastRunNewCount": 2,
+  "lastRunNewCount": 3,
   "newKeys": [
-    "databricks:8971681002",
-    "waymo:8458009"
+    "Capital One:R1007036",
+    "ServiceTitan:JR116597",
+    "spacex:8974631002"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -13,7 +14,7 @@
   "levelCounts": {
     "intern": 91,
     "new-grad": 4,
-    "experienced": 2071
+    "experienced": 2072
   },
   "companies": [
     {
@@ -594,7 +595,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -783,13 +784,13 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 111,
+      "jobCount": 112,
       "error": null,
       "stale": false
     },
@@ -860,7 +861,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -937,7 +938,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1280,7 +1281,7 @@
       "name": "Cursor",
       "ok": false,
       "jobCount": 7,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -3420,10 +3421,10 @@
     },
     {
       "name": "NUVACORE",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Nvidia",
@@ -3512,7 +3513,7 @@
     {
       "name": "OpenAI",
       "ok": true,
-      "jobCount": 55,
+      "jobCount": 54,
       "error": null,
       "stale": false
     },
@@ -4435,10 +4436,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": false,
-      "jobCount": 1,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "ok": true,
+      "jobCount": 2,
+      "error": null,
+      "stale": false
     },
     {
       "name": "Sesame",
@@ -4695,7 +4696,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 252,
+      "jobCount": 253,
       "error": null,
       "stale": false
     },
@@ -4729,10 +4730,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Spruce Systems",
@@ -4829,7 +4830,7 @@
       "name": "Suger",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -5108,7 +5109,7 @@
     {
       "name": "Toast",
       "ok": true,
-      "jobCount": 12,
+      "jobCount": 11,
       "error": null,
       "stale": false
     },
@@ -5702,6 +5703,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "JR116597",
+      "title": "Staff Software Engineer",
+      "location": "US Remote",
+      "team": null,
+      "url": "https://servicetitan.wd1.myworkdayjobs.com/en-US/ServiceTitan/job/US-Remote/Staff-Software-Engineer_JR116597",
+      "postedAt": "2026-12-07T20:00:32.959Z",
+      "key": "ServiceTitan:JR116597",
+      "company": "ServiceTitan",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-07T20:00:28.422Z"
+    },
+    {
+      "id": "8974631002",
+      "title": "Full Stack Software Engineer (Components - Software Tools)",
+      "location": "Hawthorne, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8974631002?gh_jid=8974631002",
+      "postedAt": "2026-12-07T19:56:21.000Z",
+      "key": "spacex:8974631002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-07T20:00:28.422Z"
+    },
     {
       "id": "8458009",
       "title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer",
@@ -6343,6 +6376,22 @@
         "us"
       ],
       "firstSeen": "2026-12-06T23:40:19.632Z"
+    },
+    {
+      "id": "R1007036",
+      "title": "Data Engineer 5, Global Payment Network",
+      "location": "McLean, VA",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Data-Engineer-5--Global-Payment-Network_R1007036-1",
+      "postedAt": "2026-12-06T20:00:32.797Z",
+      "key": "Capital One:R1007036",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-07T20:00:28.422Z"
     },
     {
       "id": "R1006944",
@@ -7047,22 +7096,6 @@
         "us"
       ],
       "firstSeen": "2026-12-04T20:50:26.796Z"
-    },
-    {
-      "id": "8167216",
-      "title": "Software Engineer, Toast Delivery Services",
-      "location": "Remote, US",
-      "team": null,
-      "url": "https://careers.toasttab.com/jobs?gh_jid=8167216",
-      "postedAt": "2026-12-04T20:17:13.000Z",
-      "key": "toast:8167216",
-      "company": "Toast",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-07T19:00:29.515Z"
     },
     {
       "id": "bd05ed91-5452-4e83-8698-f1445aa50912",
@@ -17559,22 +17592,6 @@
       "firstSeen": "2026-11-24T15:00:28.582Z"
     },
     {
-      "id": "07fddd60-30a7-45fb-8564-f0ad1cd75716",
-      "title": "Global Head of Applied AI Engineering, SMB / Mid-Market",
-      "location": "San Francisco",
-      "team": "Technical Success",
-      "url": "https://jobs.ashbyhq.com/openai/07fddd60-30a7-45fb-8564-f0ad1cd75716",
-      "postedAt": "2026-11-24T14:55:21.181Z",
-      "key": "openai:07fddd60-30a7-45fb-8564-f0ad1cd75716",
-      "company": "OpenAI",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-24T15:00:28.582Z"
-    },
-    {
       "id": "8f8b2e96-290e-49ea-859b-68436b7dc662",
       "title": "Founding Evaluation Engineer",
       "location": "Remote",
@@ -23027,7 +23044,7 @@
     },
     {
       "id": "8948573002",
-      "title": "Staff Software Engineer, Safety Platform",
+      "title": "Staff Software Engineer, Safety Foundations",
       "location": "San Francisco Bay Area or Remote (U.S.)",
       "team": null,
       "url": "https://job-boards.greenhouse.io/discord/jobs/8948573002",
