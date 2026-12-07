@@ -1,16 +1,19 @@
 {
-  "generatedAt": "2026-12-07T19:40:23.399Z",
+  "generatedAt": "2026-12-07T19:50:19.292Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 2,
+  "newKeys": [
+    "databricks:8971681002",
+    "waymo:8458009"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
-    "intern": 90,
+    "intern": 91,
     "new-grad": 4,
-    "experienced": 2073
+    "experienced": 2071
   },
   "companies": [
     {
@@ -351,10 +354,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -591,7 +594,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -780,13 +783,13 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 112,
+      "jobCount": 111,
       "error": null,
       "stale": false
     },
@@ -857,7 +860,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -934,7 +937,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1277,7 +1280,7 @@
       "name": "Cursor",
       "ok": false,
       "jobCount": 7,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1290,7 +1293,7 @@
     {
       "name": "Databricks",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1320,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -3670,7 +3673,7 @@
     {
       "name": "Perplexity",
       "ok": true,
-      "jobCount": 10,
+      "jobCount": 9,
       "error": null,
       "stale": false
     },
@@ -4636,7 +4639,7 @@
     {
       "name": "Snowflake",
       "ok": true,
-      "jobCount": 17,
+      "jobCount": 16,
       "error": null,
       "stale": false
     },
@@ -5476,7 +5479,7 @@
     {
       "name": "Waymo",
       "ok": true,
-      "jobCount": 13,
+      "jobCount": 14,
       "error": null,
       "stale": false
     },
@@ -5678,10 +5681,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5700,20 +5703,42 @@
   ],
   "jobs": [
     {
-      "id": "36bf6d0a-b6b7-45b6-94fb-846e5d5f31b1",
-      "title": "Member of Technical Staff (Software Engineer, Realtime Media Infrastructure)",
-      "location": "San Francisco",
-      "team": "AI Products",
-      "url": "https://jobs.ashbyhq.com/Perplexity/36bf6d0a-b6b7-45b6-94fb-846e5d5f31b1",
-      "postedAt": "2026-12-07T19:32:21.865Z",
-      "key": "perplexity:36bf6d0a-b6b7-45b6-94fb-846e5d5f31b1",
-      "company": "Perplexity",
+      "id": "8458009",
+      "title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer",
+      "location": "Mountain View, California",
+      "team": null,
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8458009",
+      "postedAt": "2026-12-07T19:47:50.000Z",
+      "key": "waymo:8458009",
+      "company": "Waymo",
+      "level": "intern",
+      "term": {
+        "label": "Summer 2027",
+        "seasons": [
+          "summer"
+        ],
+        "year": 2027
+      },
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-07T19:50:19.292Z"
+    },
+    {
+      "id": "8971681002",
+      "title": "Senior Forward Deployed Engineer (Retail)",
+      "location": "Atlanta, Georgia; Austin, Texas; Boston, Massachusetts; Chicago, Illinois; Connecticut; Dallas, Texas; Denver, Colorado; Detroit, Michigan; Florida, United States; Indiana; Kansas City, Missouri; Los Angeles, California; Minnesota; Nevada; New Jersey; New Mexico; New York City, New York; Ohio; Phoenix, Arizona; San Francisco, California; Wisconsin",
+      "team": null,
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8971681002",
+      "postedAt": "2026-12-07T19:45:13.000Z",
+      "key": "databricks:8971681002",
+      "company": "Databricks",
       "level": "experienced",
       "term": null,
       "regions": [
         "us"
       ],
-      "firstSeen": "2026-12-07T19:33:35.744Z"
+      "firstSeen": "2026-12-07T19:50:19.292Z"
     },
     {
       "id": "aafb1cde-3545-4c6f-ac57-6a8d462199c3",
@@ -6318,22 +6343,6 @@
         "us"
       ],
       "firstSeen": "2026-12-06T23:40:19.632Z"
-    },
-    {
-      "id": "R1007036",
-      "title": "Data Engineer 5, Global Payment Network",
-      "location": "McLean, VA",
-      "team": null,
-      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Data-Engineer-5--Global-Payment-Network_R1007036-1",
-      "postedAt": "2026-12-06T17:00:32.058Z",
-      "key": "Capital One:R1007036",
-      "company": "Capital One",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-06T17:00:29.323Z"
     },
     {
       "id": "R1006944",
@@ -30653,22 +30662,6 @@
         "us"
       ],
       "firstSeen": "2026-11-11T01:00:30.512Z"
-    },
-    {
-      "id": "c03acc32-f60b-40de-9838-e954d3f419b9",
-      "title": "SENIOR SOFTWARE ENGINEER",
-      "location": "US-CA-Menlo Park",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/snowflake/c03acc32-f60b-40de-9838-e954d3f419b9",
-      "postedAt": "2026-11-11T00:34:17.190Z",
-      "key": "snowflake:c03acc32-f60b-40de-9838-e954d3f419b9",
-      "company": "Snowflake",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-11T00:40:24.451Z"
     },
     {
       "id": "8374703",
