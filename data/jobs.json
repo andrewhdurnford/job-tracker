@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T00:00:32.259Z",
+  "generatedAt": "2026-12-07T00:10:28.414Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 88,
     "new-grad": 4,
-    "experienced": 2073
+    "experienced": 2072
   },
   "companies": [
     {
@@ -303,7 +303,7 @@
     {
       "name": "Anthropic",
       "ok": true,
-      "jobCount": 28,
+      "jobCount": 27,
       "error": null,
       "stale": false
     },
@@ -1277,7 +1277,7 @@
       "name": "Cursor",
       "ok": false,
       "jobCount": 7,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -2222,7 +2222,7 @@
       "name": "Hilbert",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -2740,7 +2740,7 @@
       "name": "Lingo.dev",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -5678,10 +5678,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -33697,22 +33697,6 @@
         "us"
       ],
       "firstSeen": "2026-11-07T00:20:20.004Z"
-    },
-    {
-      "id": "5468901008",
-      "title": "Staff+ Software Engineer, STEM",
-      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468901008",
-      "postedAt": "2026-11-07T00:04:03.000Z",
-      "key": "anthropic:5468901008",
-      "company": "Anthropic",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-07T00:10:20.744Z"
     },
     {
       "id": "8197230003",
