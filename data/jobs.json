@@ -1,9 +1,13 @@
 {
-  "generatedAt": "2026-12-07T20:40:18.954Z",
+  "generatedAt": "2026-12-07T20:50:30.421Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 5,
   "newKeys": [
-    "faire:8974236002"
+    "Capital One:R1006849",
+    "faire:8974238002",
+    "faire:8974215002",
+    "faire:8974216002",
+    "saronic:1543898a-e263-4057-87ca-c404f728aaa2"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +16,7 @@
   "levelCounts": {
     "intern": 91,
     "new-grad": 4,
-    "experienced": 2074
+    "experienced": 2079
   },
   "companies": [
     {
@@ -353,10 +357,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -788,7 +792,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 112,
+      "jobCount": 113,
       "error": null,
       "stale": false
     },
@@ -1319,10 +1323,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -1670,7 +1674,7 @@
     {
       "name": "Faire",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 9,
       "error": null,
       "stale": false
     },
@@ -4365,7 +4369,7 @@
     {
       "name": "Saronic",
       "ok": true,
-      "jobCount": 13,
+      "jobCount": 14,
       "error": null,
       "stale": false
     },
@@ -4728,10 +4732,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -5701,6 +5705,70 @@
     }
   ],
   "jobs": [
+    {
+      "id": "R1006849",
+      "title": "Data Engineer 4",
+      "location": "Richmond, VA",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Data-Engineer-4_R1006849-1",
+      "postedAt": "2026-12-07T20:50:32.946Z",
+      "key": "Capital One:R1006849",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-07T20:50:30.421Z"
+    },
+    {
+      "id": "8974216002",
+      "title": "Staff Security Engineer - Application Security",
+      "location": "San Francisco, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/faire/jobs/8974216002?gh_jid=8974216002",
+      "postedAt": "2026-12-07T20:43:10.000Z",
+      "key": "faire:8974216002",
+      "company": "Faire",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-07T20:50:30.421Z"
+    },
+    {
+      "id": "8974215002",
+      "title": "Staff Security Engineer - Application Security",
+      "location": "Toronto, ON",
+      "team": null,
+      "url": "https://boards.greenhouse.io/faire/jobs/8974215002?gh_jid=8974215002",
+      "postedAt": "2026-12-07T20:42:20.000Z",
+      "key": "faire:8974215002",
+      "company": "Faire",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-07T20:50:30.421Z"
+    },
+    {
+      "id": "8974238002",
+      "title": "Senior Security Engineer - Infrastructure Security",
+      "location": "San Francisco, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/faire/jobs/8974238002?gh_jid=8974238002",
+      "postedAt": "2026-12-07T20:40:40.000Z",
+      "key": "faire:8974238002",
+      "company": "Faire",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-07T20:50:30.421Z"
+    },
     {
       "id": "8974236002",
       "title": "Senior Security Engineer - Infrastructure Security",
@@ -8077,6 +8145,22 @@
         "us"
       ],
       "firstSeen": "2026-12-03T19:50:21.082Z"
+    },
+    {
+      "id": "1543898a-e263-4057-87ca-c404f728aaa2",
+      "title": "Data Visualization Engineer",
+      "location": "Austin, TX",
+      "team": "Manufacturing Eng",
+      "url": "https://jobs.ashbyhq.com/saronic/1543898a-e263-4057-87ca-c404f728aaa2",
+      "postedAt": "2026-12-03T19:13:47.671Z",
+      "key": "saronic:1543898a-e263-4057-87ca-c404f728aaa2",
+      "company": "Saronic",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-07T20:50:30.421Z"
     },
     {
       "id": "8443378",
