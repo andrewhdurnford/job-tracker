@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-07T12:50:20.390Z",
+  "generatedAt": "2026-12-07T13:00:32.962Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "elastic:8418949"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 87,
     "new-grad": 4,
-    "experienced": 2069
+    "experienced": 2070
   },
   "companies": [
     {
@@ -1521,7 +1523,7 @@
     {
       "name": "Elastic",
       "ok": true,
-      "jobCount": 29,
+      "jobCount": 30,
       "error": null,
       "stale": false
     },
@@ -3641,10 +3643,10 @@
     },
     {
       "name": "Pendulum",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Pennylane",
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8418949",
+      "title": "Senior Software Developer - Storage Engine, Database Internals - Elasticsearch",
+      "location": "Canada",
+      "team": null,
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8418949&gh_jid=8418949",
+      "postedAt": "2026-12-07T12:59:07.000Z",
+      "key": "elastic:8418949",
+      "company": "Elastic",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-07T13:00:32.962Z"
+    },
     {
       "id": "5499347008",
       "title": "Staff+ Software Engineer, ML Infrastructure",
