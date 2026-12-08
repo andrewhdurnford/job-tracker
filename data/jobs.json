@@ -1,9 +1,13 @@
 {
-  "generatedAt": "2026-12-08T23:00:30.069Z",
+  "generatedAt": "2026-12-08T23:10:19.748Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 5,
   "newKeys": [
-    "Capital One:R1002218"
+    "Capital One:R1006130",
+    "Capital One:R1004091",
+    "Capital One:R1002300",
+    "Capital One:R1006806",
+    "sesame:32dab4cd-c4f9-421f-9fa1-eb4916f4337a"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +16,7 @@
   "levelCounts": {
     "intern": 94,
     "new-grad": 4,
-    "experienced": 2141
+    "experienced": 2146
   },
   "companies": [
     {
@@ -788,7 +792,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 122,
+      "jobCount": 126,
       "error": null,
       "stale": false
     },
@@ -1319,10 +1323,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4442,7 +4446,7 @@
     {
       "name": "Sesame",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -5701,6 +5705,54 @@
     }
   ],
   "jobs": [
+    {
+      "id": "R1004091",
+      "title": "Full Stack Engineer 4 (Bank Tech)",
+      "location": "McLean, VA",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1004091-1",
+      "postedAt": "2026-12-08T23:10:24.718Z",
+      "key": "Capital One:R1004091",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-08T23:10:19.748Z"
+    },
+    {
+      "id": "R1006130",
+      "title": "Full-stack Engineer 4",
+      "location": "Richmond, VA",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-stack-Engineer-4_R1006130",
+      "postedAt": "2026-12-08T23:10:23.350Z",
+      "key": "Capital One:R1006130",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-08T23:10:19.748Z"
+    },
+    {
+      "id": "32dab4cd-c4f9-421f-9fa1-eb4916f4337a",
+      "title": "iOS/Android Automation Engineer",
+      "location": "San Francisco (+2 more)",
+      "team": "Software",
+      "url": "https://jobs.ashbyhq.com/sesame/32dab4cd-c4f9-421f-9fa1-eb4916f4337a",
+      "postedAt": "2026-12-08T23:08:02.700Z",
+      "key": "sesame:32dab4cd-c4f9-421f-9fa1-eb4916f4337a",
+      "company": "Sesame",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-08T23:10:19.748Z"
+    },
     {
       "id": "R1002218",
       "title": "Full-stack Engineer 4",
@@ -7076,6 +7128,22 @@
         "us"
       ],
       "firstSeen": "2026-12-07T23:40:19.686Z"
+    },
+    {
+      "id": "R1002300",
+      "title": "Full-stack Engineer 4 (Go & Kubernetes) (Enterprise Platforms Technology)",
+      "location": "Plano, TX",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-stack-Engineer-4--Go---Kubernetes---Cloud-Operations-Resilience-Engineering-_R1002300-1",
+      "postedAt": "2026-12-07T23:10:25.129Z",
+      "key": "Capital One:R1002300",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-08T23:10:19.748Z"
     },
     {
       "id": "5319199007",
@@ -8567,6 +8635,22 @@
         "us"
       ],
       "firstSeen": "2026-12-04T23:30:23.671Z"
+    },
+    {
+      "id": "R1006806",
+      "title": "Staff Software Engineer - Capital One Travel Tech - Full-stack",
+      "location": "Toronto, ON",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Staff-Software-Engineer---Capital-One-Travel-Tech---Full-stack_R1006806-1",
+      "postedAt": "2026-12-04T23:10:26.008Z",
+      "key": "Capital One:R1006806",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-08T23:10:19.748Z"
     },
     {
       "id": "cc51d660-e03a-498f-bd45-44525ba3dffa",
@@ -24632,7 +24716,7 @@
     {
       "id": "8359871",
       "title": "Staff Software Engineer ",
-      "location": "Bellevue, WA, United States",
+      "location": "Washington, District of Columbia, United States",
       "team": null,
       "url": "https://www.okta.com/company/careers/opportunity/8359871?gh_jid=8359871",
       "postedAt": "2026-11-18T19:56:51.000Z",
