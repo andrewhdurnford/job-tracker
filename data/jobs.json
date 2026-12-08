@@ -1,9 +1,10 @@
 {
-  "generatedAt": "2026-12-08T16:30:24.934Z",
+  "generatedAt": "2026-12-08T16:40:18.642Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 2,
   "newKeys": [
-    "Capital One:R1006322"
+    "coinbase:8457950",
+    "palantir:6f1680dc-3b2e-4ce5-aeb3-dacc159a874a"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +13,7 @@
   "levelCounts": {
     "intern": 89,
     "new-grad": 4,
-    "experienced": 2111
+    "experienced": 2112
   },
   "companies": [
     {
@@ -1054,7 +1055,7 @@
     {
       "name": "Coinbase",
       "ok": true,
-      "jobCount": 15,
+      "jobCount": 16,
       "error": null,
       "stale": false
     },
@@ -1874,7 +1875,7 @@
       "name": "Foursquare",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -3588,7 +3589,7 @@
     {
       "name": "Palantir",
       "ok": true,
-      "jobCount": 4,
+      "jobCount": 5,
       "error": null,
       "stale": false
     },
@@ -4694,7 +4695,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 254,
+      "jobCount": 253,
       "error": null,
       "stale": false
     },
@@ -5701,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "6f1680dc-3b2e-4ce5-aeb3-dacc159a874a",
+      "title": "Support Engineer",
+      "location": "Miami, FL",
+      "team": "Technical Operations",
+      "url": "https://jobs.lever.co/palantir/6f1680dc-3b2e-4ce5-aeb3-dacc159a874a",
+      "postedAt": "2026-12-08T16:36:37.545Z",
+      "key": "palantir:6f1680dc-3b2e-4ce5-aeb3-dacc159a874a",
+      "company": "Palantir",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-08T16:40:18.642Z"
+    },
+    {
+      "id": "8457950",
+      "title": "Software Engineer",
+      "location": "Remote - USA",
+      "team": null,
+      "url": "https://www.coinbase.com/careers/positions/8457950?gh_jid=8457950",
+      "postedAt": "2026-12-08T16:36:22.000Z",
+      "key": "coinbase:8457950",
+      "company": "Coinbase",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-08T16:40:18.642Z"
+    },
     {
       "id": "R1006322",
       "title": "Machine Learning Engineer 4",
@@ -17005,22 +17038,6 @@
         "us"
       ],
       "firstSeen": "2026-11-25T18:20:20.898Z"
-    },
-    {
-      "id": "8957969002",
-      "title": "Data Engineer, Application Software",
-      "location": "Bastrop, TX",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8957969002?gh_jid=8957969002",
-      "postedAt": "2026-11-25T17:56:17.000Z",
-      "key": "spacex:8957969002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-25T18:00:39.954Z"
     },
     {
       "id": "6271352004",
