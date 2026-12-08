@@ -1,8 +1,11 @@
 {
-  "generatedAt": "2026-12-08T05:20:21.235Z",
+  "generatedAt": "2026-12-08T05:30:24.777Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 2,
+  "newKeys": [
+    "Capital One:R1002409",
+    "elastic:8350342"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +13,7 @@
   "levelCounts": {
     "intern": 89,
     "new-grad": 4,
-    "experienced": 2100
+    "experienced": 2102
   },
   "companies": [
     {
@@ -591,7 +594,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -780,13 +783,13 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 115,
+      "jobCount": 116,
       "error": null,
       "stale": false
     },
@@ -857,7 +860,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -934,7 +937,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1277,7 +1280,7 @@
       "name": "Cursor",
       "ok": false,
       "jobCount": 7,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1521,7 +1524,7 @@
     {
       "name": "Elastic",
       "ok": true,
-      "jobCount": 30,
+      "jobCount": 31,
       "error": null,
       "stale": false
     },
@@ -1753,7 +1756,7 @@
       "name": "Finvest",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1774,7 +1777,7 @@
       "name": "Firetiger",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -5699,6 +5702,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "R1002409",
+      "title": "Full-stack Engineer 4 (AWS, Java & Python) (Enterprise Platforms Technology)",
+      "location": "McLean, VA",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4--AWS--Java---Python---Enterprise-Platforms-Technology-_R1002409",
+      "postedAt": "2026-12-08T05:30:28.327Z",
+      "key": "Capital One:R1002409",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-08T05:30:24.777Z"
+    },
     {
       "id": "2cdae7d2-7886-4739-b9fe-3b3565ba65d1",
       "title": "Senior Forward Deployed Engineer - AI/ML",
@@ -32488,6 +32507,22 @@
         "us"
       ],
       "firstSeen": "2026-11-10T02:30:31.181Z"
+    },
+    {
+      "id": "8350342",
+      "title": "Sr. Software Engineer - IT Software Engineering",
+      "location": "United States",
+      "team": null,
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8350342&gh_jid=8350342",
+      "postedAt": "2026-11-10T02:13:23.000Z",
+      "key": "elastic:8350342",
+      "company": "Elastic",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-08T05:30:24.777Z"
     },
     {
       "id": "a6386a06-e9b4-4c0c-95c4-0d5a845c8d4e",
