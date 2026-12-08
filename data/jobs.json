@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T20:30:26.483Z",
+  "generatedAt": "2026-12-08T20:40:20.376Z",
   "bootstrap": false,
   "lastRunNewCount": 3,
   "newKeys": [
-    "coinbase:8414791",
-    "mercury:6284031004",
-    "wrapbook:cfed8419-296e-4a15-8944-9c6821aace79"
+    "newrelic:5499399008",
+    "smartsheet:8464704",
+    "town:4e17b76f-a99a-41cc-a3ac-381ef923baa3"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -14,7 +14,7 @@
   "levelCounts": {
     "intern": 94,
     "new-grad": 4,
-    "experienced": 2123
+    "experienced": 2126
   },
   "companies": [
     {
@@ -355,10 +355,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -3324,7 +3324,7 @@
     {
       "name": "New Relic",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -4598,7 +4598,7 @@
     {
       "name": "Smartsheet",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -4730,10 +4730,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Spruce Systems",
@@ -5144,7 +5144,7 @@
     {
       "name": "Town",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -5703,6 +5703,54 @@
     }
   ],
   "jobs": [
+    {
+      "id": "4e17b76f-a99a-41cc-a3ac-381ef923baa3",
+      "title": "Platform Engineer",
+      "location": "San Francisco",
+      "team": "EPD",
+      "url": "https://jobs.ashbyhq.com/town/4e17b76f-a99a-41cc-a3ac-381ef923baa3",
+      "postedAt": "2026-12-08T20:38:18.390Z",
+      "key": "town:4e17b76f-a99a-41cc-a3ac-381ef923baa3",
+      "company": "Town",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-08T20:40:20.376Z"
+    },
+    {
+      "id": "5499399008",
+      "title": "Principal Software Engineer - AI Infrastructure  ",
+      "location": "Los Angeles, California, USA; Portland, Oregon, USA; Sacramento, California, USA; San Diego, California, USA; San Francisco, California, USA; Seattle, Washington, USA",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/newrelic/jobs/5499399008",
+      "postedAt": "2026-12-08T20:37:10.000Z",
+      "key": "newrelic:5499399008",
+      "company": "New Relic",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-08T20:40:20.376Z"
+    },
+    {
+      "id": "8464704",
+      "title": "Sr. Systems Engineer II (Remote Eligible)",
+      "location": "Bellevue, WA, USA",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8464704",
+      "postedAt": "2026-12-08T20:34:46.000Z",
+      "key": "smartsheet:8464704",
+      "company": "Smartsheet",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-08T20:40:20.376Z"
+    },
     {
       "id": "8414791",
       "title": " Senior Software Engineer (Institutional, Financing)",
