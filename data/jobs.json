@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T20:40:20.376Z",
+  "generatedAt": "2026-12-08T20:50:19.216Z",
   "bootstrap": false,
   "lastRunNewCount": 3,
   "newKeys": [
-    "newrelic:5499399008",
-    "smartsheet:8464704",
-    "town:4e17b76f-a99a-41cc-a3ac-381ef923baa3"
+    "Capital One:R1001794",
+    "scaleai:4761821005",
+    "town:2cd53b06-1a4c-4e40-86ff-e952b65dc10c"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -14,7 +14,7 @@
   "levelCounts": {
     "intern": 94,
     "new-grad": 4,
-    "experienced": 2126
+    "experienced": 2128
   },
   "companies": [
     {
@@ -790,7 +790,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 122,
+      "jobCount": 123,
       "error": null,
       "stale": false
     },
@@ -4374,7 +4374,7 @@
     {
       "name": "Scale AI",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -4730,10 +4730,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -5703,6 +5703,54 @@
     }
   ],
   "jobs": [
+    {
+      "id": "R1001794",
+      "title": "Full-Stack Engineer 4",
+      "location": "McLean, VA",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-4_R1001794-2",
+      "postedAt": "2026-12-08T20:50:21.885Z",
+      "key": "Capital One:R1001794",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-08T20:50:19.216Z"
+    },
+    {
+      "id": "4761821005",
+      "title": "Site Reliability Engineer, Infrastructure & Security",
+      "location": "Washington, DC",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4761821005",
+      "postedAt": "2026-12-08T20:44:39.000Z",
+      "key": "scaleai:4761821005",
+      "company": "Scale AI",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-08T20:50:19.216Z"
+    },
+    {
+      "id": "2cd53b06-1a4c-4e40-86ff-e952b65dc10c",
+      "title": "Software Engineer, Payments",
+      "location": "San Francisco",
+      "team": "EPD",
+      "url": "https://jobs.ashbyhq.com/town/2cd53b06-1a4c-4e40-86ff-e952b65dc10c",
+      "postedAt": "2026-12-08T20:40:20.127Z",
+      "key": "town:2cd53b06-1a4c-4e40-86ff-e952b65dc10c",
+      "company": "Town",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-08T20:50:19.216Z"
+    },
     {
       "id": "4e17b76f-a99a-41cc-a3ac-381ef923baa3",
       "title": "Platform Engineer",
@@ -9359,22 +9407,6 @@
         "us"
       ],
       "firstSeen": "2026-12-03T21:40:21.930Z"
-    },
-    {
-      "id": "cc6824f3-a8be-443e-9d78-15acb00e57f0",
-      "title": "Software Engineer, Payments",
-      "location": "San Francisco",
-      "team": "EPD",
-      "url": "https://jobs.ashbyhq.com/town/cc6824f3-a8be-443e-9d78-15acb00e57f0",
-      "postedAt": "2026-12-03T21:27:16.747Z",
-      "key": "town:cc6824f3-a8be-443e-9d78-15acb00e57f0",
-      "company": "Town",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-03T21:30:28.708Z"
     },
     {
       "id": "8440097",
