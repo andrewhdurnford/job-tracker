@@ -1,8 +1,13 @@
 {
-  "generatedAt": "2026-12-08T14:10:21.714Z",
+  "generatedAt": "2026-12-08T14:20:19.414Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 4,
+  "newKeys": [
+    "mongodb:8463005",
+    "thetradedesk:5320148007",
+    "thetradedesk:5320099007",
+    "thetradedesk:5320144007"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +15,7 @@
   "levelCounts": {
     "intern": 89,
     "new-grad": 4,
-    "experienced": 2101
+    "experienced": 2104
   },
   "companies": [
     {
@@ -591,7 +596,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -5056,7 +5061,7 @@
     {
       "name": "The Trade Desk",
       "ok": true,
-      "jobCount": 19,
+      "jobCount": 22,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5704,70 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8463005",
+      "title": "Senior Software Engineer, Atlas Clusters Platform",
+      "location": "New York City",
+      "team": null,
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8463005",
+      "postedAt": "2026-12-08T14:15:24.000Z",
+      "key": "mongodb:8463005",
+      "company": "MongoDB",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-08T14:20:19.414Z"
+    },
+    {
+      "id": "5320148007",
+      "title": " Applied Scientist II, Deep Learning Forecasting",
+      "location": "New York",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5320148007",
+      "postedAt": "2026-12-08T14:13:34.000Z",
+      "key": "thetradedesk:5320148007",
+      "company": "The Trade Desk",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-08T14:20:19.414Z"
+    },
+    {
+      "id": "5320144007",
+      "title": "Copy of Applied Scientist II, Deep Learning Forecasting",
+      "location": "Bellevue",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5320144007",
+      "postedAt": "2026-12-08T14:12:40.000Z",
+      "key": "thetradedesk:5320144007",
+      "company": "The Trade Desk",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-08T14:20:19.414Z"
+    },
+    {
+      "id": "5320099007",
+      "title": "Applied Scientist II, Deep Learning Forecasting",
+      "location": "San Jose",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5320099007",
+      "postedAt": "2026-12-08T14:12:32.000Z",
+      "key": "thetradedesk:5320099007",
+      "company": "The Trade Desk",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-08T14:20:19.414Z"
+    },
     {
       "id": "R1007058",
       "title": "Full-stack Engineer 4",
@@ -19028,22 +19097,6 @@
         "us"
       ],
       "firstSeen": "2026-11-23T20:00:27.025Z"
-    },
-    {
-      "id": "8406252",
-      "title": "Senior Software Engineer, Atlas Clusters Platform",
-      "location": "New York City",
-      "team": null,
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8406252",
-      "postedAt": "2026-11-23T19:46:05.000Z",
-      "key": "mongodb:8406252",
-      "company": "MongoDB",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-23T19:50:18.606Z"
     },
     {
       "id": "8412255",
