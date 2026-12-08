@@ -1,10 +1,8 @@
 {
-  "generatedAt": "2026-12-08T02:00:30.807Z",
+  "generatedAt": "2026-12-08T02:10:24.992Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
-  "newKeys": [
-    "regent:fc1eb0e4-3206-4bf7-b850-ca25efcefc11"
-  ],
+  "lastRunNewCount": 0,
+  "newKeys": [],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -12,7 +10,7 @@
   "levelCounts": {
     "intern": 89,
     "new-grad": 4,
-    "experienced": 2101
+    "experienced": 2100
   },
   "companies": [
     {
@@ -353,10 +351,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -4694,7 +4692,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 255,
+      "jobCount": 254,
       "error": null,
       "stale": false
     },
@@ -4728,10 +4726,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -19191,22 +19189,6 @@
         "us"
       ],
       "firstSeen": "2026-11-23T18:30:23.331Z"
-    },
-    {
-      "id": "8958832002",
-      "title": "Sr. Network Security Engineer (Firewalls)",
-      "location": "Starbase, TX",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8958832002?gh_jid=8958832002",
-      "postedAt": "2026-11-23T18:16:14.000Z",
-      "key": "spacex:8958832002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-23T18:20:19.996Z"
     },
     {
       "id": "8950027002",
