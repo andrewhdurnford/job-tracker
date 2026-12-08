@@ -1,12 +1,9 @@
 {
-  "generatedAt": "2026-12-08T16:00:34.785Z",
+  "generatedAt": "2026-12-08T16:10:19.798Z",
   "bootstrap": false,
-  "lastRunNewCount": 4,
+  "lastRunNewCount": 1,
   "newKeys": [
-    "Capital One:R1006768",
-    "Remitly:R_106797",
-    "Remitly:R_106722",
-    "Remitly:R_107240"
+    "Capital One:R1007066"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -596,7 +593,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -4136,10 +4133,10 @@
     },
     {
       "name": "Remitly",
-      "ok": true,
+      "ok": false,
       "jobCount": 35,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Remora",
@@ -4731,10 +4728,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -5683,10 +5680,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5704,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "R1007066",
+      "title": "Principal Associate, AI Engineer",
+      "location": "Toronto, ON",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Principal-Associate--AI-Engineer_R1007066",
+      "postedAt": "2026-12-08T16:10:23.268Z",
+      "key": "Capital One:R1007066",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-08T16:10:19.798Z"
+    },
     {
       "id": "R_106797",
       "title": "Staff Fullstack Software Development Engineer",
@@ -10851,22 +10864,6 @@
       "term": null,
       "regions": [
         "canada"
-      ],
-      "firstSeen": "2026-12-05T06:30:33.177Z"
-    },
-    {
-      "id": "R1004445",
-      "title": "Director, Full-stack Engineer - Shopping (Remote-eligible)",
-      "location": "2 Locations",
-      "team": null,
-      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Director--Full-stack-Engineer---Shopping--Remote-eligible-_R1004445-1",
-      "postedAt": "2026-12-02T06:30:37.810Z",
-      "key": "Capital One:R1004445",
-      "company": "Capital One",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "remote"
       ],
       "firstSeen": "2026-12-05T06:30:33.177Z"
     },
