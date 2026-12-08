@@ -1,12 +1,11 @@
 {
-  "generatedAt": "2026-12-08T21:00:31.495Z",
+  "generatedAt": "2026-12-08T21:10:18.752Z",
   "bootstrap": false,
-  "lastRunNewCount": 4,
+  "lastRunNewCount": 3,
   "newKeys": [
-    "coinbase:8447396",
-    "decagon:da7b2a8d-e090-4ee3-b4fb-359827c6a3ec",
-    "okta:8464067",
-    "sentinellabs:8228802003"
+    "anthropic:5505736008",
+    "oscar:8303530",
+    "roblox:8440682"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -15,7 +14,7 @@
   "levelCounts": {
     "intern": 94,
     "new-grad": 4,
-    "experienced": 2130
+    "experienced": 2132
   },
   "companies": [
     {
@@ -308,7 +307,7 @@
     {
       "name": "Anthropic",
       "ok": true,
-      "jobCount": 24,
+      "jobCount": 25,
       "error": null,
       "stale": false
     },
@@ -1322,10 +1321,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -3472,7 +3471,7 @@
     {
       "name": "Okta",
       "ok": true,
-      "jobCount": 40,
+      "jobCount": 39,
       "error": null,
       "stale": false
     },
@@ -3542,7 +3541,7 @@
     {
       "name": "Oscar Health",
       "ok": true,
-      "jobCount": 5,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -4242,7 +4241,7 @@
     {
       "name": "Roblox",
       "ok": true,
-      "jobCount": 38,
+      "jobCount": 39,
       "error": null,
       "stale": false
     },
@@ -5704,6 +5703,54 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8440682",
+      "title": "Senior Software Engineer - Compute Cells RKS",
+      "location": "San Mateo, CA, United States",
+      "team": null,
+      "url": "https://careers.roblox.com/jobs/8440682?gh_jid=8440682",
+      "postedAt": "2026-12-08T21:08:32.000Z",
+      "key": "roblox:8440682",
+      "company": "Roblox",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-08T21:10:18.752Z"
+    },
+    {
+      "id": "5505736008",
+      "title": "Staff+ Software Engineer, Safeguards Model Releases",
+      "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505736008",
+      "postedAt": "2026-12-08T21:04:15.000Z",
+      "key": "anthropic:5505736008",
+      "company": "Anthropic",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-08T21:10:18.752Z"
+    },
+    {
+      "id": "8303530",
+      "title": "Senior Product Security Engineer I",
+      "location": "New York, New York, United States",
+      "team": null,
+      "url": "https://oscarhealth.com/careers/jobs?gh_jid=8303530",
+      "postedAt": "2026-12-08T21:04:11.000Z",
+      "key": "oscar:8303530",
+      "company": "Oscar Health",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-08T21:10:18.752Z"
+    },
     {
       "id": "8447396",
       "title": "Data Analytics Engineer",
@@ -13201,22 +13248,6 @@
         "us"
       ],
       "firstSeen": "2026-12-01T14:40:20.121Z"
-    },
-    {
-      "id": "8359934",
-      "title": "Staff Software Engineer",
-      "location": "Bellevue, WA, United States",
-      "team": null,
-      "url": "https://www.okta.com/company/careers/opportunity/8359934?gh_jid=8359934",
-      "postedAt": "2026-12-01T12:47:20.000Z",
-      "key": "okta:8359934",
-      "company": "Okta",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-01T12:50:19.832Z"
     },
     {
       "id": "8966716002",
