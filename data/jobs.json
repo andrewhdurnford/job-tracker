@@ -1,11 +1,12 @@
 {
-  "generatedAt": "2026-12-08T20:50:19.216Z",
+  "generatedAt": "2026-12-08T21:00:31.495Z",
   "bootstrap": false,
-  "lastRunNewCount": 3,
+  "lastRunNewCount": 4,
   "newKeys": [
-    "Capital One:R1001794",
-    "scaleai:4761821005",
-    "town:2cd53b06-1a4c-4e40-86ff-e952b65dc10c"
+    "coinbase:8447396",
+    "decagon:da7b2a8d-e090-4ee3-b4fb-359827c6a3ec",
+    "okta:8464067",
+    "sentinellabs:8228802003"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -14,7 +15,7 @@
   "levelCounts": {
     "intern": 94,
     "new-grad": 4,
-    "experienced": 2128
+    "experienced": 2130
   },
   "companies": [
     {
@@ -1056,7 +1057,7 @@
     {
       "name": "Coinbase",
       "ok": true,
-      "jobCount": 18,
+      "jobCount": 19,
       "error": null,
       "stale": false
     },
@@ -1321,10 +1322,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -1350,7 +1351,7 @@
     {
       "name": "Decagon",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -1616,7 +1617,7 @@
     {
       "name": "Epic Games",
       "ok": true,
-      "jobCount": 15,
+      "jobCount": 13,
       "error": null,
       "stale": false
     },
@@ -3471,7 +3472,7 @@
     {
       "name": "Okta",
       "ok": true,
-      "jobCount": 39,
+      "jobCount": 40,
       "error": null,
       "stale": false
     },
@@ -4409,7 +4410,7 @@
     {
       "name": "SentinelOne",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -5703,6 +5704,70 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8447396",
+      "title": "Data Analytics Engineer",
+      "location": "Remote - USA",
+      "team": null,
+      "url": "https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396",
+      "postedAt": "2026-12-08T20:58:56.000Z",
+      "key": "coinbase:8447396",
+      "company": "Coinbase",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-08T21:00:31.495Z"
+    },
+    {
+      "id": "8464067",
+      "title": "Senior Security Engineer (Auth0)",
+      "location": "Toronto, ON, Canada",
+      "team": null,
+      "url": "https://www.okta.com/company/careers/opportunity/8464067?gh_jid=8464067",
+      "postedAt": "2026-12-08T20:56:37.000Z",
+      "key": "okta:8464067",
+      "company": "Okta",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-08T21:00:31.495Z"
+    },
+    {
+      "id": "8228802003",
+      "title": "Principal AI Architect",
+      "location": "United States - Remote",
+      "team": null,
+      "url": "https://www.sentinelone.com/jobs/?gh_jid=8228802003",
+      "postedAt": "2026-12-08T20:54:05.000Z",
+      "key": "sentinellabs:8228802003",
+      "company": "SentinelOne",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-08T21:00:31.495Z"
+    },
+    {
+      "id": "da7b2a8d-e090-4ee3-b4fb-359827c6a3ec",
+      "title": "Data Scientist, Analytics",
+      "location": "San Francisco",
+      "team": "Data Science",
+      "url": "https://jobs.ashbyhq.com/decagon/da7b2a8d-e090-4ee3-b4fb-359827c6a3ec",
+      "postedAt": "2026-12-08T20:53:02.637Z",
+      "key": "decagon:da7b2a8d-e090-4ee3-b4fb-359827c6a3ec",
+      "company": "Decagon",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-08T21:00:31.495Z"
+    },
     {
       "id": "R1001794",
       "title": "Full-Stack Engineer 4",
@@ -29943,22 +30008,6 @@
       "firstSeen": "2026-11-19T18:20:19.979Z"
     },
     {
-      "id": "6258494004",
-      "title": "Senior Security Automation Software Programmer",
-      "location": "Montreal,Quebec,Canada",
-      "team": "InfoSec",
-      "url": "https://epicgames.com/careers/jobs/6258494004?gh_jid=6258494004",
-      "postedAt": "2026-11-12T18:24:34.000Z",
-      "key": "epicgames:6258494004",
-      "company": "Epic Games",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "canada"
-      ],
-      "firstSeen": "2026-11-12T18:30:24.663Z"
-    },
-    {
       "id": "8383665",
       "title": "Senior AI Engineer, People",
       "location": "New York, New York",
@@ -32154,22 +32203,6 @@
       "postedAt": "2026-11-10T20:30:31.251Z",
       "key": "Remitly:R_106982",
       "company": "Remitly",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-10T20:30:27.955Z"
-    },
-    {
-      "id": "6254352004",
-      "title": "Senior Security Automation Software Engineer",
-      "location": "Cary,North Carolina,United States",
-      "team": "InfoSec",
-      "url": "https://epicgames.com/careers/jobs/6254352004?gh_jid=6254352004",
-      "postedAt": "2026-11-10T20:29:18.000Z",
-      "key": "epicgames:6254352004",
-      "company": "Epic Games",
       "level": "experienced",
       "term": null,
       "regions": [
