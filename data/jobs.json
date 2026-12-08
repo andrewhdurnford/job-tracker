@@ -1,16 +1,22 @@
 {
-  "generatedAt": "2026-12-08T20:00:30.939Z",
+  "generatedAt": "2026-12-08T20:10:19.663Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 5,
+  "newKeys": [
+    "Capital One:R1006281",
+    "Capital One:R1005616",
+    "epicgames:6284154004",
+    "epicgames:6251882004",
+    "waymo:8464008"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
-    "intern": 92,
+    "intern": 93,
     "new-grad": 4,
-    "experienced": 2117
+    "experienced": 2119
   },
   "companies": [
     {
@@ -351,10 +357,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -786,7 +792,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 119,
+      "jobCount": 121,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1323,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -1612,7 +1618,7 @@
     {
       "name": "Epic Games",
       "ok": true,
-      "jobCount": 13,
+      "jobCount": 15,
       "error": null,
       "stale": false
     },
@@ -4335,7 +4341,7 @@
     {
       "name": "Samsara",
       "ok": true,
-      "jobCount": 9,
+      "jobCount": 8,
       "error": null,
       "stale": false
     },
@@ -4826,7 +4832,7 @@
       "name": "Suger",
       "ok": false,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -5476,7 +5482,7 @@
     {
       "name": "Waymo",
       "ok": true,
-      "jobCount": 14,
+      "jobCount": 15,
       "error": null,
       "stale": false
     },
@@ -5686,7 +5692,7 @@
     {
       "name": "Zscaler",
       "ok": true,
-      "jobCount": 23,
+      "jobCount": 22,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5705,60 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8464008",
+      "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
+      "location": "Mountain View, California",
+      "team": null,
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8464008",
+      "postedAt": "2026-12-08T20:02:42.000Z",
+      "key": "waymo:8464008",
+      "company": "Waymo",
+      "level": "intern",
+      "term": {
+        "label": "Summer 2027",
+        "seasons": [
+          "summer"
+        ],
+        "year": 2027
+      },
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-08T20:10:19.663Z"
+    },
+    {
+      "id": "6284154004",
+      "title": "Senior Gameplay Systems Programmer",
+      "location": "Vancouver,British Columbia,Canada",
+      "team": "Engineering Generalist",
+      "url": "https://epicgames.com/careers/jobs/6284154004?gh_jid=6284154004",
+      "postedAt": "2026-12-08T20:02:06.000Z",
+      "key": "epicgames:6284154004",
+      "company": "Epic Games",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-08T20:10:19.663Z"
+    },
+    {
+      "id": "6251882004",
+      "title": "Senior Gameplay Systems Programmer",
+      "location": "Cary,North Carolina,United States",
+      "team": "Engineering Generalist",
+      "url": "https://epicgames.com/careers/jobs/6251882004?gh_jid=6251882004",
+      "postedAt": "2026-12-08T20:01:59.000Z",
+      "key": "epicgames:6251882004",
+      "company": "Epic Games",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-08T20:10:19.663Z"
+    },
     {
       "id": "R1002223",
       "title": "Full-stack Engineer 4",
@@ -21528,22 +21588,6 @@
       "firstSeen": "2026-11-20T17:50:20.622Z"
     },
     {
-      "id": "5283494007",
-      "title": "Software Development Engineer",
-      "location": "Santa Clara, California, USA",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283494007",
-      "postedAt": "2026-11-20T17:38:40.000Z",
-      "key": "zscaler:5283494007",
-      "company": "Zscaler",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-08T16:50:19.992Z"
-    },
-    {
       "id": "5283490007",
       "title": "Sr. Software Development Engineer",
       "location": "Santa Clara, California, USA",
@@ -22864,6 +22908,22 @@
         "canada"
       ],
       "firstSeen": "2026-11-19T20:30:33.937Z"
+    },
+    {
+      "id": "R1006281",
+      "title": "Staff AI Engineer (Remote Eligible)",
+      "location": "6 Locations",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/San-Francisco--CA/Staff-AI-Engineer--Remote-Eligible-_R1006281",
+      "postedAt": "2026-11-19T20:10:29.359Z",
+      "key": "Capital One:R1006281",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "remote"
+      ],
+      "firstSeen": "2026-12-08T20:10:19.663Z"
     },
     {
       "id": "5294061007",
@@ -27501,22 +27561,6 @@
       "firstSeen": "2026-11-14T20:20:23.547Z"
     },
     {
-      "id": "8223641",
-      "title": "Sr Software Engineer I/II, Operational AI",
-      "location": "Remote - US",
-      "team": null,
-      "url": "https://www.samsara.com/company/careers/roles/8223641?gh_jid=8223641",
-      "postedAt": "2026-11-14T17:32:27.000Z",
-      "key": "samsara:8223641",
-      "company": "Samsara",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-14T17:40:21.463Z"
-    },
-    {
       "id": "8387609",
       "title": "Sr Software Engineer I/II, Operational AI",
       "location": "Remote - Canada",
@@ -29461,6 +29505,22 @@
         "us"
       ],
       "firstSeen": "2026-11-12T20:20:20.789Z"
+    },
+    {
+      "id": "R1005616",
+      "title": "Senior Manager, Full-stack Engineer (Java, Python, AWS)",
+      "location": "Plano, TX",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Senior-Manager--Full-stack-Engineer--Java--Python--AWS-_R1005616",
+      "postedAt": "2026-11-12T20:10:31.293Z",
+      "key": "Capital One:R1005616",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-08T20:10:19.663Z"
     },
     {
       "id": "b7fd55f4-6c5a-42f5-be04-aa09a4d5b7a9",
