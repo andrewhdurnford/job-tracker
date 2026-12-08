@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-08T13:20:20.977Z",
+  "generatedAt": "2026-12-08T13:30:27.187Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "Capital One:R1007058"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 89,
     "new-grad": 4,
-    "experienced": 2100
+    "experienced": 2101
   },
   "companies": [
     {
@@ -786,7 +788,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 116,
+      "jobCount": 117,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "R1007058",
+      "title": "Full-stack Engineer 4",
+      "location": "San Francisco,  CA",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/San-Francisco--CA/Full-stack-Engineer-4_R1007058",
+      "postedAt": "2026-12-08T13:30:31.205Z",
+      "key": "Capital One:R1007058",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-08T13:30:27.187Z"
+    },
     {
       "id": "5318745007",
       "title": "Staff Software Engineer II - IAM",
