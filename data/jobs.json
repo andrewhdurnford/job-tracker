@@ -1,8 +1,13 @@
 {
-  "generatedAt": "2026-12-08T15:50:29.036Z",
+  "generatedAt": "2026-12-08T16:00:34.785Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 4,
+  "newKeys": [
+    "Capital One:R1006768",
+    "Remitly:R_106797",
+    "Remitly:R_106722",
+    "Remitly:R_107240"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +15,7 @@
   "levelCounts": {
     "intern": 89,
     "new-grad": 4,
-    "experienced": 2106
+    "experienced": 2110
   },
   "companies": [
     {
@@ -786,7 +791,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 119,
+      "jobCount": 120,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1322,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4131,10 +4136,10 @@
     },
     {
       "name": "Remitly",
-      "ok": false,
-      "jobCount": 32,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "ok": true,
+      "jobCount": 35,
+      "error": null,
+      "stale": false
     },
     {
       "name": "Remora",
@@ -4726,10 +4731,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Spruce Systems",
@@ -5678,10 +5683,10 @@
     },
     {
       "name": "Zoom",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Zscaler",
@@ -5699,6 +5704,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "R_106797",
+      "title": "Staff Fullstack Software Development Engineer",
+      "location": "Arlington Virginia, United States",
+      "team": null,
+      "url": "https://remitly.wd5.myworkdayjobs.com/en-US/Remitly_Careers/job/Arlington-Virginia-United-States/Staff-Fullstack-Software-Development-Engineer_R_106797",
+      "postedAt": "2026-12-08T16:00:38.815Z",
+      "key": "Remitly:R_106797",
+      "company": "Remitly",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-08T16:00:34.785Z"
+    },
+    {
+      "id": "R1006768",
+      "title": "Full-stack Engineer 4",
+      "location": "Richmond, VA",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-stack-Engineer-4_R1006768-1",
+      "postedAt": "2026-12-08T16:00:38.222Z",
+      "key": "Capital One:R1006768",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-08T16:00:34.785Z"
+    },
     {
       "id": "R1005590",
       "title": "Data Engineer 4, Real-time Data Platform",
@@ -6809,6 +6846,38 @@
         "us"
       ],
       "firstSeen": "2026-12-07T16:20:20.956Z"
+    },
+    {
+      "id": "R_106722",
+      "title": "Fullstack Software Development Engineer II",
+      "location": "Seattle, Washington United States",
+      "team": null,
+      "url": "https://remitly.wd5.myworkdayjobs.com/en-US/Remitly_Careers/job/Seattle-Washington-United-States/Senior-Fullstack-Software-Development-Engineer_R_106722-1",
+      "postedAt": "2026-12-07T16:00:38.815Z",
+      "key": "Remitly:R_106722",
+      "company": "Remitly",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-08T16:00:34.785Z"
+    },
+    {
+      "id": "R_107240",
+      "title": "Software Development Engineer II",
+      "location": "Burnaby, British Columbia, Canada",
+      "team": null,
+      "url": "https://remitly.wd5.myworkdayjobs.com/en-US/Remitly_Careers/job/Burnaby-British-Columbia-Canada/Software-Development-Engineer-II_R_107240",
+      "postedAt": "2026-12-07T16:00:38.815Z",
+      "key": "Remitly:R_107240",
+      "company": "Remitly",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-08T16:00:34.785Z"
     },
     {
       "id": "R1007050",
