@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-08T16:50:19.992Z",
+  "generatedAt": "2026-12-08T17:00:32.732Z",
   "bootstrap": false,
   "lastRunNewCount": 2,
   "newKeys": [
-    "palantir:b02b34a8-5453-441e-8236-d47c2799a634",
-    "zscaler:5283494007"
+    "attentive:4539048009",
+    "snowflake:5b9e3174-088d-4531-b018-09e5e521247d"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -13,7 +13,7 @@
   "levelCounts": {
     "intern": 89,
     "new-grad": 4,
-    "experienced": 2114
+    "experienced": 2116
   },
   "companies": [
     {
@@ -474,7 +474,7 @@
     {
       "name": "Attentive",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -1320,10 +1320,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4639,7 +4639,7 @@
     {
       "name": "Snowflake",
       "ok": true,
-      "jobCount": 16,
+      "jobCount": 17,
       "error": null,
       "stale": false
     },
@@ -5639,10 +5639,10 @@
     },
     {
       "name": "Zendesk",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zerocater",
@@ -5681,10 +5681,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5702,6 +5702,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "4539048009",
+      "title": "Engineering Manager, Data Centralization and Storage  ",
+      "location": "New York, NY (Hybrid)",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/attentive/jobs/4539048009",
+      "postedAt": "2026-12-08T16:59:56.000Z",
+      "key": "attentive:4539048009",
+      "company": "Attentive",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-08T17:00:32.732Z"
+    },
     {
       "id": "b02b34a8-5453-441e-8236-d47c2799a634",
       "title": "Support Engineer",
@@ -5765,6 +5781,22 @@
         "us"
       ],
       "firstSeen": "2026-12-08T16:30:24.934Z"
+    },
+    {
+      "id": "5b9e3174-088d-4531-b018-09e5e521247d",
+      "title": "Senior Engineering Manager",
+      "location": "US-WA-Bellevue",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/snowflake/5b9e3174-088d-4531-b018-09e5e521247d",
+      "postedAt": "2026-12-08T16:23:23.125Z",
+      "key": "snowflake:5b9e3174-088d-4531-b018-09e5e521247d",
+      "company": "Snowflake",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-08T17:00:32.732Z"
     },
     {
       "id": "6281810004",
@@ -7723,7 +7755,7 @@
     },
     {
       "id": "5293813007",
-      "title": "Senior Software Engineer- Measurement, Identity, Geo",
+      "title": "Senior Software Engineer- Measurement",
       "location": "New York",
       "team": null,
       "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5293813007",
