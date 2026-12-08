@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T17:40:19.943Z",
+  "generatedAt": "2026-12-08T17:50:21.740Z",
   "bootstrap": false,
   "lastRunNewCount": 1,
   "newKeys": [
-    "cloudflare:8406907"
+    "gusto:8417564"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -1319,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -2104,7 +2104,7 @@
     {
       "name": "Gusto",
       "ok": true,
-      "jobCount": 9,
+      "jobCount": 10,
       "error": null,
       "stale": false
     },
@@ -4694,7 +4694,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 253,
+      "jobCount": 252,
       "error": null,
       "stale": false
     },
@@ -5702,6 +5702,22 @@
   ],
   "jobs": [
     {
+      "id": "8417564",
+      "title": "Staff Software Engineer, Gustie Assist",
+      "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8417564",
+      "postedAt": "2026-12-08T17:47:07.000Z",
+      "key": "gusto:8417564",
+      "company": "Gusto",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-08T17:50:21.740Z"
+    },
+    {
       "id": "4539048009",
       "title": "Engineering Manager, Data Centralization and Storage  ",
       "location": "New York, NY (Hybrid)",
@@ -6068,22 +6084,6 @@
         "us"
       ],
       "firstSeen": "2026-12-08T01:10:20.363Z"
-    },
-    {
-      "id": "8975366002",
-      "title": "Sr. Supplier Development Engineer, Data Center (SpaceXSI)",
-      "location": "Hawthorne, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8975366002?gh_jid=8975366002",
-      "postedAt": "2026-12-08T00:45:24.000Z",
-      "key": "spacex:8975366002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-08T00:50:19.698Z"
     },
     {
       "id": "2eb52315-a00b-4322-a3c8-dc722f08f8ad",
