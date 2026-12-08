@@ -1,19 +1,20 @@
 {
-  "generatedAt": "2026-12-08T20:20:18.540Z",
+  "generatedAt": "2026-12-08T20:30:26.483Z",
   "bootstrap": false,
-  "lastRunNewCount": 2,
+  "lastRunNewCount": 3,
   "newKeys": [
-    "Capital One:R1007241",
-    "reddit:8444915"
+    "coinbase:8414791",
+    "mercury:6284031004",
+    "wrapbook:cfed8419-296e-4a15-8944-9c6821aace79"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
-    "intern": 93,
+    "intern": 94,
     "new-grad": 4,
-    "experienced": 2121
+    "experienced": 2123
   },
   "companies": [
     {
@@ -354,10 +355,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": false,
+      "ok": true,
       "jobCount": 1,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Arini",
@@ -1055,7 +1056,7 @@
     {
       "name": "Coinbase",
       "ok": true,
-      "jobCount": 17,
+      "jobCount": 18,
       "error": null,
       "stale": false
     },
@@ -2987,7 +2988,7 @@
     {
       "name": "Mercury",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -5570,7 +5571,7 @@
     {
       "name": "Wrapbook",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -5702,6 +5703,60 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8414791",
+      "title": " Senior Software Engineer (Institutional, Financing)",
+      "location": "Remote - USA",
+      "team": null,
+      "url": "https://www.coinbase.com/careers/positions/8414791?gh_jid=8414791",
+      "postedAt": "2026-12-08T20:23:15.000Z",
+      "key": "coinbase:8414791",
+      "company": "Coinbase",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-08T20:30:26.483Z"
+    },
+    {
+      "id": "6284031004",
+      "title": "Software Engineering Intern - Summer 2027",
+      "location": "New York, NY or San Francisco, CA",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/mercury/jobs/6284031004",
+      "postedAt": "2026-12-08T20:22:15.000Z",
+      "key": "mercury:6284031004",
+      "company": "Mercury",
+      "level": "intern",
+      "term": {
+        "label": "Summer 2027",
+        "seasons": [
+          "summer"
+        ],
+        "year": 2027
+      },
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-08T20:30:26.483Z"
+    },
+    {
+      "id": "cfed8419-296e-4a15-8944-9c6821aace79",
+      "title": "Senior Software Engineer II, Payroll & Withholdings",
+      "location": "Remote - Canada Only",
+      "team": "Payroll & Withholdings",
+      "url": "https://jobs.ashbyhq.com/wrapbook/cfed8419-296e-4a15-8944-9c6821aace79",
+      "postedAt": "2026-12-08T20:21:39.931Z",
+      "key": "wrapbook:cfed8419-296e-4a15-8944-9c6821aace79",
+      "company": "Wrapbook",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-08T20:30:26.483Z"
+    },
     {
       "id": "R1007241",
       "title": "Mobile Engineer 4",
