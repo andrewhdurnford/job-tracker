@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-09T08:10:17.944Z",
+  "generatedAt": "2026-12-09T08:20:19.745Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "n8n:98dc8c86-b135-4803-8044-1d6f6a631aa8"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 92,
     "new-grad": 4,
-    "experienced": 2162
+    "experienced": 2163
   },
   "companies": [
     {
@@ -1317,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -3194,7 +3196,7 @@
     {
       "name": "n8n",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "98dc8c86-b135-4803-8044-1d6f6a631aa8",
+      "title": "Forward Deployed Engineer - US East Coast",
+      "location": "Massachusetts, United States (+12 more)",
+      "team": "Forward Deployment",
+      "url": "https://jobs.ashbyhq.com/n8n/98dc8c86-b135-4803-8044-1d6f6a631aa8",
+      "postedAt": "2026-12-09T08:16:44.556Z",
+      "key": "n8n:98dc8c86-b135-4803-8044-1d6f6a631aa8",
+      "company": "n8n",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-09T08:20:19.745Z"
+    },
     {
       "id": "8438502",
       "title": "Senior Full Stack Engineer, Credit Cards",
