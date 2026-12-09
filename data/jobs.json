@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T23:20:20.157Z",
+  "generatedAt": "2026-12-09T23:30:23.292Z",
   "bootstrap": false,
   "lastRunNewCount": 3,
   "newKeys": [
-    "asana:8367463",
-    "snowflake:adcfbd9c-cd74-42a8-93ba-f0109d8b08f9",
-    "zscaler:5314188007"
+    "asana:8471258",
+    "dropbox:8443107",
+    "dropbox:8443111"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -14,7 +14,7 @@
   "levelCounts": {
     "intern": 92,
     "new-grad": 4,
-    "experienced": 2172
+    "experienced": 2174
   },
   "companies": [
     {
@@ -391,7 +391,7 @@
     {
       "name": "Asana",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -1056,7 +1056,7 @@
     {
       "name": "Coinbase",
       "ok": true,
-      "jobCount": 20,
+      "jobCount": 19,
       "error": null,
       "stale": false
     },
@@ -1321,10 +1321,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -1476,7 +1476,7 @@
     {
       "name": "Dropbox",
       "ok": true,
-      "jobCount": 17,
+      "jobCount": 19,
       "error": null,
       "stale": false
     },
@@ -5682,10 +5682,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5703,6 +5703,54 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8443111",
+      "title": "Staff Backend Product Software Engineer, Tigris Agent Cloud",
+      "location": "Remote - Canada: Select locations",
+      "team": null,
+      "url": "https://jobs.dropbox.com/listing/8443111?gh_jid=8443111",
+      "postedAt": "2026-12-09T23:28:50.000Z",
+      "key": "dropbox:8443111",
+      "company": "Dropbox",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-09T23:30:23.292Z"
+    },
+    {
+      "id": "8443107",
+      "title": "Staff Backend Product Software Engineer, Tigris Agent Cloud",
+      "location": "Remote - US: All locations",
+      "team": null,
+      "url": "https://jobs.dropbox.com/listing/8443107?gh_jid=8443107",
+      "postedAt": "2026-12-09T23:28:11.000Z",
+      "key": "dropbox:8443107",
+      "company": "Dropbox",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-09T23:30:23.292Z"
+    },
+    {
+      "id": "8471258",
+      "title": "Senior Software Engineer, Performance & Scalability",
+      "location": "Vancouver, BC",
+      "team": null,
+      "url": "https://www.asana.com/jobs/apply/8471258?gh_jid=8471258",
+      "postedAt": "2026-12-09T23:20:59.000Z",
+      "key": "asana:8471258",
+      "company": "Asana",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-09T23:30:23.292Z"
+    },
     {
       "id": "8367463",
       "title": "Technical Lead, Performance & Scalability",
@@ -34920,22 +34968,6 @@
         "us"
       ],
       "firstSeen": "2026-11-10T00:00:30.594Z"
-    },
-    {
-      "id": "8366842",
-      "title": "Staff Software Engineer, AI Developer Productivity",
-      "location": "Remote - USA",
-      "team": null,
-      "url": "https://www.coinbase.com/careers/positions/8366842?gh_jid=8366842",
-      "postedAt": "2026-11-09T23:21:06.000Z",
-      "key": "coinbase:8366842",
-      "company": "Coinbase",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-09T23:30:25.168Z"
     },
     {
       "id": "d7dfc19d-e508-4522-91fa-e31c3b612a47",
