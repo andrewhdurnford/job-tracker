@@ -1,10 +1,13 @@
 {
-  "generatedAt": "2026-12-09T00:00:35.120Z",
+  "generatedAt": "2026-12-09T00:10:30.501Z",
   "bootstrap": false,
-  "lastRunNewCount": 2,
+  "lastRunNewCount": 5,
   "newKeys": [
-    "Capital One:R1003642",
-    "Capital One:R1002191"
+    "Capital One:R1001878",
+    "Capital One:R1004571",
+    "Capital One:R1001899",
+    "Capital One:R1004251",
+    "spacex:8976476002"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -13,7 +16,7 @@
   "levelCounts": {
     "intern": 94,
     "new-grad": 4,
-    "experienced": 2149
+    "experienced": 2154
   },
   "companies": [
     {
@@ -789,7 +792,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 128,
+      "jobCount": 132,
       "error": null,
       "stale": false
     },
@@ -1280,7 +1283,7 @@
       "name": "Cursor",
       "ok": false,
       "jobCount": 7,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1777,7 +1780,7 @@
       "name": "Firetiger",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1875,7 +1878,7 @@
       "name": "Foursquare",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -2064,7 +2067,7 @@
       "name": "Grammarly",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -4695,7 +4698,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 256,
+      "jobCount": 257,
       "error": null,
       "stale": false
     },
@@ -5702,6 +5705,86 @@
     }
   ],
   "jobs": [
+    {
+      "id": "R1004571",
+      "title": "Full-stack Engineer 4",
+      "location": "McLean, VA",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1004571-2",
+      "postedAt": "2026-12-09T00:10:33.023Z",
+      "key": "Capital One:R1004571",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-09T00:10:30.501Z"
+    },
+    {
+      "id": "R1004251",
+      "title": "Full-stack Engineer 4 (Python, Spark)",
+      "location": "McLean, VA",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Python--Spark-_R1004251-1",
+      "postedAt": "2026-12-09T00:10:33.023Z",
+      "key": "Capital One:R1004251",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-09T00:10:30.501Z"
+    },
+    {
+      "id": "R1001878",
+      "title": "Full-stack Engineer 5",
+      "location": "Chicago, IL",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Chicago-IL/Full-stack-Engineer-5_R1001878-1",
+      "postedAt": "2026-12-09T00:10:33.023Z",
+      "key": "Capital One:R1001878",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-09T00:10:30.501Z"
+    },
+    {
+      "id": "R1001899",
+      "title": "Full-stack Engineer 5",
+      "location": "McLean, VA",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-5_R1001899-1",
+      "postedAt": "2026-12-09T00:10:33.023Z",
+      "key": "Capital One:R1001899",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-09T00:10:30.501Z"
+    },
+    {
+      "id": "8976476002",
+      "title": "Software Engineer (Thermal & Fluid Analysis)",
+      "location": "Starbase, TX",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8976476002?gh_jid=8976476002",
+      "postedAt": "2026-12-09T00:08:32.000Z",
+      "key": "spacex:8976476002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-09T00:10:30.501Z"
+    },
     {
       "id": "R1003642",
       "title": "Full-stack Engineer 4",
