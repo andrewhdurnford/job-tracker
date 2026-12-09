@@ -1,11 +1,9 @@
 {
-  "generatedAt": "2026-12-09T22:27:40.211Z",
+  "generatedAt": "2026-12-09T22:30:23.570Z",
   "bootstrap": false,
-  "lastRunNewCount": 3,
+  "lastRunNewCount": 1,
   "newKeys": [
-    "coinbase:8460910",
-    "coinbase:8243697",
-    "Procore:R0018701"
+    "billcom:6251823004"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -14,7 +12,7 @@
   "levelCounts": {
     "intern": 94,
     "new-grad": 4,
-    "experienced": 2170
+    "experienced": 2171
   },
   "companies": [
     {
@@ -355,10 +353,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -566,7 +564,7 @@
     {
       "name": "Bill.com",
       "ok": true,
-      "jobCount": 14,
+      "jobCount": 15,
       "error": null,
       "stale": false
     },
@@ -4730,10 +4728,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -5703,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "6251823004",
+      "title": "Staff Software Engineer",
+      "location": "United States",
+      "team": null,
+      "url": "https://www.bill.com/job?6251823004&gh_jid=6251823004",
+      "postedAt": "2026-12-09T22:29:14.000Z",
+      "key": "billcom:6251823004",
+      "company": "Bill.com",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-09T22:30:23.570Z"
+    },
     {
       "id": "R0018701",
       "title": "Senior Manager of Software Engineering",
