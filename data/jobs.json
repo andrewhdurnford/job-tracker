@@ -1,10 +1,8 @@
 {
-  "generatedAt": "2026-12-09T10:40:19.256Z",
+  "generatedAt": "2026-12-09T10:50:19.971Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
-  "newKeys": [
-    "grafanalabs:6283238004"
-  ],
+  "lastRunNewCount": 0,
+  "newKeys": [],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -787,10 +785,10 @@
     },
     {
       "name": "Capital One",
-      "ok": true,
+      "ok": false,
       "jobCount": 135,
-      "error": null,
-      "stale": false
+      "error": "HTTP 500 Internal Server Error",
+      "stale": true
     },
     {
       "name": "CaptivateIQ",
