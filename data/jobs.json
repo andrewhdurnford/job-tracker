@@ -1,9 +1,11 @@
 {
-  "generatedAt": "2026-12-09T19:20:32.546Z",
+  "generatedAt": "2026-12-09T19:30:28.266Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 3,
   "newKeys": [
-    "billiontoone:4762189005"
+    "Capital One:R1007335",
+    "openai:c33a5bc3-208f-4691-9c6d-8c672ea82fc8",
+    "robinhood:8458185"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +14,7 @@
   "levelCounts": {
     "intern": 94,
     "new-grad": 4,
-    "experienced": 2171
+    "experienced": 2169
   },
   "companies": [
     {
@@ -81,7 +83,7 @@
     {
       "name": "Affirm",
       "ok": true,
-      "jobCount": 31,
+      "jobCount": 27,
       "error": null,
       "stale": false
     },
@@ -788,7 +790,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 137,
+      "jobCount": 138,
       "error": null,
       "stale": false
     },
@@ -2972,7 +2974,7 @@
     {
       "name": "Mercor",
       "ok": true,
-      "jobCount": 12,
+      "jobCount": 11,
       "error": null,
       "stale": false
     },
@@ -3511,7 +3513,7 @@
     {
       "name": "OpenAI",
       "ok": true,
-      "jobCount": 55,
+      "jobCount": 56,
       "error": null,
       "stale": false
     },
@@ -4232,7 +4234,7 @@
     {
       "name": "Robinhood",
       "ok": true,
-      "jobCount": 18,
+      "jobCount": 19,
       "error": null,
       "stale": false
     },
@@ -5680,10 +5682,10 @@
     },
     {
       "name": "Zoom",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Zscaler",
@@ -5701,6 +5703,54 @@
     }
   ],
   "jobs": [
+    {
+      "id": "R1007335",
+      "title": "Full Stack Engineer 4",
+      "location": "Richmond, VA",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4_R1007335-1",
+      "postedAt": "2026-12-09T19:30:31.231Z",
+      "key": "Capital One:R1007335",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-09T19:30:28.266Z"
+    },
+    {
+      "id": "8458185",
+      "title": "Software Engineer, AI Security",
+      "location": "Bellevue, WA; Menlo Park, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8458185?t=gh_src=&gh_jid=8458185",
+      "postedAt": "2026-12-09T19:27:52.000Z",
+      "key": "robinhood:8458185",
+      "company": "Robinhood",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-09T19:30:28.266Z"
+    },
+    {
+      "id": "c33a5bc3-208f-4691-9c6d-8c672ea82fc8",
+      "title": "Research Engineer/Research Scientist-Post Training, Consumer Agents",
+      "location": "San Francisco",
+      "team": "Post-training",
+      "url": "https://jobs.ashbyhq.com/openai/c33a5bc3-208f-4691-9c6d-8c672ea82fc8",
+      "postedAt": "2026-12-09T19:20:37.767Z",
+      "key": "openai:c33a5bc3-208f-4691-9c6d-8c672ea82fc8",
+      "company": "OpenAI",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-09T19:30:28.266Z"
+    },
     {
       "id": "4762189005",
       "title": "Principal Cybersecurity Engineer",
@@ -35078,86 +35128,6 @@
       "postedAt": "2026-11-09T19:30:32.335Z",
       "key": "CrowdStrike:R30851",
       "company": "CrowdStrike",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-09T19:30:28.360Z"
-    },
-    {
-      "id": "8197336003",
-      "title": "Senior Software Engineer, Backend (Trust & Safety)",
-      "location": "Remote Canada",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8197336003",
-      "postedAt": "2026-11-09T19:25:33.000Z",
-      "key": "affirm:8197336003",
-      "company": "Affirm",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "canada"
-      ],
-      "firstSeen": "2026-11-09T19:30:28.360Z"
-    },
-    {
-      "id": "8197334003",
-      "title": "Senior Software Engineer, Backend (Trust & Safety)",
-      "location": "Remote US",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8197334003",
-      "postedAt": "2026-11-09T19:25:30.000Z",
-      "key": "affirm:8197334003",
-      "company": "Affirm",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-09T19:30:28.360Z"
-    },
-    {
-      "id": "8197327003",
-      "title": "Senior Software Engineer, Backend (Consumer)",
-      "location": "Remote Canada",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8197327003",
-      "postedAt": "2026-11-09T19:24:46.000Z",
-      "key": "affirm:8197327003",
-      "company": "Affirm",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "canada"
-      ],
-      "firstSeen": "2026-11-09T19:30:28.360Z"
-    },
-    {
-      "id": "8197325003",
-      "title": "Senior Software Engineer, Backend (Consumer)",
-      "location": "Remote US",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8197325003",
-      "postedAt": "2026-11-09T19:24:44.000Z",
-      "key": "affirm:8197325003",
-      "company": "Affirm",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-09T19:30:28.360Z"
-    },
-    {
-      "id": "6d1de461-c08d-419c-96cf-ed38083e0976",
-      "title": "Software Engineer, Applied AI - Systems",
-      "location": "San Francisco",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/mercor/6d1de461-c08d-419c-96cf-ed38083e0976",
-      "postedAt": "2026-11-09T19:22:24.165Z",
-      "key": "mercor:6d1de461-c08d-419c-96cf-ed38083e0976",
-      "company": "Mercor",
       "level": "experienced",
       "term": null,
       "regions": [
