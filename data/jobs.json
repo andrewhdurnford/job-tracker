@@ -1,19 +1,20 @@
 {
-  "generatedAt": "2026-12-09T17:10:35.569Z",
+  "generatedAt": "2026-12-09T17:20:19.680Z",
   "bootstrap": false,
-  "lastRunNewCount": 2,
+  "lastRunNewCount": 3,
   "newKeys": [
-    "gitlab:8965449002",
-    "mastra:3b06208b-34fe-4dda-b409-ee3fd9305cc3"
+    "bayesianhealth:4fc0701b-2fd3-4ee0-b39a-04c15e93b269",
+    "boxinc:8446016",
+    "spacex:8978844002"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
-    "intern": 93,
+    "intern": 94,
     "new-grad": 4,
-    "experienced": 2164
+    "experienced": 2165
   },
   "companies": [
     {
@@ -530,7 +531,7 @@
     {
       "name": "Bayesian Health",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -677,7 +678,7 @@
     {
       "name": "Box",
       "ok": true,
-      "jobCount": 8,
+      "jobCount": 9,
       "error": null,
       "stale": false
     },
@@ -1320,10 +1321,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -3772,7 +3773,7 @@
       "name": "Plaid",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -3890,7 +3891,7 @@
     {
       "name": "Procore",
       "ok": true,
-      "jobCount": 9,
+      "jobCount": 8,
       "error": null,
       "stale": false
     },
@@ -4695,7 +4696,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 252,
+      "jobCount": 253,
       "error": null,
       "stale": false
     },
@@ -5702,6 +5703,55 @@
     }
   ],
   "jobs": [
+    {
+      "id": "4fc0701b-2fd3-4ee0-b39a-04c15e93b269",
+      "title": "Data Science Intern",
+      "location": "Remote",
+      "team": "Data Science",
+      "url": "https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269",
+      "postedAt": "2026-12-09T17:14:48.495Z",
+      "key": "bayesianhealth:4fc0701b-2fd3-4ee0-b39a-04c15e93b269",
+      "company": "Bayesian Health",
+      "level": "intern",
+      "term": null,
+      "regions": [
+        "us",
+        "remote"
+      ],
+      "firstSeen": "2026-12-09T17:20:19.680Z"
+    },
+    {
+      "id": "8446016",
+      "title": "Machine Learning Engineer III, Search Relevance",
+      "location": "Redwood City, CA, United States",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/boxinc/jobs/8446016",
+      "postedAt": "2026-12-09T17:13:41.000Z",
+      "key": "boxinc:8446016",
+      "company": "Box",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-09T17:20:19.680Z"
+    },
+    {
+      "id": "8978844002",
+      "title": "Factory Build Engineer (Starlink Production)",
+      "location": "Bastrop, TX",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8978844002?gh_jid=8978844002",
+      "postedAt": "2026-12-09T17:11:39.000Z",
+      "key": "spacex:8978844002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-09T17:20:19.680Z"
+    },
     {
       "id": "8965449002",
       "title": "Staff Backend Engineer, Unified Search and Query API",
@@ -19797,22 +19847,6 @@
         "remote"
       ],
       "firstSeen": "2026-11-24T18:40:18.680Z"
-    },
-    {
-      "id": "R0019158",
-      "title": "Forward Deployed AI Engineer",
-      "location": "US - California",
-      "team": null,
-      "url": "https://procore.wd12.myworkdayjobs.com/en-US/Procore_External_Careers/job/US---California/Forward-Deployed-AI-Engineer_R0019158-1",
-      "postedAt": "2026-11-24T14:00:33.236Z",
-      "key": "Procore:R0019158",
-      "company": "Procore",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-27T14:00:29.419Z"
     },
     {
       "id": "R_106836",
