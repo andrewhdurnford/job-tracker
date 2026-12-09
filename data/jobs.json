@@ -1,9 +1,13 @@
 {
-  "generatedAt": "2026-12-09T17:40:18.894Z",
+  "generatedAt": "2026-12-09T17:50:18.396Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 5,
   "newKeys": [
-    "illumio:f2b92f0a-eb68-49f4-9b90-9980b688b204"
+    "astranis:4734821006",
+    "spacex:8972648002",
+    "spacex:8972656002",
+    "spacex:8972651002",
+    "spacex:8972874002"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +16,7 @@
   "levelCounts": {
     "intern": 94,
     "new-grad": 4,
-    "experienced": 2166
+    "experienced": 2170
   },
   "companies": [
     {
@@ -353,10 +357,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": false,
+      "ok": true,
       "jobCount": 1,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Arini",
@@ -431,7 +435,7 @@
     {
       "name": "Astranis",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -1319,10 +1323,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -2433,7 +2437,7 @@
     {
       "name": "Interfere",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 0,
       "error": null,
       "stale": false
     },
@@ -4694,7 +4698,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 253,
+      "jobCount": 257,
       "error": null,
       "stale": false
     },
@@ -5680,10 +5684,10 @@
     },
     {
       "name": "Zoom",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Zscaler",
@@ -5701,6 +5705,86 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8972874002",
+      "title": "Sr. Security Engineer (Vulnerability Management)",
+      "location": "Starbase, TX",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8972874002?gh_jid=8972874002",
+      "postedAt": "2026-12-09T17:42:20.000Z",
+      "key": "spacex:8972874002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-09T17:50:18.396Z"
+    },
+    {
+      "id": "8972651002",
+      "title": "Sr. Security Engineer (Platform Security)",
+      "location": "Palo Alto, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8972651002?gh_jid=8972651002",
+      "postedAt": "2026-12-09T17:42:10.000Z",
+      "key": "spacex:8972651002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-09T17:50:18.396Z"
+    },
+    {
+      "id": "8972648002",
+      "title": "Sr. Security Engineer (Application Security)",
+      "location": "Palo Alto, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8972648002?gh_jid=8972648002",
+      "postedAt": "2026-12-09T17:41:59.000Z",
+      "key": "spacex:8972648002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-09T17:50:18.396Z"
+    },
+    {
+      "id": "8972656002",
+      "title": "Sr. Security Engineer (OT Network)",
+      "location": "Memphis, TN",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8972656002?gh_jid=8972656002",
+      "postedAt": "2026-12-09T17:41:48.000Z",
+      "key": "spacex:8972656002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-09T17:50:18.396Z"
+    },
+    {
+      "id": "4734821006",
+      "title": "Senior IT Systems Engineer",
+      "location": "San Francisco",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/astranis/jobs/4734821006",
+      "postedAt": "2026-12-09T17:40:49.000Z",
+      "key": "astranis:4734821006",
+      "company": "Astranis",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-09T17:50:18.396Z"
+    },
     {
       "id": "f2b92f0a-eb68-49f4-9b90-9980b688b204",
       "title": "Software Engineer, Cloud Security",
@@ -35101,22 +35185,6 @@
         "us"
       ],
       "firstSeen": "2026-11-09T18:21:09.256Z"
-    },
-    {
-      "id": "98f1c257-7ffc-49de-806e-82bd6c417e09",
-      "title": "Security Engineer",
-      "location": "New York City",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/interfere/98f1c257-7ffc-49de-806e-82bd6c417e09",
-      "postedAt": "2026-11-09T17:44:12.048Z",
-      "key": "interfere:98f1c257-7ffc-49de-806e-82bd6c417e09",
-      "company": "Interfere",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-09T17:50:20.932Z"
     },
     {
       "id": "R1005359",
