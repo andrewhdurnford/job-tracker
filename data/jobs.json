@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-09T20:10:22.204Z",
+  "generatedAt": "2026-12-09T20:20:19.107Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "anthropic:5505956008"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 96,
     "new-grad": 4,
-    "experienced": 2173
+    "experienced": 2172
   },
   "companies": [
     {
@@ -303,7 +305,7 @@
     {
       "name": "Anthropic",
       "ok": true,
-      "jobCount": 25,
+      "jobCount": 26,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -1542,7 +1544,7 @@
     {
       "name": "EliseAI",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -3887,7 +3889,7 @@
     {
       "name": "Procore",
       "ok": true,
-      "jobCount": 8,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "5505956008",
+      "title": "Engineering Manager, Multi-Agent Systems",
+      "location": "San Francisco, CA",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505956008",
+      "postedAt": "2026-12-09T20:13:46.000Z",
+      "key": "anthropic:5505956008",
+      "company": "Anthropic",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-09T20:20:19.107Z"
+    },
     {
       "id": "787bed4f-2db6-40db-9bc2-76969658ace7",
       "title": "Software Engineer, Security",
@@ -29946,22 +29964,6 @@
       "firstSeen": "2026-11-13T18:10:20.342Z"
     },
     {
-      "id": "R0018865",
-      "title": "Senior Software Engineer",
-      "location": "US - Texas - Austin",
-      "team": null,
-      "url": "https://procore.wd12.myworkdayjobs.com/en-US/Procore_External_Careers/job/US---Texas---Austin/Senior-Software-Engineer_R0018865",
-      "postedAt": "2026-11-13T18:00:35.382Z",
-      "key": "Procore:R0018865",
-      "company": "Procore",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-13T18:00:32.494Z"
-    },
-    {
       "id": "5481096008",
       "title": "Staff Software Engineer, Internal Products",
       "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",
@@ -35136,22 +35138,6 @@
         "us"
       ],
       "firstSeen": "2026-11-09T20:30:26.857Z"
-    },
-    {
-      "id": "79b7ec3d-12cc-4182-98ce-491fc4e7ae12",
-      "title": "Senior Security Engineer",
-      "location": "New York City",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/EliseAI/79b7ec3d-12cc-4182-98ce-491fc4e7ae12",
-      "postedAt": "2026-11-09T20:11:12.267Z",
-      "key": "eliseai:79b7ec3d-12cc-4182-98ce-491fc4e7ae12",
-      "company": "EliseAI",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-09T20:20:22.601Z"
     },
     {
       "id": "REF089844W",
