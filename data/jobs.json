@@ -1,12 +1,11 @@
 {
-  "generatedAt": "2026-12-09T22:20:20.910Z",
+  "generatedAt": "2026-12-09T22:27:40.211Z",
   "bootstrap": false,
-  "lastRunNewCount": 4,
+  "lastRunNewCount": 3,
   "newKeys": [
-    "baseten:0c0cc8aa-5fb2-448b-b520-694c34e3efb7",
-    "okta:8458119",
-    "roblox:8394812",
-    "waymo:8458879"
+    "coinbase:8460910",
+    "coinbase:8243697",
+    "Procore:R0018701"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -15,7 +14,7 @@
   "levelCounts": {
     "intern": 94,
     "new-grad": 4,
-    "experienced": 2171
+    "experienced": 2170
   },
   "companies": [
     {
@@ -356,10 +355,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": false,
+      "ok": true,
       "jobCount": 1,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Arini",
@@ -791,7 +790,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 140,
+      "jobCount": 139,
       "error": null,
       "stale": false
     },
@@ -1057,7 +1056,7 @@
     {
       "name": "Coinbase",
       "ok": true,
-      "jobCount": 18,
+      "jobCount": 20,
       "error": null,
       "stale": false
     },
@@ -1092,7 +1091,7 @@
     {
       "name": "Commure",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 5,
       "error": null,
       "stale": false
     },
@@ -2975,7 +2974,7 @@
     {
       "name": "Mercor",
       "ok": true,
-      "jobCount": 11,
+      "jobCount": 10,
       "error": null,
       "stale": false
     },
@@ -3892,7 +3891,7 @@
     {
       "name": "Procore",
       "ok": true,
-      "jobCount": 8,
+      "jobCount": 9,
       "error": null,
       "stale": false
     },
@@ -4731,10 +4730,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Spruce Systems",
@@ -5691,7 +5690,7 @@
     {
       "name": "Zscaler",
       "ok": true,
-      "jobCount": 21,
+      "jobCount": 20,
       "error": null,
       "stale": false
     },
@@ -5704,6 +5703,54 @@
     }
   ],
   "jobs": [
+    {
+      "id": "R0018701",
+      "title": "Senior Manager of Software Engineering",
+      "location": "US - Texas - Austin",
+      "team": null,
+      "url": "https://procore.wd12.myworkdayjobs.com/en-US/Procore_External_Careers/job/US---Texas---Austin/Senior-Manager-of-Software-Engineering_R0018701",
+      "postedAt": "2026-12-09T22:27:43.679Z",
+      "key": "Procore:R0018701",
+      "company": "Procore",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-09T22:27:40.211Z"
+    },
+    {
+      "id": "8460910",
+      "title": "Site Reliability Engineer",
+      "location": "Remote - USA",
+      "team": null,
+      "url": "https://www.coinbase.com/careers/positions/8460910?gh_jid=8460910",
+      "postedAt": "2026-12-09T22:24:58.000Z",
+      "key": "coinbase:8460910",
+      "company": "Coinbase",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-09T22:27:40.211Z"
+    },
+    {
+      "id": "8243697",
+      "title": "Staff Software Engineer, Data Platform",
+      "location": "Remote - USA",
+      "team": null,
+      "url": "https://www.coinbase.com/careers/positions/8243697?gh_jid=8243697",
+      "postedAt": "2026-12-09T22:23:16.000Z",
+      "key": "coinbase:8243697",
+      "company": "Coinbase",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-09T22:27:40.211Z"
+    },
     {
       "id": "8394812",
       "title": "Senior Software Engineer - Notifications",
@@ -32346,22 +32393,6 @@
       "firstSeen": "2026-11-11T22:20:19.526Z"
     },
     {
-      "id": "5282847007",
-      "title": "Principal GenAI Data Engineer ",
-      "location": "Bellevue, Washington, USA; Santa Clara, California, USA",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5282847007",
-      "postedAt": "2026-11-11T21:26:58.000Z",
-      "key": "zscaler:5282847007",
-      "company": "Zscaler",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-11T21:30:27.337Z"
-    },
-    {
       "id": "R173462",
       "title": "2027 University Graduate - Data Scientist",
       "location": "San Jose",
@@ -33538,22 +33569,6 @@
         "us"
       ],
       "firstSeen": "2026-11-10T21:00:33.935Z"
-    },
-    {
-      "id": "R1005555",
-      "title": "Full-stack Engineer 4",
-      "location": "Chicago, IL",
-      "team": null,
-      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Chicago-IL/Full-stack-Engineer-4_R1005555-1",
-      "postedAt": "2026-11-10T20:50:24.585Z",
-      "key": "Capital One:R1005555",
-      "company": "Capital One",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-10T20:50:21.166Z"
     },
     {
       "id": "8368421",
@@ -34937,38 +34952,6 @@
         "us"
       ],
       "firstSeen": "2026-11-09T22:40:20.937Z"
-    },
-    {
-      "id": "4b0920c5-49f9-4851-a8ca-26825ff570f8",
-      "title": "Software Engineer, Applied AI- Evals",
-      "location": "San Francisco",
-      "team": "Applied AI",
-      "url": "https://jobs.ashbyhq.com/mercor/4b0920c5-49f9-4851-a8ca-26825ff570f8",
-      "postedAt": "2026-11-09T22:26:24.206Z",
-      "key": "mercor:4b0920c5-49f9-4851-a8ca-26825ff570f8",
-      "company": "Mercor",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-09T22:30:24.834Z"
-    },
-    {
-      "id": "40ffe9d2-8a7d-4504-9239-38ddd69a2e82",
-      "title": "Senior Engineering Manager, Ambient Product",
-      "location": "Mountain View, CA",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/Commure/40ffe9d2-8a7d-4504-9239-38ddd69a2e82",
-      "postedAt": "2026-11-09T22:20:35.329Z",
-      "key": "commure:40ffe9d2-8a7d-4504-9239-38ddd69a2e82",
-      "company": "Commure",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-09T22:30:24.834Z"
     },
     {
       "id": "JR2028938",
