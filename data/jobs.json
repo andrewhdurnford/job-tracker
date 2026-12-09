@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-09T09:00:32.814Z",
+  "generatedAt": "2026-12-09T09:10:20.220Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "elevenlabs:9aca205e-b2bc-405b-85d6-3d2aadbe49b1"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 92,
     "new-grad": 4,
-    "experienced": 2163
+    "experienced": 2164
   },
   "companies": [
     {
@@ -1317,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -1535,7 +1537,7 @@
     {
       "name": "ElevenLabs",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -4826,7 +4828,7 @@
       "name": "Suger",
       "ok": false,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "9aca205e-b2bc-405b-85d6-3d2aadbe49b1",
+      "title": "IT Engineer",
+      "location": "Remote",
+      "team": "Security",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/9aca205e-b2bc-405b-85d6-3d2aadbe49b1",
+      "postedAt": "2026-12-09T09:06:31.645Z",
+      "key": "elevenlabs:9aca205e-b2bc-405b-85d6-3d2aadbe49b1",
+      "company": "ElevenLabs",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "remote"
+      ],
+      "firstSeen": "2026-12-09T09:10:20.220Z"
+    },
     {
       "id": "98dc8c86-b135-4803-8044-1d6f6a631aa8",
       "title": "Forward Deployed Engineer - US East Coast",
