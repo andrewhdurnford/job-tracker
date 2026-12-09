@@ -1,20 +1,21 @@
 {
-  "generatedAt": "2026-12-09T19:30:28.266Z",
+  "generatedAt": "2026-12-09T19:40:20.985Z",
   "bootstrap": false,
-  "lastRunNewCount": 3,
+  "lastRunNewCount": 4,
   "newKeys": [
-    "Capital One:R1007335",
-    "openai:c33a5bc3-208f-4691-9c6d-8c672ea82fc8",
-    "robinhood:8458185"
+    "Capital One:R999444",
+    "chime:8954542002",
+    "hypercubic:3eccd189-8e95-4279-abf5-b790534fca2f",
+    "waymo:8465430"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
-    "intern": 94,
+    "intern": 96,
     "new-grad": 4,
-    "experienced": 2169
+    "experienced": 2170
   },
   "companies": [
     {
@@ -790,7 +791,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 138,
+      "jobCount": 139,
       "error": null,
       "stale": false
     },
@@ -930,7 +931,7 @@
     {
       "name": "Chime",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -938,7 +939,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1281,7 +1282,7 @@
       "name": "Cursor",
       "ok": false,
       "jobCount": 7,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -2112,10 +2113,10 @@
     },
     {
       "name": "H1",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "HackerRank",
@@ -2323,7 +2324,7 @@
     {
       "name": "Hypercubic",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -4241,7 +4242,7 @@
     {
       "name": "Roblox",
       "ok": true,
-      "jobCount": 39,
+      "jobCount": 38,
       "error": null,
       "stale": false
     },
@@ -5480,7 +5481,7 @@
     {
       "name": "Waymo",
       "ok": true,
-      "jobCount": 16,
+      "jobCount": 17,
       "error": null,
       "stale": false
     },
@@ -5682,10 +5683,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5703,6 +5704,76 @@
     }
   ],
   "jobs": [
+    {
+      "id": "R999444",
+      "title": "Principal Associate, Data Scientist -Financial Services",
+      "location": "Plano, TX",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Principal-Associate--Data-Scientist--Financial-Services_R999444-1",
+      "postedAt": "2026-12-09T19:40:23.980Z",
+      "key": "Capital One:R999444",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-09T19:40:20.985Z"
+    },
+    {
+      "id": "8465430",
+      "title": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
+      "location": "Mountain View, California, United States",
+      "team": null,
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
+      "postedAt": "2026-12-09T19:38:30.000Z",
+      "key": "waymo:8465430",
+      "company": "Waymo",
+      "level": "intern",
+      "term": {
+        "label": "Summer 2027",
+        "seasons": [
+          "summer"
+        ],
+        "year": 2027
+      },
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-09T19:40:20.985Z"
+    },
+    {
+      "id": "3eccd189-8e95-4279-abf5-b790534fca2f",
+      "title": "Founding Software Engineer (Backend) - Intern",
+      "location": "San Francisco",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/hypercubic/3eccd189-8e95-4279-abf5-b790534fca2f",
+      "postedAt": "2026-12-09T19:34:29.858Z",
+      "key": "hypercubic:3eccd189-8e95-4279-abf5-b790534fca2f",
+      "company": "Hypercubic",
+      "level": "intern",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-09T19:40:20.985Z"
+    },
+    {
+      "id": "8954542002",
+      "title": "Senior Software Engineer, Developer Foundations",
+      "location": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/chime/jobs/8954542002?gh_jid=8954542002",
+      "postedAt": "2026-12-09T19:32:11.000Z",
+      "key": "chime:8954542002",
+      "company": "Chime",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-09T19:40:20.985Z"
+    },
     {
       "id": "R1007335",
       "title": "Full Stack Engineer 4",
@@ -35086,22 +35157,6 @@
         "canada"
       ],
       "firstSeen": "2026-11-09T19:50:23.751Z"
-    },
-    {
-      "id": "8350721",
-      "title": "Senior Software Engineer- Account Access & Controls",
-      "location": "San Mateo, CA, United States",
-      "team": null,
-      "url": "https://careers.roblox.com/jobs/8350721?gh_jid=8350721",
-      "postedAt": "2026-11-09T19:37:58.000Z",
-      "key": "roblox:8350721",
-      "company": "Roblox",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-09T19:40:22.472Z"
     },
     {
       "id": "R30720",
