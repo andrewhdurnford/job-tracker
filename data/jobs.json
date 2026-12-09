@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-09T18:20:24.865Z",
+  "generatedAt": "2026-12-09T18:30:25.209Z",
   "bootstrap": false,
   "lastRunNewCount": 2,
   "newKeys": [
-    "thetradedesk:5298122007",
-    "twilio:8419044"
+    "Capital One:R1007332",
+    "openai:afbb911e-31db-4cfc-959a-87bbe8912f09"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -789,7 +789,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 136,
+      "jobCount": 137,
       "error": null,
       "stale": false
     },
@@ -1320,10 +1320,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -2847,7 +2847,7 @@
     {
       "name": "Lyft",
       "ok": true,
-      "jobCount": 8,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -3512,7 +3512,7 @@
     {
       "name": "OpenAI",
       "ok": true,
-      "jobCount": 54,
+      "jobCount": 55,
       "error": null,
       "stale": false
     },
@@ -4037,7 +4037,7 @@
     {
       "name": "Ramp",
       "ok": true,
-      "jobCount": 11,
+      "jobCount": 10,
       "error": null,
       "stale": false
     },
@@ -5702,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "R1007332",
+      "title": "Full Stack Engineer 4 (Enterprise Technology) - AWS, Java, Python, React, Agentic AI",
+      "location": "McLean, VA",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Enterprise-Technology----AWS--Java--Python--React--Agentic-AI_R1007332-1",
+      "postedAt": "2026-12-09T18:30:28.782Z",
+      "key": "Capital One:R1007332",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-09T18:30:25.209Z"
+    },
+    {
+      "id": "afbb911e-31db-4cfc-959a-87bbe8912f09",
+      "title": "Principal Software Engineer, Model Serving Platform (Performance)",
+      "location": "San Francisco",
+      "team": "Core Product & Platform | API",
+      "url": "https://jobs.ashbyhq.com/openai/afbb911e-31db-4cfc-959a-87bbe8912f09",
+      "postedAt": "2026-12-09T18:25:13.350Z",
+      "key": "openai:afbb911e-31db-4cfc-959a-87bbe8912f09",
+      "company": "OpenAI",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-09T18:30:25.209Z"
+    },
     {
       "id": "R1007039",
       "title": "Machine Learning Engineer 5",
@@ -35160,38 +35192,6 @@
       "postedAt": "2026-11-09T18:32:15.590Z",
       "key": "Nvidia:JR2026573",
       "company": "Nvidia",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-09T18:30:30.587Z"
-    },
-    {
-      "id": "8927340002",
-      "title": "Senior Software Engineer, Forecasting & Real-Time Optimization",
-      "location": "Seattle, WA",
-      "team": null,
-      "url": "https://app.careerpuck.com/job-board/lyft/job/8927340002?gh_jid=8927340002",
-      "postedAt": "2026-11-09T18:25:15.000Z",
-      "key": "lyft:8927340002",
-      "company": "Lyft",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-09T18:30:30.587Z"
-    },
-    {
-      "id": "939892e5-5273-4bfc-8c41-a6c51cabb228",
-      "title": "Software Engineer, Backend, Comms Platform",
-      "location": "Remote (US)",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/ramp/939892e5-5273-4bfc-8c41-a6c51cabb228",
-      "postedAt": "2026-11-09T18:22:09.221Z",
-      "key": "ramp:939892e5-5273-4bfc-8c41-a6c51cabb228",
-      "company": "Ramp",
       "level": "experienced",
       "term": null,
       "regions": [
