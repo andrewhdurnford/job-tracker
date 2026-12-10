@@ -1,8 +1,12 @@
 {
-  "generatedAt": "2026-12-10T21:40:20.202Z",
+  "generatedAt": "2026-12-10T21:50:22.097Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 3,
+  "newKeys": [
+    "freshpaint:afe71912-aba5-492f-88a1-fb08d0f2a009",
+    "twilio:8385595",
+    "twilio:8470849"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +14,7 @@
   "levelCounts": {
     "intern": 89,
     "new-grad": 4,
-    "experienced": 2165
+    "experienced": 2159
   },
   "companies": [
     {
@@ -591,7 +595,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -857,7 +861,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -934,7 +938,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1277,7 +1281,7 @@
       "name": "Cursor",
       "ok": false,
       "jobCount": 7,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1317,10 +1321,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -1774,7 +1778,7 @@
       "name": "Firetiger",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1872,7 +1876,7 @@
       "name": "Foursquare",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1885,7 +1889,7 @@
     {
       "name": "Freshpaint",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -4131,10 +4135,10 @@
     },
     {
       "name": "Remitly",
-      "ok": false,
-      "jobCount": 33,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "ok": true,
+      "jobCount": 24,
+      "error": null,
+      "stale": false
     },
     {
       "name": "Remora",
@@ -5224,7 +5228,7 @@
     {
       "name": "Twilio",
       "ok": true,
-      "jobCount": 14,
+      "jobCount": 16,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5703,54 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8470849",
+      "title": "Software Engineer (L3)",
+      "location": "Remote - US",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8470849",
+      "postedAt": "2026-12-10T21:45:26.000Z",
+      "key": "twilio:8470849",
+      "company": "Twilio",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-10T21:50:22.097Z"
+    },
+    {
+      "id": "afe71912-aba5-492f-88a1-fb08d0f2a009",
+      "title": "Director, Engineering",
+      "location": "Remote - US",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/freshpaint/afe71912-aba5-492f-88a1-fb08d0f2a009",
+      "postedAt": "2026-12-10T21:43:53.503Z",
+      "key": "freshpaint:afe71912-aba5-492f-88a1-fb08d0f2a009",
+      "company": "Freshpaint",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-10T21:50:22.097Z"
+    },
+    {
+      "id": "8385595",
+      "title": "Senior Manager, Software Engineering, Ola",
+      "location": "Remote - US",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8385595",
+      "postedAt": "2026-12-10T21:41:06.000Z",
+      "key": "twilio:8385595",
+      "company": "Twilio",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-10T21:50:22.097Z"
+    },
     {
       "id": "8970095002",
       "title": "Build Engineer (Super Heavy Booster)",
@@ -6928,22 +6980,6 @@
         "us"
       ],
       "firstSeen": "2026-12-09T23:50:20.751Z"
-    },
-    {
-      "id": "R_107119",
-      "title": "Software Development Engineer II (SDE2), Trust Experience",
-      "location": "Burnaby, British Columbia, Canada",
-      "team": null,
-      "url": "https://remitly.wd5.myworkdayjobs.com/en-US/Remitly_Careers/job/Burnaby-British-Columbia-Canada/Software-Development-Engineer-II--SDE2---Trust-Experience_R_107119",
-      "postedAt": "2026-12-09T23:40:22.953Z",
-      "key": "Remitly:R_107119",
-      "company": "Remitly",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "canada"
-      ],
-      "firstSeen": "2026-12-09T23:40:19.847Z"
     },
     {
       "id": "8443111",
@@ -14328,22 +14364,6 @@
       "firstSeen": "2026-12-05T13:50:17.666Z"
     },
     {
-      "id": "R_104735",
-      "title": "Senior Software Development Engineer, Authorization",
-      "location": "Seattle, Washington United States",
-      "team": null,
-      "url": "https://remitly.wd5.myworkdayjobs.com/en-US/Remitly_Careers/job/Seattle-Washington-United-States/Senior-Software-Development-Engineer_R_104735",
-      "postedAt": "2026-12-02T13:50:21.694Z",
-      "key": "Remitly:R_104735",
-      "company": "Remitly",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-05T13:50:17.666Z"
-    },
-    {
       "id": "R_107118",
       "title": "Senior Software Development Engineer, Customer Success Engineering",
       "location": "Burnaby, British Columbia, Canada",
@@ -19462,22 +19482,6 @@
       "firstSeen": "2026-11-28T02:25:15.445Z"
     },
     {
-      "id": "R_106305",
-      "title": "Senior Software Development Engineer, Authentication",
-      "location": "Burnaby, British Columbia, Canada",
-      "team": null,
-      "url": "https://remitly.wd5.myworkdayjobs.com/en-US/Remitly_Careers/job/Burnaby-British-Columbia-Canada/Senior-Software-Development-Engineer_R_106305",
-      "postedAt": "2026-11-27T02:25:18.982Z",
-      "key": "Remitly:R_106305",
-      "company": "Remitly",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "canada"
-      ],
-      "firstSeen": "2026-11-28T02:25:15.445Z"
-    },
-    {
       "id": "8283619",
       "title": "Principal Security Software Engineer - Identity Access Management (IAM)",
       "location": "San Mateo, CA, United States",
@@ -19558,22 +19562,6 @@
       "firstSeen": "2026-11-28T02:25:15.445Z"
     },
     {
-      "id": "R_107049",
-      "title": "AI Native Software Engineer II, Identity & Trust",
-      "location": "Burnaby, British Columbia, Canada",
-      "team": null,
-      "url": "https://remitly.wd5.myworkdayjobs.com/en-US/Remitly_Careers/job/Burnaby-British-Columbia-Canada/AI-Native-Software-Engineer-II--Identity---Trust_R_107049",
-      "postedAt": "2026-11-26T02:25:18.982Z",
-      "key": "Remitly:R_107049",
-      "company": "Remitly",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "canada"
-      ],
-      "firstSeen": "2026-11-28T02:25:15.445Z"
-    },
-    {
       "id": "R_107050",
       "title": "Senior AI Native Software Engineer, Identity & Trust",
       "location": "Burnaby, British Columbia, Canada",
@@ -19597,22 +19585,6 @@
       "url": "https://remitly.wd5.myworkdayjobs.com/en-US/Remitly_Careers/job/Seattle-Washington-United-States/Senior-Fullstack-Software-Development-Engineer--Regional-Experience_R_107196",
       "postedAt": "2026-11-26T02:25:18.982Z",
       "key": "Remitly:R_107196",
-      "company": "Remitly",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-28T02:25:15.445Z"
-    },
-    {
-      "id": "R_106404",
-      "title": "Staff Machine Learning Engineer",
-      "location": "Seattle, Washington United States",
-      "team": null,
-      "url": "https://remitly.wd5.myworkdayjobs.com/en-US/Remitly_Careers/job/Seattle-Washington-United-States/Staff-Machine-Learning-Engineer_R_106404",
-      "postedAt": "2026-11-26T02:25:18.982Z",
-      "key": "Remitly:R_106404",
       "company": "Remitly",
       "level": "experienced",
       "term": null,
@@ -21786,22 +21758,6 @@
       "firstSeen": "2026-11-24T18:40:18.680Z"
     },
     {
-      "id": "R_106836",
-      "title": "Principal Security Engineer",
-      "location": "Seattle, Washington United States",
-      "team": null,
-      "url": "https://remitly.wd5.myworkdayjobs.com/en-US/Remitly_Careers/job/Seattle-Washington-United-States/Principal-Security-Engineer_R_106836",
-      "postedAt": "2026-11-24T11:20:28.007Z",
-      "key": "Remitly:R_106836",
-      "company": "Remitly",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-25T11:20:24.388Z"
-    },
-    {
       "id": "R_107039",
       "title": "Senior Data Engineer",
       "location": "Arlington Virginia, United States",
@@ -21809,22 +21765,6 @@
       "url": "https://remitly.wd5.myworkdayjobs.com/en-US/Remitly_Careers/job/Arlington-Virginia-United-States/Senior-Data-Engineer_R_107039",
       "postedAt": "2026-11-24T11:20:28.007Z",
       "key": "Remitly:R_107039",
-      "company": "Remitly",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-25T11:20:24.388Z"
-    },
-    {
-      "id": "R_107041",
-      "title": "Senior Software Engineer",
-      "location": "Seattle, Washington United States",
-      "team": null,
-      "url": "https://remitly.wd5.myworkdayjobs.com/en-US/Remitly_Careers/job/Seattle-Washington-United-States/Senior-Software-Engineer_R_107041-1",
-      "postedAt": "2026-11-24T11:20:28.007Z",
-      "key": "Remitly:R_107041",
       "company": "Remitly",
       "level": "experienced",
       "term": null,
@@ -23630,38 +23570,6 @@
       "url": "https://remitly.wd5.myworkdayjobs.com/en-US/Remitly_Careers/job/Seattle-Washington-United-States/Fullstack-Software-Development-Engineer-II_R_107210",
       "postedAt": "2026-11-21T01:00:30.918Z",
       "key": "Remitly:R_107210",
-      "company": "Remitly",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-21T01:00:26.460Z"
-    },
-    {
-      "id": "R_107208",
-      "title": "Fullstack Software Development Engineer II - Global Card",
-      "location": "Arlington Virginia, United States",
-      "team": null,
-      "url": "https://remitly.wd5.myworkdayjobs.com/en-US/Remitly_Careers/job/Arlington-Virginia-United-States/Fullstack-Software-Development-Engineer-II---Global-Card_R_107208",
-      "postedAt": "2026-11-21T01:00:30.918Z",
-      "key": "Remitly:R_107208",
-      "company": "Remitly",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-21T01:00:26.460Z"
-    },
-    {
-      "id": "R_107209",
-      "title": "Senior Fullstack Software Engineer - Global Card",
-      "location": "Arlington Virginia, United States",
-      "team": null,
-      "url": "https://remitly.wd5.myworkdayjobs.com/en-US/Remitly_Careers/job/Arlington-Virginia-United-States/Senior-Fullstack-Software-Engineer---Global-Card_R_107209-1",
-      "postedAt": "2026-11-21T01:00:30.918Z",
-      "key": "Remitly:R_107209",
       "company": "Remitly",
       "level": "experienced",
       "term": null,
