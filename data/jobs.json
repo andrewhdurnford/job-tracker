@@ -1,9 +1,10 @@
 {
-  "generatedAt": "2026-12-10T00:40:21.497Z",
+  "generatedAt": "2026-12-10T00:50:19.233Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 2,
   "newKeys": [
-    "peloton:8399965"
+    "illumio:ba0b72bb-87de-4ef1-9e4d-e5f47ff13e9b",
+    "illumio:54bbaee2-3751-4e02-9913-9b61621308fa"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -353,10 +354,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": false,
+      "ok": true,
       "jobCount": 1,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Arini",
@@ -2342,7 +2343,7 @@
     {
       "name": "Illumio",
       "ok": true,
-      "jobCount": 8,
+      "jobCount": 10,
       "error": null,
       "stale": false
     },
@@ -3630,7 +3631,7 @@
     {
       "name": "Peloton",
       "ok": true,
-      "jobCount": 4,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -4106,7 +4107,7 @@
     {
       "name": "Reddit",
       "ok": true,
-      "jobCount": 15,
+      "jobCount": 14,
       "error": null,
       "stale": false
     },
@@ -5680,10 +5681,10 @@
     },
     {
       "name": "Zoom",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Zscaler",
@@ -5701,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "ba0b72bb-87de-4ef1-9e4d-e5f47ff13e9b",
+      "title": "Software Engineer, Cloud Security",
+      "location": "Sunnyvale, California - HQ",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/illumio/ba0b72bb-87de-4ef1-9e4d-e5f47ff13e9b",
+      "postedAt": "2026-12-10T00:48:54.409Z",
+      "key": "illumio:ba0b72bb-87de-4ef1-9e4d-e5f47ff13e9b",
+      "company": "Illumio",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-10T00:50:19.233Z"
+    },
+    {
+      "id": "54bbaee2-3751-4e02-9913-9b61621308fa",
+      "title": "Staff Engineer, Cloud Security",
+      "location": "Sunnyvale, California - HQ",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/illumio/54bbaee2-3751-4e02-9913-9b61621308fa",
+      "postedAt": "2026-12-10T00:47:31.110Z",
+      "key": "illumio:54bbaee2-3751-4e02-9913-9b61621308fa",
+      "company": "Illumio",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-10T00:50:19.233Z"
+    },
     {
       "id": "be75224c-854c-4a55-9da5-62ca2dcc09df",
       "title": "Software Engineer, International",
@@ -13242,22 +13275,6 @@
         "us"
       ],
       "firstSeen": "2026-12-02T14:30:25.714Z"
-    },
-    {
-      "id": "8399965",
-      "title": "Data Scientist",
-      "location": "New York, New York",
-      "team": null,
-      "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399965",
-      "postedAt": "2026-12-02T14:26:32.000Z",
-      "key": "peloton:8399965",
-      "company": "Peloton",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-10T00:40:21.497Z"
     },
     {
       "id": "fe5e0943-9f50-4061-b406-5c4d4b1a6610",
@@ -34902,22 +34919,6 @@
         "us"
       ],
       "firstSeen": "2026-11-10T01:00:30.612Z"
-    },
-    {
-      "id": "8369767",
-      "title": "Senior SRE, Site Experience",
-      "location": "Remote - United States",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8369767",
-      "postedAt": "2026-11-10T00:48:16.000Z",
-      "key": "reddit:8369767",
-      "company": "Reddit",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-10T00:50:18.478Z"
     },
     {
       "id": "dc69aeae-9cc4-4c57-aeab-560a8bc62d97",
