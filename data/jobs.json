@@ -1,11 +1,9 @@
 {
-  "generatedAt": "2026-12-10T21:50:22.097Z",
+  "generatedAt": "2026-12-10T22:00:36.798Z",
   "bootstrap": false,
-  "lastRunNewCount": 3,
+  "lastRunNewCount": 1,
   "newKeys": [
-    "freshpaint:afe71912-aba5-492f-88a1-fb08d0f2a009",
-    "twilio:8385595",
-    "twilio:8470849"
+    "okta:8463503"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -14,7 +12,7 @@
   "levelCounts": {
     "intern": 89,
     "new-grad": 4,
-    "experienced": 2159
+    "experienced": 2160
   },
   "companies": [
     {
@@ -595,7 +593,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -861,7 +859,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -938,7 +936,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1281,7 +1279,7 @@
       "name": "Cursor",
       "ok": false,
       "jobCount": 7,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1321,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -1778,7 +1776,7 @@
       "name": "Firetiger",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1876,7 +1874,7 @@
       "name": "Foursquare",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -3471,7 +3469,7 @@
     {
       "name": "Okta",
       "ok": true,
-      "jobCount": 42,
+      "jobCount": 43,
       "error": null,
       "stale": false
     },
@@ -3589,10 +3587,10 @@
     },
     {
       "name": "Palantir",
-      "ok": true,
+      "ok": false,
       "jobCount": 5,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Paradigm",
@@ -4135,10 +4133,10 @@
     },
     {
       "name": "Remitly",
-      "ok": true,
+      "ok": false,
       "jobCount": 24,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Remora",
@@ -5703,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8463503",
+      "title": "Senior Software Engineer, Core Service Interfaces",
+      "location": "Canada Remote",
+      "team": null,
+      "url": "https://www.okta.com/company/careers/opportunity/8463503?gh_jid=8463503",
+      "postedAt": "2026-12-10T21:53:24.000Z",
+      "key": "okta:8463503",
+      "company": "Okta",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-10T22:00:36.798Z"
+    },
     {
       "id": "8470849",
       "title": "Software Engineer (L3)",
@@ -26085,7 +26099,7 @@
       "id": "fe895753-ca89-4266-ab5c-85cb39950cee",
       "title": "Senior Developer, Device Trust",
       "location": "Remote (United States | Canada)",
-      "team": "Technology",
+      "team": "Security",
       "url": "https://jobs.ashbyhq.com/1password/fe895753-ca89-4266-ab5c-85cb39950cee",
       "postedAt": "2026-11-19T16:03:27.803Z",
       "key": "1password:fe895753-ca89-4266-ab5c-85cb39950cee",
