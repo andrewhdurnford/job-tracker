@@ -1,8 +1,11 @@
 {
-  "generatedAt": "2026-12-10T18:50:23.428Z",
+  "generatedAt": "2026-12-10T19:00:33.705Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 2,
+  "newKeys": [
+    "Capital One:R1007423",
+    "Capital One:R1007036"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +13,7 @@
   "levelCounts": {
     "intern": 88,
     "new-grad": 4,
-    "experienced": 2174
+    "experienced": 2175
   },
   "companies": [
     {
@@ -786,7 +789,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 140,
+      "jobCount": 142,
       "error": null,
       "stale": false
     },
@@ -863,7 +866,7 @@
     {
       "name": "Cerebras Systems",
       "ok": true,
-      "jobCount": 12,
+      "jobCount": 11,
       "error": null,
       "stale": false
     },
@@ -5482,10 +5485,10 @@
     },
     {
       "name": "Wealthfront",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Weave",
@@ -5699,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "R1007423",
+      "title": "Data Engineer 4",
+      "location": "McLean, VA",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Data-Engineer-4_R1007423-1",
+      "postedAt": "2026-12-10T19:00:36.759Z",
+      "key": "Capital One:R1007423",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-10T19:00:33.705Z"
+    },
+    {
+      "id": "R1007036",
+      "title": "Data Engineer 5, Global Payment Network",
+      "location": "McLean, VA",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Data-Engineer-5--Global-Payment-Network_R1007036-1",
+      "postedAt": "2026-12-10T19:00:36.759Z",
+      "key": "Capital One:R1007036",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-10T19:00:33.705Z"
+    },
     {
       "id": "R1007431",
       "title": "Data Engineer 5",
@@ -34693,22 +34728,6 @@
       "postedAt": "2026-11-10T19:10:26.687Z",
       "key": "Nvidia:JR2029706",
       "company": "Nvidia",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-10T19:10:21.393Z"
-    },
-    {
-      "id": "0e00a241-92ad-4ca6-a80f-e8353bf4a36f",
-      "title": "Lead Engineer, Critical Facility Operations",
-      "location": "Remote (US)",
-      "team": "Datacenters",
-      "url": "https://jobs.ashbyhq.com/cerebras/0e00a241-92ad-4ca6-a80f-e8353bf4a36f",
-      "postedAt": "2026-11-10T18:56:19.708Z",
-      "key": "cerebras:0e00a241-92ad-4ca6-a80f-e8353bf4a36f",
-      "company": "Cerebras Systems",
       "level": "experienced",
       "term": null,
       "regions": [
