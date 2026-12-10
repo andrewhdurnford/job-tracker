@@ -1,8 +1,11 @@
 {
-  "generatedAt": "2026-12-10T06:50:21.685Z",
+  "generatedAt": "2026-12-10T07:00:31.556Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 2,
+  "newKeys": [
+    "Tempus AI:JR202600801",
+    "Tempus AI:JR202601198"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +13,7 @@
   "levelCounts": {
     "intern": 88,
     "new-grad": 4,
-    "experienced": 2170
+    "experienced": 2172
   },
   "companies": [
     {
@@ -1317,10 +1320,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -5034,10 +5037,10 @@
     },
     {
       "name": "Tempus AI",
-      "ok": false,
-      "jobCount": 1,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "ok": true,
+      "jobCount": 3,
+      "error": null,
+      "stale": false
     },
     {
       "name": "Tennr",
@@ -5699,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "JR202601198",
+      "title": "Senior Software Engineer (Platform Engineering)-Remote, USA",
+      "location": "Remote - California",
+      "team": null,
+      "url": "https://tempus.wd5.myworkdayjobs.com/en-US/Tempus_Careers/job/Remote---California/Senior-Software-Engineer--Platform-Engineering--Remote--USA_JR202601198-1",
+      "postedAt": "2026-12-10T07:00:35.309Z",
+      "key": "Tempus AI:JR202601198",
+      "company": "Tempus AI",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-10T07:00:31.556Z"
+    },
+    {
+      "id": "JR202600801",
+      "title": "Software Engineer II",
+      "location": "Remote - California",
+      "team": null,
+      "url": "https://tempus.wd5.myworkdayjobs.com/en-US/Tempus_Careers/job/Remote---California/Software-Engineer-II_JR202600801-1",
+      "postedAt": "2026-12-10T07:00:35.309Z",
+      "key": "Tempus AI:JR202600801",
+      "company": "Tempus AI",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-10T07:00:31.556Z"
+    },
     {
       "id": "8979067002",
       "title": "Senior Software Engineer, Rider",
