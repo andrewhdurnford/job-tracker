@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-10T17:40:23.801Z",
+  "generatedAt": "2026-12-10T17:50:20.669Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "1password:358d98c0-76dd-49c8-8990-1d1ed74b8bb4"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,13 +12,13 @@
   "levelCounts": {
     "intern": 89,
     "new-grad": 4,
-    "experienced": 2177
+    "experienced": 2174
   },
   "companies": [
     {
       "name": "1Password",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -591,7 +593,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -934,7 +936,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1277,7 +1279,7 @@
       "name": "Cursor",
       "ok": false,
       "jobCount": 7,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1317,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -1872,7 +1874,7 @@
       "name": "Foursquare",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -2417,7 +2419,7 @@
     {
       "name": "Instacart",
       "ok": true,
-      "jobCount": 16,
+      "jobCount": 14,
       "error": null,
       "stale": false
     },
@@ -4692,7 +4694,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 261,
+      "jobCount": 260,
       "error": null,
       "stale": false
     },
@@ -4860,7 +4862,7 @@
     {
       "name": "Supabase",
       "ok": true,
-      "jobCount": 7,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "358d98c0-76dd-49c8-8990-1d1ed74b8bb4",
+      "title": "Senior Developer Advocate",
+      "location": "United States (+1 more)",
+      "team": "Product Strategy",
+      "url": "https://jobs.ashbyhq.com/1password/358d98c0-76dd-49c8-8990-1d1ed74b8bb4",
+      "postedAt": "2026-12-10T17:40:47.036Z",
+      "key": "1password:358d98c0-76dd-49c8-8990-1d1ed74b8bb4",
+      "company": "1Password",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-10T17:50:20.669Z"
+    },
     {
       "id": "R0019248",
       "title": "Forward Deployed Engineer",
@@ -26768,22 +26786,6 @@
       "firstSeen": "2026-11-18T20:40:19.894Z"
     },
     {
-      "id": "8950499002",
-      "title": "Sr. Security Engineer (Vulnerability Management)",
-      "location": "Bastrop, TX",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8950499002?gh_jid=8950499002",
-      "postedAt": "2026-11-18T20:25:57.000Z",
-      "key": "spacex:8950499002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-18T20:30:25.189Z"
-    },
-    {
       "id": "3ff9849f-4175-4526-adc5-0255d43dd688",
       "title": "Staff Technical Lead Manager, Ingestion",
       "location": "Remote",
@@ -34753,54 +34755,6 @@
         "us"
       ],
       "firstSeen": "2026-11-10T18:00:31.667Z"
-    },
-    {
-      "id": "8372848",
-      "title": "Staff Software Engineer, Ads Data Platform",
-      "location": "Canada - Remote (ON, AB, BC, or NS Only)",
-      "team": null,
-      "url": "https://instacart.careers/job/?gh_jid=8372848",
-      "postedAt": "2026-11-10T17:50:18.000Z",
-      "key": "instacart:8372848",
-      "company": "Instacart",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "canada"
-      ],
-      "firstSeen": "2026-11-10T18:00:31.667Z"
-    },
-    {
-      "id": "8372846",
-      "title": "Staff Software Engineer, Ads Data Platform",
-      "location": "United States - Remote",
-      "team": null,
-      "url": "https://instacart.careers/job/?gh_jid=8372846",
-      "postedAt": "2026-11-10T17:50:16.000Z",
-      "key": "instacart:8372846",
-      "company": "Instacart",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-10T18:00:31.667Z"
-    },
-    {
-      "id": "0055f731-cffa-4c74-9c00-8abfa579873d",
-      "title": "Software Engineer - AI Tooling",
-      "location": "Remote, Global",
-      "team": "AI Tooling",
-      "url": "https://jobs.ashbyhq.com/supabase/0055f731-cffa-4c74-9c00-8abfa579873d",
-      "postedAt": "2026-11-10T17:43:44.365Z",
-      "key": "supabase:0055f731-cffa-4c74-9c00-8abfa579873d",
-      "company": "Supabase",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "remote"
-      ],
-      "firstSeen": "2026-11-10T17:50:20.663Z"
     },
     {
       "id": "R1002012",
