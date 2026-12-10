@@ -1,10 +1,11 @@
 {
-  "generatedAt": "2026-12-10T00:50:19.233Z",
+  "generatedAt": "2026-12-10T01:00:29.548Z",
   "bootstrap": false,
-  "lastRunNewCount": 2,
+  "lastRunNewCount": 3,
   "newKeys": [
-    "illumio:ba0b72bb-87de-4ef1-9e4d-e5f47ff13e9b",
-    "illumio:54bbaee2-3751-4e02-9913-9b61621308fa"
+    "illumio:a368a540-e3df-4a45-8735-1915d0ae2b30",
+    "illumio:f96097d6-cc03-4617-8da6-c88db378fc3a",
+    "zscaler:5292841007"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -13,7 +14,7 @@
   "levelCounts": {
     "intern": 92,
     "new-grad": 4,
-    "experienced": 2174
+    "experienced": 2175
   },
   "companies": [
     {
@@ -354,10 +355,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -2343,7 +2344,7 @@
     {
       "name": "Illumio",
       "ok": true,
-      "jobCount": 10,
+      "jobCount": 12,
       "error": null,
       "stale": false
     },
@@ -3512,7 +3513,7 @@
     {
       "name": "OpenAI",
       "ok": true,
-      "jobCount": 56,
+      "jobCount": 55,
       "error": null,
       "stale": false
     },
@@ -4163,7 +4164,7 @@
     {
       "name": "Replit",
       "ok": true,
-      "jobCount": 4,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -5681,15 +5682,15 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
       "ok": true,
-      "jobCount": 20,
+      "jobCount": 21,
       "error": null,
       "stale": false
     },
@@ -5702,6 +5703,54 @@
     }
   ],
   "jobs": [
+    {
+      "id": "a368a540-e3df-4a45-8735-1915d0ae2b30",
+      "title": "Staff Engineer, Cloud Security",
+      "location": "Sunnyvale, California - HQ",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/illumio/a368a540-e3df-4a45-8735-1915d0ae2b30",
+      "postedAt": "2026-12-10T00:58:19.871Z",
+      "key": "illumio:a368a540-e3df-4a45-8735-1915d0ae2b30",
+      "company": "Illumio",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-10T01:00:29.548Z"
+    },
+    {
+      "id": "5292841007",
+      "title": "Sr. Staff Machine Learning Engineer",
+      "location": "Santa Clara, California, USA",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5292841007",
+      "postedAt": "2026-12-10T00:54:03.000Z",
+      "key": "zscaler:5292841007",
+      "company": "Zscaler",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-10T01:00:29.548Z"
+    },
+    {
+      "id": "f96097d6-cc03-4617-8da6-c88db378fc3a",
+      "title": "Senior Software Engineer, Cloud Security",
+      "location": "Sunnyvale, California - HQ",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/illumio/f96097d6-cc03-4617-8da6-c88db378fc3a",
+      "postedAt": "2026-12-10T00:50:44.925Z",
+      "key": "illumio:f96097d6-cc03-4617-8da6-c88db378fc3a",
+      "company": "Illumio",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-10T01:00:29.548Z"
+    },
     {
       "id": "ba0b72bb-87de-4ef1-9e4d-e5f47ff13e9b",
       "title": "Software Engineer, Cloud Security",
@@ -34887,38 +34936,6 @@
         "us"
       ],
       "firstSeen": "2026-11-10T01:10:19.742Z"
-    },
-    {
-      "id": "563751ea-cb0b-412e-ae07-c5638b87f81a",
-      "title": "SOC Engineer",
-      "location": "Foster City, CA",
-      "team": "Security",
-      "url": "https://jobs.ashbyhq.com/replit/563751ea-cb0b-412e-ae07-c5638b87f81a",
-      "postedAt": "2026-11-10T01:00:08.752Z",
-      "key": "replit:563751ea-cb0b-412e-ae07-c5638b87f81a",
-      "company": "Replit",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-10T01:10:19.742Z"
-    },
-    {
-      "id": "57bbaedc-30c1-4f1d-b194-e32a6adf874c",
-      "title": "Android Engineer, Growth",
-      "location": "San Francisco",
-      "team": "Applied AI Engineering",
-      "url": "https://jobs.ashbyhq.com/openai/57bbaedc-30c1-4f1d-b194-e32a6adf874c",
-      "postedAt": "2026-11-10T00:56:19.893Z",
-      "key": "openai:57bbaedc-30c1-4f1d-b194-e32a6adf874c",
-      "company": "OpenAI",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-10T01:00:30.612Z"
     },
     {
       "id": "dc69aeae-9cc4-4c57-aeab-560a8bc62d97",
