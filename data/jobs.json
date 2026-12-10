@@ -1,16 +1,19 @@
 {
-  "generatedAt": "2026-12-10T20:20:21.491Z",
+  "generatedAt": "2026-12-10T20:30:25.133Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 2,
+  "newKeys": [
+    "asana:8443370",
+    "robinhood:8474035"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
-    "intern": 88,
+    "intern": 89,
     "new-grad": 4,
-    "experienced": 2165
+    "experienced": 2166
   },
   "companies": [
     {
@@ -387,7 +390,7 @@
     {
       "name": "Asana",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1320,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -4230,7 +4233,7 @@
     {
       "name": "Robinhood",
       "ok": true,
-      "jobCount": 19,
+      "jobCount": 20,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8474035",
+      "title": "Director of Engineering, Infrastructure",
+      "location": "Menlo Park, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8474035?t=gh_src=&gh_jid=8474035",
+      "postedAt": "2026-12-10T20:25:52.000Z",
+      "key": "robinhood:8474035",
+      "company": "Robinhood",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-10T20:30:25.133Z"
+    },
+    {
+      "id": "8443370",
+      "title": "Software Engineer Intern",
+      "location": "Vancouver, BC",
+      "team": null,
+      "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
+      "postedAt": "2026-12-10T20:24:51.000Z",
+      "key": "asana:8443370",
+      "company": "Asana",
+      "level": "intern",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-10T20:30:25.133Z"
+    },
     {
       "id": "8943827002",
       "title": "Software Engineer, C++ - Top Secret Clearance ",
