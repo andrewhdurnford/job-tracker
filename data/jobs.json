@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-10T03:10:20.405Z",
+  "generatedAt": "2026-12-10T03:20:20.915Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "listenlabs:90e5273e-d48e-4775-9e00-20ef7ae268e7"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -780,7 +782,7 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -857,7 +859,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -934,7 +936,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1317,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -2753,7 +2755,7 @@
     {
       "name": "Listen Labs",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -4888,7 +4890,7 @@
     {
       "name": "Swan",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 0,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "90e5273e-d48e-4775-9e00-20ef7ae268e7",
+      "title": "Founding Research Scientist, Human Simulation",
+      "location": "San Francisco, CA",
+      "team": "Engineering, Product & Design",
+      "url": "https://jobs.ashbyhq.com/listenlabs/90e5273e-d48e-4775-9e00-20ef7ae268e7",
+      "postedAt": "2026-12-10T02:51:28.534Z",
+      "key": "listenlabs:90e5273e-d48e-4775-9e00-20ef7ae268e7",
+      "company": "Listen Labs",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-10T03:20:20.915Z"
+    },
     {
       "id": "8470516",
       "title": "Staff Systems Engineer, Fleet Resiliency",
@@ -34732,22 +34750,6 @@
         "us"
       ],
       "firstSeen": "2026-11-10T03:40:19.019Z"
-    },
-    {
-      "id": "eee21d5c-14d7-4616-8b77-309d9591b2ec",
-      "title": "Senior Platform Engineer, Embedded Linux & Security",
-      "location": "San Francisco",
-      "team": "Software Engineering",
-      "url": "https://jobs.ashbyhq.com/swan/eee21d5c-14d7-4616-8b77-309d9591b2ec",
-      "postedAt": "2026-11-10T03:11:19.228Z",
-      "key": "swan:eee21d5c-14d7-4616-8b77-309d9591b2ec",
-      "company": "Swan",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-10T03:20:21.684Z"
     },
     {
       "id": "JR2029455",
