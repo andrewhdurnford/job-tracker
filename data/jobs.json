@@ -1,17 +1,16 @@
 {
-  "generatedAt": "2026-12-10T18:10:22.963Z",
+  "generatedAt": "2026-12-10T18:20:19.996Z",
   "bootstrap": false,
-  "lastRunNewCount": 2,
+  "lastRunNewCount": 1,
   "newKeys": [
-    "volta:fc2c1221-2aba-4c3e-907c-20fc0db7758d",
-    "weave:f1eceb03-6c64-41c8-b30a-e930b82c9e94"
+    "toast:8442993"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
-    "intern": 89,
+    "intern": 88,
     "new-grad": 4,
     "experienced": 2174
   },
@@ -1320,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -1412,7 +1411,7 @@
     {
       "name": "Discord",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 5,
       "error": null,
       "stale": false
     },
@@ -4128,7 +4127,7 @@
     {
       "name": "REGENT",
       "ok": true,
-      "jobCount": 9,
+      "jobCount": 8,
       "error": null,
       "stale": false
     },
@@ -5108,7 +5107,7 @@
     {
       "name": "Toast",
       "ok": true,
-      "jobCount": 10,
+      "jobCount": 11,
       "error": null,
       "stale": false
     },
@@ -5702,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8442993",
+      "title": "Staff Software Engineer",
+      "location": "Remote - US",
+      "team": null,
+      "url": "https://careers.toasttab.com/jobs?gh_jid=8442993",
+      "postedAt": "2026-12-10T18:14:34.000Z",
+      "key": "toast:8442993",
+      "company": "Toast",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-10T18:20:19.996Z"
+    },
     {
       "id": "fc2c1221-2aba-4c3e-907c-20fc0db7758d",
       "title": "Team Lead, Platform Engineering ",
@@ -32500,22 +32515,6 @@
       "firstSeen": "2026-11-12T17:10:19.266Z"
     },
     {
-      "id": "8731320002",
-      "title": "Senior Software Engineer, Consumer Revenue",
-      "location": "San Francisco Bay Area",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/discord/jobs/8731320002",
-      "postedAt": "2026-11-12T17:05:32.000Z",
-      "key": "discord:8731320002",
-      "company": "Discord",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-12T17:10:19.266Z"
-    },
-    {
       "id": "b8ee8378-63a1-4741-a07f-647ece282dea",
       "title": "Threat Detection and Response Engineering Manager",
       "location": "San Francisco (+1 more)",
@@ -34730,28 +34729,6 @@
       "company": "Capital One",
       "level": "experienced",
       "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-10T18:20:22.041Z"
-    },
-    {
-      "id": "9f25824f-486e-4d3a-b444-116b474619d7",
-      "title": "Embedded Software Engineering Intern (Summer)",
-      "location": "North Kingstown, Rhode Island, USA",
-      "team": "Embedded",
-      "url": "https://jobs.ashbyhq.com/REGENT/9f25824f-486e-4d3a-b444-116b474619d7",
-      "postedAt": "2026-11-10T18:13:10.548Z",
-      "key": "regent:9f25824f-486e-4d3a-b444-116b474619d7",
-      "company": "REGENT",
-      "level": "intern",
-      "term": {
-        "label": "Summer",
-        "seasons": [
-          "summer"
-        ],
-        "year": null
-      },
       "regions": [
         "us"
       ],
