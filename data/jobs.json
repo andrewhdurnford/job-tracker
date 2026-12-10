@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-10T19:50:21.296Z",
+  "generatedAt": "2026-12-10T20:00:30.968Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "Capital One:R1002337"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 88,
     "new-grad": 4,
-    "experienced": 2169
+    "experienced": 2165
   },
   "companies": [
     {
@@ -1080,7 +1082,7 @@
     {
       "name": "CommodityAI",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 0,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -3411,7 +3413,7 @@
     {
       "name": "Nuro",
       "ok": true,
-      "jobCount": 7,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -4432,10 +4434,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": false,
+      "ok": true,
       "jobCount": 1,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Sesame",
@@ -5678,15 +5680,15 @@
     },
     {
       "name": "Zoom",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Zscaler",
       "ok": true,
-      "jobCount": 21,
+      "jobCount": 20,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "R1002337",
+      "title": "Senior Associate, Data Scientist - Credit Line Increase Program",
+      "location": "McLean, VA",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Senior-Associate--Data-Scientist---Credit-Line-Increase-Program_R1002337-1",
+      "postedAt": "2026-12-10T20:00:34.130Z",
+      "key": "Capital One:R1002337",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-10T20:00:30.968Z"
+    },
     {
       "id": "R1001433",
       "title": "Full Stack Engineer 4",
@@ -5730,22 +5748,6 @@
         "us"
       ],
       "firstSeen": "2026-12-10T19:20:24.813Z"
-    },
-    {
-      "id": "R1007423",
-      "title": "Data Engineer 4",
-      "location": "McLean, VA",
-      "team": null,
-      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Data-Engineer-4_R1007423-1",
-      "postedAt": "2026-12-10T19:00:36.759Z",
-      "key": "Capital One:R1007423",
-      "company": "Capital One",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-10T19:00:33.705Z"
     },
     {
       "id": "R1007036",
@@ -28993,22 +28995,6 @@
       "firstSeen": "2026-11-17T00:00:31.487Z"
     },
     {
-      "id": "5283492007",
-      "title": "Principal Software Development Engineer",
-      "location": "Santa Clara, California, USA",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283492007",
-      "postedAt": "2026-11-16T23:52:58.000Z",
-      "key": "zscaler:5283492007",
-      "company": "Zscaler",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-17T18:20:27.013Z"
-    },
-    {
       "id": "8384186",
       "title": "[2027] Data Scientist - PhD Early Career - Safety",
       "location": "San Mateo, CA, United States",
@@ -34538,54 +34524,6 @@
         "us"
       ],
       "firstSeen": "2026-11-10T20:20:19.995Z"
-    },
-    {
-      "id": "5de4fbad-0428-4b8c-aa04-7737aa3ad823",
-      "title": "Senior AI Engineer",
-      "location": "San Francisco, CA",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/CommodityAI/5de4fbad-0428-4b8c-aa04-7737aa3ad823",
-      "postedAt": "2026-11-10T19:59:40.356Z",
-      "key": "commodityai:5de4fbad-0428-4b8c-aa04-7737aa3ad823",
-      "company": "CommodityAI",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-10T20:00:30.377Z"
-    },
-    {
-      "id": "8357721",
-      "title": "Senior Software Engineer, Nuro Driver Core Software",
-      "location": "Mountain View, California (HQ)",
-      "team": null,
-      "url": "https://nuro.ai/careersitem?gh_jid=8357721",
-      "postedAt": "2026-11-10T19:57:28.000Z",
-      "key": "nuro:8357721",
-      "company": "Nuro",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-10T20:00:30.377Z"
-    },
-    {
-      "id": "bb5c4a5e-e980-40f9-862a-5bcb2711442f",
-      "title": "Senior Product Engineer",
-      "location": "San Francisco, CA",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/CommodityAI/bb5c4a5e-e980-40f9-862a-5bcb2711442f",
-      "postedAt": "2026-11-10T19:57:04.909Z",
-      "key": "commodityai:bb5c4a5e-e980-40f9-862a-5bcb2711442f",
-      "company": "CommodityAI",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-10T20:00:30.377Z"
     },
     {
       "id": "R1005589",
