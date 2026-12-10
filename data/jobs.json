@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T02:40:21.780Z",
+  "generatedAt": "2026-12-10T02:50:20.418Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -8,7 +8,7 @@
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
-    "intern": 90,
+    "intern": 89,
     "new-grad": 4,
     "experienced": 2170
   },
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4125,7 +4125,7 @@
     {
       "name": "REGENT",
       "ok": true,
-      "jobCount": 10,
+      "jobCount": 9,
       "error": null,
       "stale": false
     },
@@ -34764,28 +34764,6 @@
         "us"
       ],
       "firstSeen": "2026-11-10T03:00:29.916Z"
-    },
-    {
-      "id": "1da518a0-9030-48d1-a58c-15d1f88f0eaa",
-      "title": "Mission Software Engineering Intern (Summer)",
-      "location": "North Kingstown, Rhode Island, USA",
-      "team": "Software",
-      "url": "https://jobs.ashbyhq.com/REGENT/1da518a0-9030-48d1-a58c-15d1f88f0eaa",
-      "postedAt": "2026-11-10T02:45:08.138Z",
-      "key": "regent:1da518a0-9030-48d1-a58c-15d1f88f0eaa",
-      "company": "REGENT",
-      "level": "intern",
-      "term": {
-        "label": "Summer",
-        "seasons": [
-          "summer"
-        ],
-        "year": null
-      },
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-10T02:50:19.895Z"
     },
     {
       "id": "JR2026644",
