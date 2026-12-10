@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T15:40:21.710Z",
+  "generatedAt": "2026-12-10T15:50:27.469Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 90,
     "new-grad": 4,
-    "experienced": 2164
+    "experienced": 2162
   },
   "companies": [
     {
@@ -786,7 +786,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 138,
+      "jobCount": 137,
       "error": null,
       "stale": false
     },
@@ -857,7 +857,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -934,7 +934,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1010,7 +1010,7 @@
     {
       "name": "Cloudflare",
       "ok": true,
-      "jobCount": 25,
+      "jobCount": 24,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4432,10 +4432,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -13806,22 +13806,6 @@
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-5--Senior-Manager--IC---FINCORE-_R1006711-2",
       "postedAt": "2026-12-02T06:30:37.810Z",
       "key": "Capital One:R1006711",
-      "company": "Capital One",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-05T06:30:33.177Z"
-    },
-    {
-      "id": "R1006485",
-      "title": "Mobile Engineer 4 - Enterprise Technology - (Android, Kotlin)",
-      "location": "McLean, VA",
-      "team": null,
-      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Mobile-Engineer-4---Enterprise-Technology----Android--Kotlin-_R1006485-1",
-      "postedAt": "2026-12-02T06:30:37.810Z",
-      "key": "Capital One:R1006485",
       "company": "Capital One",
       "level": "experienced",
       "term": null,
@@ -34626,22 +34610,6 @@
         "us"
       ],
       "firstSeen": "2026-11-10T16:00:34.988Z"
-    },
-    {
-      "id": "8369401",
-      "title": "Data Center Operations Engineer",
-      "location": "Boston, MA (+2 more)",
-      "team": "Engineering",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8369401?gh_jid=8369401",
-      "postedAt": "2026-11-10T15:47:59.000Z",
-      "key": "cloudflare:8369401",
-      "company": "Cloudflare",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-10T15:50:22.483Z"
     },
     {
       "id": "R1004919",
