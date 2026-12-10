@@ -1,8 +1,11 @@
 {
-  "generatedAt": "2026-12-10T19:10:20.728Z",
+  "generatedAt": "2026-12-10T19:20:24.813Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 2,
+  "newKeys": [
+    "Capital One:R1001433",
+    "Capital One:R1001431"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -591,7 +594,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -780,13 +783,13 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 142,
+      "jobCount": 144,
       "error": null,
       "stale": false
     },
@@ -857,7 +860,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -934,7 +937,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1277,7 +1280,7 @@
       "name": "Cursor",
       "ok": false,
       "jobCount": 7,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1472,7 +1475,7 @@
     {
       "name": "Dropbox",
       "ok": true,
-      "jobCount": 17,
+      "jobCount": 15,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "R1001433",
+      "title": "Full Stack Engineer 4",
+      "location": "New York, NY",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Full-Stack-Engineer-4_R1001433-1",
+      "postedAt": "2026-12-10T19:20:27.794Z",
+      "key": "Capital One:R1001433",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-10T19:20:24.813Z"
+    },
+    {
+      "id": "R1001431",
+      "title": "Full Stack Engineer 4",
+      "location": "New York, NY",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Full-Stack-Engineer-4_R1001431-1",
+      "postedAt": "2026-12-10T19:20:27.794Z",
+      "key": "Capital One:R1001431",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-10T19:20:24.813Z"
+    },
     {
       "id": "R1007423",
       "title": "Data Engineer 4",
@@ -34683,38 +34718,6 @@
         "remote"
       ],
       "firstSeen": "2026-11-10T19:40:22.537Z"
-    },
-    {
-      "id": "8328537",
-      "title": "Security Engineer, IAM",
-      "location": "Remote - Canada: Select locations",
-      "team": null,
-      "url": "https://jobs.dropbox.com/listing/8328537?gh_jid=8328537",
-      "postedAt": "2026-11-10T19:18:10.000Z",
-      "key": "dropbox:8328537",
-      "company": "Dropbox",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "canada"
-      ],
-      "firstSeen": "2026-11-10T19:20:27.148Z"
-    },
-    {
-      "id": "8328534",
-      "title": "Security Engineer, IAM",
-      "location": "Remote - US: Select locations",
-      "team": null,
-      "url": "https://jobs.dropbox.com/listing/8328534?gh_jid=8328534",
-      "postedAt": "2026-11-10T19:18:06.000Z",
-      "key": "dropbox:8328534",
-      "company": "Dropbox",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-10T19:20:27.148Z"
     },
     {
       "id": "JR2029706",
