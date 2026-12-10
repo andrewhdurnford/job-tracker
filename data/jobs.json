@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T01:30:27.706Z",
+  "generatedAt": "2026-12-10T01:40:20.947Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -8,9 +8,9 @@
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
-    "intern": 91,
+    "intern": 90,
     "new-grad": 4,
-    "experienced": 2173
+    "experienced": 2172
   },
   "companies": [
     {
@@ -303,7 +303,7 @@
     {
       "name": "Anthropic",
       "ok": true,
-      "jobCount": 26,
+      "jobCount": 25,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4125,16 +4125,16 @@
     {
       "name": "REGENT",
       "ok": true,
-      "jobCount": 11,
+      "jobCount": 10,
       "error": null,
       "stale": false
     },
     {
       "name": "Remitly",
-      "ok": true,
+      "ok": false,
       "jobCount": 33,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Remora",
@@ -4726,10 +4726,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -34788,28 +34788,6 @@
       "firstSeen": "2026-11-10T02:50:19.895Z"
     },
     {
-      "id": "3d52867d-d340-4f45-8b35-9533ee456db8",
-      "title": "Engineering Intern to the Chief Engineer (Summer) ",
-      "location": "North Kingstown, Rhode Island, USA",
-      "team": "Engineering & Technology",
-      "url": "https://jobs.ashbyhq.com/REGENT/3d52867d-d340-4f45-8b35-9533ee456db8",
-      "postedAt": "2026-11-10T02:22:47.717Z",
-      "key": "regent:3d52867d-d340-4f45-8b35-9533ee456db8",
-      "company": "REGENT",
-      "level": "intern",
-      "term": {
-        "label": "Summer",
-        "seasons": [
-          "summer"
-        ],
-        "year": null
-      },
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-10T02:30:31.181Z"
-    },
-    {
       "id": "8350342",
       "title": "Sr. Software Engineer - IT Software Engineering",
       "location": "United States",
@@ -34862,22 +34840,6 @@
         "us"
       ],
       "firstSeen": "2026-11-10T01:50:18.794Z"
-    },
-    {
-      "id": "5477746008",
-      "title": "Staff+ Software Engineer, Claude Design",
-      "location": "San Francisco, CA | New York City, NY",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5477746008",
-      "postedAt": "2026-11-10T01:39:29.000Z",
-      "key": "anthropic:5477746008",
-      "company": "Anthropic",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-10T01:40:19.468Z"
     },
     {
       "id": "dc69aeae-9cc4-4c57-aeab-560a8bc62d97",
