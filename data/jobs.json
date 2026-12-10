@@ -1,9 +1,10 @@
 {
-  "generatedAt": "2026-12-10T22:20:19.919Z",
+  "generatedAt": "2026-12-10T22:30:34.603Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 2,
   "newKeys": [
-    "wizinc:4735492006"
+    "dataiku:6281812004",
+    "spacex:8980343002"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +13,7 @@
   "levelCounts": {
     "intern": 90,
     "new-grad": 4,
-    "experienced": 2155
+    "experienced": 2157
   },
   "companies": [
     {
@@ -782,7 +783,7 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -859,7 +860,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -936,7 +937,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1313,7 +1314,7 @@
     {
       "name": "Dataiku",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -4694,7 +4695,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 260,
+      "jobCount": 261,
       "error": null,
       "stale": false
     },
@@ -5701,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "6281812004",
+      "title": "Sr Data Scientist",
+      "location": "United States, Remote",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/dataiku/jobs/6281812004",
+      "postedAt": "2026-12-10T22:25:59.000Z",
+      "key": "dataiku:6281812004",
+      "company": "Dataiku",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-10T22:30:34.603Z"
+    },
+    {
+      "id": "8980343002",
+      "title": "Sr. Software Engineer, Starshield SI",
+      "location": "Washington, DC",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8980343002?gh_jid=8980343002",
+      "postedAt": "2026-12-10T22:21:49.000Z",
+      "key": "spacex:8980343002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-10T22:30:34.603Z"
+    },
     {
       "id": "4735492006",
       "title": "Global Director, Security Outcome Architects (SOA)",
