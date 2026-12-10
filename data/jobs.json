@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T02:10:20.828Z",
+  "generatedAt": "2026-12-10T02:20:33.390Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 90,
     "new-grad": 4,
-    "experienced": 2171
+    "experienced": 2169
   },
   "companies": [
     {
@@ -351,10 +351,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -1521,7 +1521,7 @@
     {
       "name": "Elastic",
       "ok": true,
-      "jobCount": 29,
+      "jobCount": 28,
       "error": null,
       "stale": false
     },
@@ -1661,7 +1661,7 @@
     {
       "name": "Factory",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 0,
       "error": null,
       "stale": false
     },
@@ -34770,38 +34770,6 @@
         "us"
       ],
       "firstSeen": "2026-11-10T02:50:19.895Z"
-    },
-    {
-      "id": "8350342",
-      "title": "Sr. Software Engineer - IT Software Engineering",
-      "location": "United States",
-      "team": null,
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8350342&gh_jid=8350342",
-      "postedAt": "2026-11-10T02:13:23.000Z",
-      "key": "elastic:8350342",
-      "company": "Elastic",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-08T05:30:24.777Z"
-    },
-    {
-      "id": "a6386a06-e9b4-4c0c-95c4-0d5a845c8d4e",
-      "title": "Developer Relations",
-      "location": "San Francisco, CA",
-      "team": "Marketing",
-      "url": "https://jobs.ashbyhq.com/factory/a6386a06-e9b4-4c0c-95c4-0d5a845c8d4e",
-      "postedAt": "2026-11-10T02:11:04.968Z",
-      "key": "factory:a6386a06-e9b4-4c0c-95c4-0d5a845c8d4e",
-      "company": "Factory",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-10T02:20:19.518Z"
     },
     {
       "id": "JR2026644",
