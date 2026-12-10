@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T15:20:22.021Z",
+  "generatedAt": "2026-12-10T15:30:27.868Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 90,
     "new-grad": 4,
-    "experienced": 2166
+    "experienced": 2165
   },
   "companies": [
     {
@@ -1010,7 +1010,7 @@
     {
       "name": "Cloudflare",
       "ok": true,
-      "jobCount": 26,
+      "jobCount": 25,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4432,10 +4432,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -23670,22 +23670,6 @@
         "us"
       ],
       "firstSeen": "2026-11-20T19:20:19.386Z"
-    },
-    {
-      "id": "8399197",
-      "title": "Incident Response Engineer, SIRT",
-      "location": "Austin, TX",
-      "team": "Security",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8399197?gh_jid=8399197",
-      "postedAt": "2026-11-20T19:03:08.000Z",
-      "key": "cloudflare:8399197",
-      "company": "Cloudflare",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-20T19:10:18.890Z"
     },
     {
       "id": "8406857",
