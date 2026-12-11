@@ -1,10 +1,9 @@
 {
-  "generatedAt": "2026-12-11T23:20:20.166Z",
+  "generatedAt": "2026-12-11T23:30:27.742Z",
   "bootstrap": false,
-  "lastRunNewCount": 2,
+  "lastRunNewCount": 1,
   "newKeys": [
-    "pearlhealth:906f934d-ff5c-4b07-aa90-298689c4942f",
-    "topsort:5509377008"
+    "spacex:8743440002"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +11,7 @@
   "maxAgeDays": 30,
   "levelCounts": {
     "intern": 88,
-    "new-grad": 5,
+    "new-grad": 6,
     "experienced": 2146
   },
   "companies": [
@@ -594,7 +593,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -783,7 +782,7 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -860,7 +859,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -937,7 +936,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1280,7 +1279,7 @@
       "name": "Cursor",
       "ok": false,
       "jobCount": 7,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1875,7 +1874,7 @@
       "name": "Foursquare",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -4695,7 +4694,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 260,
+      "jobCount": 261,
       "error": null,
       "stale": false
     },
@@ -5681,10 +5680,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5702,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8743440002",
+      "title": "New Graduate Engineer, Software (Starshield)",
+      "location": "Hawthorne, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002",
+      "postedAt": "2026-12-11T23:28:17.000Z",
+      "key": "spacex:8743440002",
+      "company": "SpaceX",
+      "level": "new-grad",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-11T23:30:27.742Z"
+    },
     {
       "id": "5509377008",
       "title": "Senior AI Engineer",
@@ -6554,7 +6569,7 @@
     },
     {
       "id": "593e9ac8-e9c9-4f95-9c34-fa674fcfbbad",
-      "title": "Forward Deployed Engineer",
+      "title": "Forward Deployed Engineer II",
       "location": "San Francisco, CA",
       "team": "HAI Engineering",
       "url": "https://jobs.ashbyhq.com/handshake/593e9ac8-e9c9-4f95-9c34-fa674fcfbbad",
