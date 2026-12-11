@@ -1,8 +1,12 @@
 {
-  "generatedAt": "2026-12-11T20:00:33.810Z",
+  "generatedAt": "2026-12-11T20:08:35.372Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 3,
+  "newKeys": [
+    "airbnb:8469738",
+    "openai:5b9d3824-12a3-4574-9d85-932b690ad43f",
+    "pinterest:8400917"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +14,7 @@
   "levelCounts": {
     "intern": 89,
     "new-grad": 5,
-    "experienced": 2146
+    "experienced": 2148
   },
   "companies": [
     {
@@ -114,7 +118,7 @@
     {
       "name": "Airbnb",
       "ok": true,
-      "jobCount": 4,
+      "jobCount": 5,
       "error": null,
       "stale": false
     },
@@ -569,7 +573,7 @@
     {
       "name": "BillionToOne",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1321,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -3509,7 +3513,7 @@
     {
       "name": "OpenAI",
       "ok": true,
-      "jobCount": 59,
+      "jobCount": 60,
       "error": null,
       "stale": false
     },
@@ -3754,7 +3758,7 @@
     {
       "name": "Pinterest",
       "ok": true,
-      "jobCount": 13,
+      "jobCount": 14,
       "error": null,
       "stale": false
     },
@@ -5678,10 +5682,10 @@
     },
     {
       "name": "Zoom",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Zscaler",
@@ -5699,6 +5703,54 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8400917",
+      "title": "Staff Software Engineer, Content Team",
+      "location": "Chicago, IL, US",
+      "team": null,
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8400917",
+      "postedAt": "2026-12-11T20:06:09.000Z",
+      "key": "pinterest:8400917",
+      "company": "Pinterest",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-11T20:08:35.372Z"
+    },
+    {
+      "id": "8469738",
+      "title": "Staff Client Platform Engineer, Tech Foundations",
+      "location": "San Francisco, CA",
+      "team": null,
+      "url": "https://careers.airbnb.com/positions/8469738?gh_jid=8469738",
+      "postedAt": "2026-12-11T20:03:24.000Z",
+      "key": "airbnb:8469738",
+      "company": "Airbnb",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-11T20:08:35.372Z"
+    },
+    {
+      "id": "5b9d3824-12a3-4574-9d85-932b690ad43f",
+      "title": "Software Engineer, Workplace Systems",
+      "location": "Mountain View (+1 more)",
+      "team": "Workplace",
+      "url": "https://jobs.ashbyhq.com/openai/5b9d3824-12a3-4574-9d85-932b690ad43f",
+      "postedAt": "2026-12-11T20:03:19.185Z",
+      "key": "openai:5b9d3824-12a3-4574-9d85-932b690ad43f",
+      "company": "OpenAI",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-11T20:08:35.372Z"
+    },
     {
       "id": "8402973",
       "title": "Software Engineer, Identity and Access Management",
@@ -12355,22 +12407,6 @@
         "us"
       ],
       "firstSeen": "2026-12-04T23:50:21.332Z"
-    },
-    {
-      "id": "4761112005",
-      "title": "Senior Software Engineer, Digital Experiences",
-      "location": "Menlo Park, CA",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/billiontoone/jobs/4761112005",
-      "postedAt": "2026-12-04T23:35:42.000Z",
-      "key": "billiontoone:4761112005",
-      "company": "BillionToOne",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-04T23:40:19.856Z"
     },
     {
       "id": "8448613",
