@@ -1,9 +1,10 @@
 {
-  "generatedAt": "2026-12-11T23:00:32.180Z",
+  "generatedAt": "2026-12-11T23:10:20.345Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 2,
   "newKeys": [
-    "pronto:8982045002"
+    "pronto:8982047002",
+    "pronto:8980481002"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +13,7 @@
   "levelCounts": {
     "intern": 88,
     "new-grad": 5,
-    "experienced": 2144
+    "experienced": 2145
   },
   "companies": [
     {
@@ -353,10 +354,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": false,
+      "ok": true,
       "jobCount": 1,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Arini",
@@ -1319,10 +1320,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -3924,7 +3925,7 @@
     {
       "name": "Pronto",
       "ok": true,
-      "jobCount": 4,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -4728,10 +4729,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Spruce Systems",
@@ -5107,7 +5108,7 @@
     {
       "name": "Toast",
       "ok": true,
-      "jobCount": 11,
+      "jobCount": 10,
       "error": null,
       "stale": false
     },
@@ -5701,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8982047002",
+      "title": "Full Stack Engineer",
+      "location": "San Francisco, CA",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/pronto/jobs/8982047002",
+      "postedAt": "2026-12-11T23:07:20.000Z",
+      "key": "pronto:8982047002",
+      "company": "Pronto",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-11T23:10:20.345Z"
+    },
+    {
+      "id": "8980481002",
+      "title": "Senior Perception Engineer",
+      "location": "San Francisco, CA",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/pronto/jobs/8980481002",
+      "postedAt": "2026-12-11T23:06:01.000Z",
+      "key": "pronto:8980481002",
+      "company": "Pronto",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-11T23:10:20.345Z"
+    },
     {
       "id": "8982045002",
       "title": "Software Engineer - Networking",
@@ -34164,22 +34197,6 @@
         "us"
       ],
       "firstSeen": "2026-11-11T23:20:24.111Z"
-    },
-    {
-      "id": "8371715",
-      "title": "Staff Software Engineer, Application Infrastructure ",
-      "location": "Remote, US ",
-      "team": null,
-      "url": "https://careers.toasttab.com/jobs?gh_jid=8371715",
-      "postedAt": "2026-11-11T23:08:10.000Z",
-      "key": "toast:8371715",
-      "company": "Toast",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-11T23:10:22.119Z"
     },
     {
       "id": "R173462",
