@@ -1,11 +1,9 @@
 {
-  "generatedAt": "2026-12-11T17:50:22.865Z",
+  "generatedAt": "2026-12-11T18:00:29.251Z",
   "bootstrap": false,
-  "lastRunNewCount": 3,
+  "lastRunNewCount": 1,
   "newKeys": [
-    "genesis:2dbb456a-c9a3-4d3c-b08e-99033d5dc0fa",
-    "okta:8469071",
-    "okta:8469066"
+    "DocuSign:34357"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -14,7 +12,7 @@
   "levelCounts": {
     "intern": 89,
     "new-grad": 5,
-    "experienced": 2130
+    "experienced": 2131
   },
   "companies": [
     {
@@ -1321,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -1427,7 +1425,7 @@
     {
       "name": "DocuSign",
       "ok": true,
-      "jobCount": 10,
+      "jobCount": 11,
       "error": null,
       "stale": false
     },
@@ -5703,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "34357",
+      "title": "Software Engineer",
+      "location": "US-Seattle-3rd",
+      "team": "Engineering",
+      "url": "https://uscareers-docusign.icims.com/jobs/34357/login",
+      "postedAt": "2026-12-11T17:50:00.000Z",
+      "key": "DocuSign:34357",
+      "company": "DocuSign",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-11T18:00:29.251Z"
+    },
     {
       "id": "8469066",
       "title": "Security Software Architect, AI",
