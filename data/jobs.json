@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-11T19:00:38.348Z",
+  "generatedAt": "2026-12-11T19:10:19.813Z",
   "bootstrap": false,
   "lastRunNewCount": 5,
   "newKeys": [
-    "block:5505294008",
-    "brex:8983662002",
-    "brex:8983663002",
-    "brex:8983606002",
-    "Capital One:R1007057"
+    "block:5505322008",
+    "block:5509033008",
+    "block:5509010008",
+    "ello:9d704982-08da-46e4-b1a7-c7a3c9c0b435",
+    "spacex:8980089002"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -16,7 +16,7 @@
   "levelCounts": {
     "intern": 89,
     "new-grad": 5,
-    "experienced": 2141
+    "experienced": 2145
   },
   "companies": [
     {
@@ -617,7 +617,7 @@
     {
       "name": "Block",
       "ok": true,
-      "jobCount": 7,
+      "jobCount": 10,
       "error": null,
       "stale": false
     },
@@ -1323,10 +1323,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -1407,10 +1407,10 @@
     },
     {
       "name": "Despegar",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Discord",
@@ -1555,7 +1555,7 @@
     {
       "name": "Ello",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -3641,7 +3641,7 @@
     {
       "name": "Pendo",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -3775,7 +3775,7 @@
       "name": "Plaid",
       "ok": false,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -4698,7 +4698,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 261,
+      "jobCount": 262,
       "error": null,
       "stale": false
     },
@@ -5705,6 +5705,86 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8980089002",
+      "title": "Sr. Flight Reliability Engineer (System Safety & Reliability)",
+      "location": "Hawthorne, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8980089002?gh_jid=8980089002",
+      "postedAt": "2026-12-11T19:07:41.000Z",
+      "key": "spacex:8980089002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-11T19:10:19.813Z"
+    },
+    {
+      "id": "5509033008",
+      "title": "Software Engineer, Bank Rails",
+      "location": "Seattle, WA, United States of America",
+      "team": null,
+      "url": "http://block.xyz/careers/jobs/5509033008?gh_jid=5509033008",
+      "postedAt": "2026-12-11T19:07:30.000Z",
+      "key": "block:5509033008",
+      "company": "Block",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-11T19:10:19.813Z"
+    },
+    {
+      "id": "5505322008",
+      "title": "Software Engineer, Bank Rails",
+      "location": "Bay Area, CA, United States of America",
+      "team": null,
+      "url": "http://block.xyz/careers/jobs/5505322008?gh_jid=5505322008",
+      "postedAt": "2026-12-11T19:07:27.000Z",
+      "key": "block:5505322008",
+      "company": "Block",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-11T19:10:19.813Z"
+    },
+    {
+      "id": "9d704982-08da-46e4-b1a7-c7a3c9c0b435",
+      "title": "Platform Engineer",
+      "location": "San Francisco, CA",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/ello/9d704982-08da-46e4-b1a7-c7a3c9c0b435",
+      "postedAt": "2026-12-11T19:02:31.483Z",
+      "key": "ello:9d704982-08da-46e4-b1a7-c7a3c9c0b435",
+      "company": "Ello",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-11T19:10:19.813Z"
+    },
+    {
+      "id": "5509010008",
+      "title": "Software Engineer, Bank Rails",
+      "location": "Seattle, WA, United States of America",
+      "team": null,
+      "url": "http://block.xyz/careers/jobs/5509010008?gh_jid=5509010008",
+      "postedAt": "2026-12-11T19:01:26.000Z",
+      "key": "block:5509010008",
+      "company": "Block",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-11T19:10:19.813Z"
+    },
     {
       "id": "R1007057",
       "title": "Full Stack Engineer 4",
@@ -22322,22 +22402,6 @@
         "us"
       ],
       "firstSeen": "2026-11-24T17:00:31.046Z"
-    },
-    {
-      "id": "8960338002",
-      "title": "Staff Software Engineer",
-      "location": "Raleigh, North Carolina, United States",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/pendo/jobs/8960338002",
-      "postedAt": "2026-11-24T16:51:16.000Z",
-      "key": "pendo:8960338002",
-      "company": "Pendo",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-08T15:10:21.304Z"
     },
     {
       "id": "5294066007",
