@@ -1,8 +1,11 @@
 {
-  "generatedAt": "2026-12-11T23:40:21.439Z",
+  "generatedAt": "2026-12-11T23:50:20.228Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 2,
+  "newKeys": [
+    "handshake:900c3f02-ea0e-493c-b2c9-51d444003bc1",
+    "Procore:R0018624"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +13,7 @@
   "levelCounts": {
     "intern": 88,
     "new-grad": 6,
-    "experienced": 2146
+    "experienced": 2148
   },
   "companies": [
     {
@@ -2144,7 +2147,7 @@
     {
       "name": "Handshake",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -2656,7 +2659,7 @@
       "name": "Lago",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -2740,7 +2743,7 @@
       "name": "Lingo.dev",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -2915,7 +2918,7 @@
       "name": "Material Security",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -3887,7 +3890,7 @@
     {
       "name": "Procore",
       "ok": true,
-      "jobCount": 11,
+      "jobCount": 12,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "R0018624",
+      "title": "Senior Software Engineer",
+      "location": "US - Texas - Austin",
+      "team": null,
+      "url": "https://procore.wd12.myworkdayjobs.com/en-US/Procore_External_Careers/job/US---Texas---Austin/Senior-iOS-Engineer_R0018624",
+      "postedAt": "2026-12-11T23:50:22.944Z",
+      "key": "Procore:R0018624",
+      "company": "Procore",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-11T23:50:20.228Z"
+    },
+    {
+      "id": "900c3f02-ea0e-493c-b2c9-51d444003bc1",
+      "title": "Forward Deployed Engineer, LLM Safety",
+      "location": "San Francisco, CA",
+      "team": "HAI Engineering",
+      "url": "https://jobs.ashbyhq.com/handshake/900c3f02-ea0e-493c-b2c9-51d444003bc1",
+      "postedAt": "2026-12-11T23:47:35.565Z",
+      "key": "handshake:900c3f02-ea0e-493c-b2c9-51d444003bc1",
+      "company": "Handshake",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-11T23:50:20.228Z"
+    },
     {
       "id": "8743440002",
       "title": "New Graduate Engineer, Software (Starshield)",
