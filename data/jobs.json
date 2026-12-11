@@ -1,9 +1,13 @@
 {
-  "generatedAt": "2026-12-11T18:50:20.798Z",
+  "generatedAt": "2026-12-11T19:00:38.348Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 5,
   "newKeys": [
-    "gridware:ba70fc05-1fcc-4b95-9901-749c376eecbc"
+    "block:5505294008",
+    "brex:8983662002",
+    "brex:8983663002",
+    "brex:8983606002",
+    "Capital One:R1007057"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +16,7 @@
   "levelCounts": {
     "intern": 89,
     "new-grad": 5,
-    "experienced": 2136
+    "experienced": 2141
   },
   "companies": [
     {
@@ -613,7 +617,7 @@
     {
       "name": "Block",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -711,7 +715,7 @@
     {
       "name": "Brex",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -788,7 +792,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 138,
+      "jobCount": 139,
       "error": null,
       "stale": false
     },
@@ -1319,10 +1323,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -1403,10 +1407,10 @@
     },
     {
       "name": "Despegar",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Discord",
@@ -3771,7 +3775,7 @@
       "name": "Plaid",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -5701,6 +5705,86 @@
     }
   ],
   "jobs": [
+    {
+      "id": "R1007057",
+      "title": "Full Stack Engineer 4",
+      "location": "Richmond, VA",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4_R1007057",
+      "postedAt": "2026-12-11T19:00:41.605Z",
+      "key": "Capital One:R1007057",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-11T19:00:38.348Z"
+    },
+    {
+      "id": "5505294008",
+      "title": "Software Engineer, Bank Rails",
+      "location": "Bay Area, CA, United States of America",
+      "team": null,
+      "url": "http://block.xyz/careers/jobs/5505294008?gh_jid=5505294008",
+      "postedAt": "2026-12-11T18:58:27.000Z",
+      "key": "block:5505294008",
+      "company": "Block",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-11T19:00:38.348Z"
+    },
+    {
+      "id": "8983663002",
+      "title": "Senior Software Engineer, Cloud Infrastructure",
+      "location": "New York, New York, United States",
+      "team": null,
+      "url": "https://www.brex.com/careers/8983663002?gh_jid=8983663002",
+      "postedAt": "2026-12-11T18:55:08.000Z",
+      "key": "brex:8983663002",
+      "company": "Brex",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-11T19:00:38.348Z"
+    },
+    {
+      "id": "8983662002",
+      "title": "Senior Software Engineer, Cloud Infrastructure",
+      "location": "San Francisco, California, United States",
+      "team": null,
+      "url": "https://www.brex.com/careers/8983662002?gh_jid=8983662002",
+      "postedAt": "2026-12-11T18:55:06.000Z",
+      "key": "brex:8983662002",
+      "company": "Brex",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-11T19:00:38.348Z"
+    },
+    {
+      "id": "8983606002",
+      "title": "Senior Software Engineer, Cloud Infrastructure",
+      "location": "Seattle, Washington, United States",
+      "team": null,
+      "url": "https://www.brex.com/careers/8983606002?gh_jid=8983606002",
+      "postedAt": "2026-12-11T18:55:04.000Z",
+      "key": "brex:8983606002",
+      "company": "Brex",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-11T19:00:38.348Z"
+    },
     {
       "id": "ba70fc05-1fcc-4b95-9901-749c376eecbc",
       "title": "Machine Learning Platform Engineer",
