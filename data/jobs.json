@@ -1,10 +1,12 @@
 {
-  "generatedAt": "2026-12-11T16:20:20.328Z",
+  "generatedAt": "2026-12-11T16:30:32.677Z",
   "bootstrap": false,
-  "lastRunNewCount": 2,
+  "lastRunNewCount": 4,
   "newKeys": [
-    "1password:7cc29a43-a6ac-46f5-8cfd-c090f23b3289",
-    "Capital One:R1007088"
+    "Capital One:R1007092",
+    "Capital One:R1007071",
+    "newrelic:5499399008",
+    "robinhood:8220759"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -13,7 +15,7 @@
   "levelCounts": {
     "intern": 88,
     "new-grad": 5,
-    "experienced": 2120
+    "experienced": 2122
   },
   "companies": [
     {
@@ -354,10 +356,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -789,7 +791,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 137,
+      "jobCount": 138,
       "error": null,
       "stale": false
     },
@@ -1320,10 +1322,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -3323,7 +3325,7 @@
     {
       "name": "New Relic",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -5703,6 +5705,54 @@
   ],
   "jobs": [
     {
+      "id": "R1007071",
+      "title": "Distinguished AI Engineer | GenAI Platform Services",
+      "location": "Toronto, ON",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Distinguished-AI-Engineer---GenAI-Platform-Services_R1007071-1",
+      "postedAt": "2026-12-11T16:30:35.511Z",
+      "key": "Capital One:R1007071",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-11T16:30:32.677Z"
+    },
+    {
+      "id": "R1007092",
+      "title": "Staff AI Engineer | GenAI Platform Services",
+      "location": "Toronto, ON",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Staff-AI-Engineer---GenAI-Platform-Services_R1007092-1",
+      "postedAt": "2026-12-11T16:30:35.511Z",
+      "key": "Capital One:R1007092",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-11T16:30:32.677Z"
+    },
+    {
+      "id": "8220759",
+      "title": "Software Engineer, Detection and Response Platform",
+      "location": "Toronto, Canada",
+      "team": null,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8220759?t=gh_src=&gh_jid=8220759",
+      "postedAt": "2026-12-11T16:27:55.000Z",
+      "key": "robinhood:8220759",
+      "company": "Robinhood",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-11T16:30:32.677Z"
+    },
+    {
       "id": "R1007088",
       "title": "Senior Staff AI Engineer | GenAI Platform Services",
       "location": "Toronto, ON",
@@ -7987,22 +8037,6 @@
       "firstSeen": "2026-12-09T19:30:28.266Z"
     },
     {
-      "id": "8458185",
-      "title": "Software Engineer, AI Security",
-      "location": "Bellevue, WA; Menlo Park, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8458185?t=gh_src=&gh_jid=8458185",
-      "postedAt": "2026-12-09T19:27:52.000Z",
-      "key": "robinhood:8458185",
-      "company": "Robinhood",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-09T19:30:28.266Z"
-    },
-    {
       "id": "c33a5bc3-208f-4691-9c6d-8c672ea82fc8",
       "title": "Research Engineer/Research Scientist-Post Training, Consumer Agents",
       "location": "San Francisco",
@@ -8884,22 +8918,6 @@
       "firstSeen": "2026-12-09T00:20:18.318Z"
     },
     {
-      "id": "R1004571",
-      "title": "Full-stack Engineer 4",
-      "location": "McLean, VA",
-      "team": null,
-      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1004571-2",
-      "postedAt": "2026-12-09T00:10:33.023Z",
-      "key": "Capital One:R1004571",
-      "company": "Capital One",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-09T00:10:30.501Z"
-    },
-    {
       "id": "R1004251",
       "title": "Full-stack Engineer 4 (Python, Spark)",
       "location": "McLean, VA",
@@ -9443,6 +9461,22 @@
         "us"
       ],
       "firstSeen": "2026-12-08T20:40:20.376Z"
+    },
+    {
+      "id": "5499399008",
+      "title": "Principal Software Engineer - AI Platform",
+      "location": "Los Angeles, California, USA; Portland, Oregon, USA; Sacramento, California, USA; San Diego, California, USA; San Francisco, California, USA; Seattle, Washington, USA",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/newrelic/jobs/5499399008",
+      "postedAt": "2026-12-08T20:37:10.000Z",
+      "key": "newrelic:5499399008",
+      "company": "New Relic",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-11T16:30:32.677Z"
     },
     {
       "id": "8464704",
