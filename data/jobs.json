@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-11T20:10:19.841Z",
+  "generatedAt": "2026-12-11T20:20:21.482Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "sentilink:321c698b-dff4-414c-9c11-3ae6e8cdca56"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -786,7 +788,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 139,
+      "jobCount": 138,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4398,7 +4400,7 @@
     {
       "name": "SentiLink",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "321c698b-dff4-414c-9c11-3ae6e8cdca56",
+      "title": "Director of Infrastructure & SRE",
+      "location": "United States",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/sentilink/321c698b-dff4-414c-9c11-3ae6e8cdca56",
+      "postedAt": "2026-12-11T20:11:29.175Z",
+      "key": "sentilink:321c698b-dff4-414c-9c11-3ae6e8cdca56",
+      "company": "SentiLink",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-11T20:20:21.482Z"
+    },
     {
       "id": "8400917",
       "title": "Staff Software Engineer, Content Team",
@@ -14302,7 +14320,7 @@
     },
     {
       "id": "6a54037b-0a71-497c-b665-a9c35a806a19",
-      "title": "Technical Cirriculum Developer ",
+      "title": "Technical Curriculum Developer",
       "location": "San Francisco",
       "team": "Technical Success",
       "url": "https://jobs.ashbyhq.com/openai/6a54037b-0a71-497c-b665-a9c35a806a19",
@@ -29615,22 +29633,6 @@
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1004534-3",
       "postedAt": "2026-11-17T06:30:41.553Z",
       "key": "Capital One:R1004534",
-      "company": "Capital One",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-05T06:30:33.177Z"
-    },
-    {
-      "id": "R1005814",
-      "title": "Full-Stack Software Engineer 4 (Bank Technology)",
-      "location": "Richmond, VA",
-      "team": null,
-      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-Stack-Software-Engineer-4--Bank-Technology-_R1005814-1",
-      "postedAt": "2026-11-17T06:30:41.414Z",
-      "key": "Capital One:R1005814",
       "company": "Capital One",
       "level": "experienced",
       "term": null,
