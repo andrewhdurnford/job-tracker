@@ -1,9 +1,13 @@
 {
-  "generatedAt": "2026-12-11T18:20:28.311Z",
+  "generatedAt": "2026-12-11T18:30:27.641Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 5,
   "newKeys": [
-    "lyft:8982342002"
+    "boxinc:8477213",
+    "boxinc:8477215",
+    "northwoodspace:39d7a585-76f5-4c39-9a5a-b4e8002cdd43",
+    "northwoodspace:fb30ca50-20f9-4d2c-bb99-6687eaf519ed",
+    "northwoodspace:1d6dacd1-7378-47e8-9122-b8ba19679beb"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +16,7 @@
   "levelCounts": {
     "intern": 89,
     "new-grad": 5,
-    "experienced": 2132
+    "experienced": 2136
   },
   "companies": [
     {
@@ -676,7 +680,7 @@
     {
       "name": "Box",
       "ok": true,
-      "jobCount": 4,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -2224,7 +2228,7 @@
       "name": "Hilbert",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -2658,7 +2662,7 @@
       "name": "Lago",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -2742,7 +2746,7 @@
       "name": "Lingo.dev",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -2917,7 +2921,7 @@
       "name": "Material Security",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -3357,7 +3361,7 @@
     {
       "name": "Northwood Space",
       "ok": true,
-      "jobCount": 9,
+      "jobCount": 12,
       "error": null,
       "stale": false
     },
@@ -3979,10 +3983,10 @@
     },
     {
       "name": "Pyka",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Pylon",
@@ -5184,7 +5188,7 @@
     {
       "name": "Trigger.dev",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 0,
       "error": null,
       "stale": false
     },
@@ -5701,6 +5705,86 @@
     }
   ],
   "jobs": [
+    {
+      "id": "1d6dacd1-7378-47e8-9122-b8ba19679beb",
+      "title": "Network Engineer (Platform)",
+      "location": "Torrance, CA",
+      "team": "Infrastructure",
+      "url": "https://jobs.ashbyhq.com/northwoodspace/1d6dacd1-7378-47e8-9122-b8ba19679beb",
+      "postedAt": "2026-12-11T18:27:22.692Z",
+      "key": "northwoodspace:1d6dacd1-7378-47e8-9122-b8ba19679beb",
+      "company": "Northwood Space",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-11T18:30:27.641Z"
+    },
+    {
+      "id": "fb30ca50-20f9-4d2c-bb99-6687eaf519ed",
+      "title": "Infrastructure Engineer, Edge/Onprem (Platform)",
+      "location": "Washington D.C.",
+      "team": "Infrastructure",
+      "url": "https://jobs.ashbyhq.com/northwoodspace/fb30ca50-20f9-4d2c-bb99-6687eaf519ed",
+      "postedAt": "2026-12-11T18:23:25.946Z",
+      "key": "northwoodspace:fb30ca50-20f9-4d2c-bb99-6687eaf519ed",
+      "company": "Northwood Space",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-11T18:30:27.641Z"
+    },
+    {
+      "id": "39d7a585-76f5-4c39-9a5a-b4e8002cdd43",
+      "title": "Infrastructure Engineer, Cloud (Platform)",
+      "location": "Torrance, CA (+1 more)",
+      "team": "Infrastructure",
+      "url": "https://jobs.ashbyhq.com/northwoodspace/39d7a585-76f5-4c39-9a5a-b4e8002cdd43",
+      "postedAt": "2026-12-11T18:21:52.083Z",
+      "key": "northwoodspace:39d7a585-76f5-4c39-9a5a-b4e8002cdd43",
+      "company": "Northwood Space",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-11T18:30:27.641Z"
+    },
+    {
+      "id": "8477215",
+      "title": "Software Engineer III, Platform as a Service (Kubernetes)",
+      "location": "Redwood City, CA, United States",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/boxinc/jobs/8477215",
+      "postedAt": "2026-12-11T18:21:01.000Z",
+      "key": "boxinc:8477215",
+      "company": "Box",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-11T18:30:27.641Z"
+    },
+    {
+      "id": "8477213",
+      "title": "Software Engineer III, Cloud-Native Platform (Kubernetes)",
+      "location": "Redwood City, CA, United States",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/boxinc/jobs/8477213",
+      "postedAt": "2026-12-11T18:20:33.000Z",
+      "key": "boxinc:8477213",
+      "company": "Box",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-11T18:30:27.641Z"
+    },
     {
       "id": "8982342002",
       "title": "Senior Software Engineer, iOS",
@@ -34000,22 +34084,6 @@
         "us"
       ],
       "firstSeen": "2026-11-11T18:50:20.380Z"
-    },
-    {
-      "id": "6f0f1783-fb08-4ec6-97d1-3f2c26005faf",
-      "title": "Senior Backend Engineer (Europe) ",
-      "location": "Remote or Hybrid UK",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/triggerdev/6f0f1783-fb08-4ec6-97d1-3f2c26005faf",
-      "postedAt": "2026-11-11T18:22:02.366Z",
-      "key": "triggerdev:6f0f1783-fb08-4ec6-97d1-3f2c26005faf",
-      "company": "Trigger.dev",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "remote"
-      ],
-      "firstSeen": "2026-11-11T18:30:24.325Z"
     },
     {
       "id": "R30853",
