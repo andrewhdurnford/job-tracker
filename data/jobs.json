@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-11T09:00:35.311Z",
+  "generatedAt": "2026-12-11T09:10:21.335Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "fivetran:8221933003"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 88,
     "new-grad": 5,
-    "experienced": 2136
+    "experienced": 2137
   },
   "companies": [
     {
@@ -351,10 +353,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": false,
+      "ok": true,
       "jobCount": 1,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Arini",
@@ -1317,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -1787,7 +1789,7 @@
     {
       "name": "Fivetran",
       "ok": true,
-      "jobCount": 7,
+      "jobCount": 8,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8221933003",
+      "title": "Sr. Analytics Engineer - R&D",
+      "location": "PHL - Remote",
+      "team": null,
+      "url": "https://www.fivetran.com/careers/job?gh_jid=8221933003",
+      "postedAt": "2026-12-11T09:03:43.000Z",
+      "key": "fivetran:8221933003",
+      "company": "Fivetran",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "remote"
+      ],
+      "firstSeen": "2026-12-11T09:10:21.335Z"
+    },
     {
       "id": "8473973",
       "title": "Principal Engineer, Data Platform",
