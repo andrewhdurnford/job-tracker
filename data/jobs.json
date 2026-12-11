@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-11T17:40:20.067Z",
+  "generatedAt": "2026-12-11T17:50:22.865Z",
   "bootstrap": false,
   "lastRunNewCount": 3,
   "newKeys": [
-    "handshake:593e9ac8-e9c9-4f95-9c34-fa674fcfbbad",
-    "lucidmotors:5267963007",
-    "temporal:351a4688-4edf-4156-ac3f-53eb61cb1148"
+    "genesis:2dbb456a-c9a3-4d3c-b08e-99033d5dc0fa",
+    "okta:8469071",
+    "okta:8469066"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -1321,10 +1321,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -1476,7 +1476,7 @@
     {
       "name": "Dropbox",
       "ok": true,
-      "jobCount": 19,
+      "jobCount": 17,
       "error": null,
       "stale": false
     },
@@ -1938,7 +1938,7 @@
     {
       "name": "Genesis Molecular AI",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -3471,7 +3471,7 @@
     {
       "name": "Okta",
       "ok": true,
-      "jobCount": 43,
+      "jobCount": 45,
       "error": null,
       "stale": false
     },
@@ -4640,7 +4640,7 @@
     {
       "name": "Snowflake",
       "ok": true,
-      "jobCount": 29,
+      "jobCount": 28,
       "error": null,
       "stale": false
     },
@@ -5703,6 +5703,54 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8469066",
+      "title": "Security Software Architect, AI",
+      "location": "San Francisco, CA, United States",
+      "team": null,
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8469066",
+      "postedAt": "2026-12-11T17:46:04.000Z",
+      "key": "okta:8469066",
+      "company": "Okta",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-11T17:50:22.865Z"
+    },
+    {
+      "id": "8469071",
+      "title": "Principal Security Software Engineer, AI",
+      "location": "San Francisco, CA, United States",
+      "team": null,
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8469071",
+      "postedAt": "2026-12-11T17:45:05.000Z",
+      "key": "okta:8469071",
+      "company": "Okta",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-11T17:50:22.865Z"
+    },
+    {
+      "id": "2dbb456a-c9a3-4d3c-b08e-99033d5dc0fa",
+      "title": "Design Program Lead, Hardware & Software",
+      "location": "San Carlos, CA",
+      "team": "Product Design",
+      "url": "https://jobs.ashbyhq.com/genesis/2dbb456a-c9a3-4d3c-b08e-99033d5dc0fa",
+      "postedAt": "2026-12-11T17:41:04.816Z",
+      "key": "genesis:2dbb456a-c9a3-4d3c-b08e-99033d5dc0fa",
+      "company": "Genesis Molecular AI",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-11T17:50:22.865Z"
+    },
     {
       "id": "5267963007",
       "title": "Manager, Powertrain Automation Engineering ",
@@ -7809,7 +7857,7 @@
       "title": "Software Engineer II, Authn B2C Login - Social Connections (Auth0)",
       "location": "Toronto, ON, Canada",
       "team": null,
-      "url": "https://www.okta.com/company/careers/job-listing/8458119?gh_jid=8458119",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8458119",
       "postedAt": "2026-12-09T22:14:23.000Z",
       "key": "okta:8458119",
       "company": "Okta",
@@ -8069,38 +8117,6 @@
       "url": "https://jobs.dropbox.com/listing/8469714?gh_jid=8469714",
       "postedAt": "2026-12-09T19:48:03.000Z",
       "key": "dropbox:8469714",
-      "company": "Dropbox",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-09T19:50:21.487Z"
-    },
-    {
-      "id": "8469726",
-      "title": "Staff Infrastructure Software Engineer, Tigris Agent Cloud",
-      "location": "Remote - Canada: Select locations",
-      "team": null,
-      "url": "https://jobs.dropbox.com/listing/8469726?gh_jid=8469726",
-      "postedAt": "2026-12-09T19:47:42.000Z",
-      "key": "dropbox:8469726",
-      "company": "Dropbox",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "canada"
-      ],
-      "firstSeen": "2026-12-09T19:50:21.487Z"
-    },
-    {
-      "id": "8469722",
-      "title": "Staff Infrastructure Software Engineer, Tigris Agent Cloud",
-      "location": "Remote - US: All locations",
-      "team": null,
-      "url": "https://jobs.dropbox.com/listing/8469722?gh_jid=8469722",
-      "postedAt": "2026-12-09T19:47:40.000Z",
-      "key": "dropbox:8469722",
       "company": "Dropbox",
       "level": "experienced",
       "term": null,
@@ -12188,7 +12204,7 @@
       "title": "Software Engineer II, Streaming Foundations",
       "location": "Toronto, ON, Canada",
       "team": null,
-      "url": "https://www.okta.com/company/careers/job-listing/8447941?gh_jid=8447941",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8447941",
       "postedAt": "2026-12-04T21:31:28.000Z",
       "key": "okta:8447941",
       "company": "Okta",
@@ -22102,7 +22118,7 @@
       "title": "Staff Observability Infrastructure Engineer",
       "location": "San Francisco, CA, United States",
       "team": null,
-      "url": "https://www.okta.com/company/careers/job-listing/8359929?gh_jid=8359929",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359929",
       "postedAt": "2026-11-24T16:44:19.000Z",
       "key": "okta:8359929",
       "company": "Okta",
@@ -24648,7 +24664,7 @@
       "title": "Senior Software Engineer",
       "location": "Toronto, ON, Canada",
       "team": null,
-      "url": "https://www.okta.com/company/careers/job-listing/8404551?gh_jid=8404551",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8404551",
       "postedAt": "2026-11-20T20:27:04.000Z",
       "key": "okta:8404551",
       "company": "Okta",
@@ -25649,7 +25665,7 @@
       "title": "Staff Site Reliability Engineer",
       "location": "Toronto, ON, Canada",
       "team": null,
-      "url": "https://www.okta.com/company/careers/job-listing/8403862?gh_jid=8403862",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8403862",
       "postedAt": "2026-11-20T02:51:36.000Z",
       "key": "okta:8403862",
       "company": "Okta",
@@ -26879,7 +26895,7 @@
       "title": "Staff Site Reliability Engineer - IDaaS",
       "location": "Toronto, ON, Canada",
       "team": null,
-      "url": "https://www.okta.com/company/careers/job-listing/8071442?gh_jid=8071442",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8071442",
       "postedAt": "2026-11-19T01:49:35.000Z",
       "key": "okta:8071442",
       "company": "Okta",
@@ -27700,22 +27716,6 @@
       "firstSeen": "2026-11-18T17:40:21.882Z"
     },
     {
-      "id": "196f1cca-6ee6-4023-b2e7-9f8ba18d1dae",
-      "title": "Software Engineer - Customer Experience Engineering",
-      "location": "US-CA-Menlo Park",
-      "team": "Global Support",
-      "url": "https://jobs.ashbyhq.com/snowflake/196f1cca-6ee6-4023-b2e7-9f8ba18d1dae",
-      "postedAt": "2026-11-18T17:27:08.482Z",
-      "key": "snowflake:196f1cca-6ee6-4023-b2e7-9f8ba18d1dae",
-      "company": "Snowflake",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-18T17:29:50.684Z"
-    },
-    {
       "id": "8301234",
       "title": "Principal Data Scientist, Creator",
       "location": "San Mateo, CA, United States",
@@ -28009,7 +28009,7 @@
       "title": "Staff Software Engineer",
       "location": "Washington D.C.",
       "team": null,
-      "url": "https://www.okta.com/company/careers/job-listing/8385710?gh_jid=8385710",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8385710",
       "postedAt": "2026-11-18T00:30:54.000Z",
       "key": "okta:8385710",
       "company": "Okta",
@@ -28841,7 +28841,7 @@
       "title": "Staff Site Reliability Engineer",
       "location": "Bellevue, WA, United States",
       "team": null,
-      "url": "https://www.okta.com/company/careers/job-listing/8385706?gh_jid=8385706",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8385706",
       "postedAt": "2026-11-17T18:12:25.000Z",
       "key": "okta:8385706",
       "company": "Okta",
@@ -29425,7 +29425,7 @@
       "title": "Senior Software Engineer ",
       "location": "Toronto, ON, Canada",
       "team": null,
-      "url": "https://www.okta.com/company/careers/job-listing/8384032?gh_jid=8384032",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8384032",
       "postedAt": "2026-11-17T01:44:30.000Z",
       "key": "okta:8384032",
       "company": "Okta",
