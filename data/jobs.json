@@ -1,8 +1,11 @@
 {
-  "generatedAt": "2026-12-11T15:20:24.639Z",
+  "generatedAt": "2026-12-11T15:30:25.724Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 2,
+  "newKeys": [
+    "Capital One:R1007455",
+    "Capital One:R1007373"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +13,7 @@
   "levelCounts": {
     "intern": 88,
     "new-grad": 5,
-    "experienced": 2116
+    "experienced": 2118
   },
   "companies": [
     {
@@ -786,7 +789,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 133,
+      "jobCount": 135,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1320,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -5699,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "R1007373",
+      "title": "Full-stack Engineer 4 (Java, Golang, AWS) (Enterprise Platforms Technology)",
+      "location": "Plano, TX",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-stack-Engineer-4--Java--Golang--AWS---Enterprise-Platforms-Technology-_R1007373-1",
+      "postedAt": "2026-12-11T15:30:28.597Z",
+      "key": "Capital One:R1007373",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-11T15:30:25.724Z"
+    },
+    {
+      "id": "R1007455",
+      "title": "Full-stack Engineer 4 (TypeScript, Node.js)",
+      "location": "Richmond, VA",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-stack-Engineer-4--TypeScript--Nodejs-_R1007455-1",
+      "postedAt": "2026-12-11T15:30:28.597Z",
+      "key": "Capital One:R1007455",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-11T15:30:25.724Z"
+    },
     {
       "id": "8abdbcd8-8602-4154-96ad-6f525aa2e05e",
       "title": "Forward Deployed Engineer - US & Canada",
