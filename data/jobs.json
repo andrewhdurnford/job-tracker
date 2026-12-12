@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T21:30:24.304Z",
+  "generatedAt": "2026-12-12T21:40:21.509Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 88,
     "new-grad": 6,
-    "experienced": 2078
+    "experienced": 2076
   },
   "companies": [
     {
@@ -351,10 +351,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -4237,7 +4237,7 @@
     {
       "name": "Roblox",
       "ok": true,
-      "jobCount": 37,
+      "jobCount": 36,
       "error": null,
       "stale": false
     },
@@ -4726,10 +4726,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Spruce Systems",
@@ -5686,7 +5686,7 @@
     {
       "name": "Zscaler",
       "ok": true,
-      "jobCount": 19,
+      "jobCount": 18,
       "error": null,
       "stale": false
     },
@@ -32987,38 +32987,6 @@
       "postedAt": "2026-11-12T21:40:22.771Z",
       "key": "Visa:REF090128W",
       "company": "Visa",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-12T21:40:18.840Z"
-    },
-    {
-      "id": "5271584007",
-      "title": "Sr. Staff Software Development Engineer",
-      "location": "Santa Clara, California, USA",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5271584007",
-      "postedAt": "2026-11-12T21:36:09.000Z",
-      "key": "zscaler:5271584007",
-      "company": "Zscaler",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-12T21:40:18.840Z"
-    },
-    {
-      "id": "8283709",
-      "title": "Senior Software Engineer, Reliability",
-      "location": "San Mateo, CA, United States",
-      "team": null,
-      "url": "https://careers.roblox.com/jobs/8283709?gh_jid=8283709",
-      "postedAt": "2026-11-12T21:35:54.000Z",
-      "key": "roblox:8283709",
-      "company": "Roblox",
       "level": "experienced",
       "term": null,
       "regions": [
