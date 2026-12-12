@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T22:20:19.404Z",
+  "generatedAt": "2026-12-12T22:30:24.362Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 88,
     "new-grad": 6,
-    "experienced": 2068
+    "experienced": 2065
   },
   "companies": [
     {
@@ -1290,7 +1290,7 @@
     {
       "name": "Databricks",
       "ok": true,
-      "jobCount": 7,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -5034,10 +5034,10 @@
     },
     {
       "name": "Tempus AI",
-      "ok": true,
+      "ok": false,
       "jobCount": 2,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Tennr",
@@ -5665,7 +5665,7 @@
     {
       "name": "Zip",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -32795,54 +32795,6 @@
       "postedAt": "2026-11-12T22:30:26.758Z",
       "key": "CrowdStrike:R30029",
       "company": "CrowdStrike",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-12T22:30:23.357Z"
-    },
-    {
-      "id": "e7bcd788-ca5f-4e90-9728-0de7b57026a1",
-      "title": "Software Engineer, Backend (All Levels)",
-      "location": "San Francisco",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/zip/e7bcd788-ca5f-4e90-9728-0de7b57026a1",
-      "postedAt": "2026-11-12T22:29:45.118Z",
-      "key": "zip:e7bcd788-ca5f-4e90-9728-0de7b57026a1",
-      "company": "Zip",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-12T22:30:23.357Z"
-    },
-    {
-      "id": "8d847693-b891-4976-b0f6-27143dd11205",
-      "title": "Software Engineer, Core Infrastructure (Mid-Senior level) ",
-      "location": "Toronto",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/zip/8d847693-b891-4976-b0f6-27143dd11205",
-      "postedAt": "2026-11-12T22:28:03.026Z",
-      "key": "zip:8d847693-b891-4976-b0f6-27143dd11205",
-      "company": "Zip",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "canada"
-      ],
-      "firstSeen": "2026-11-12T22:30:23.357Z"
-    },
-    {
-      "id": "8940488002",
-      "title": "Engineering Manager - Notebook Dataplane",
-      "location": "Mountain View, California",
-      "team": null,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8940488002",
-      "postedAt": "2026-11-12T22:21:58.000Z",
-      "key": "databricks:8940488002",
-      "company": "Databricks",
       "level": "experienced",
       "term": null,
       "regions": [
