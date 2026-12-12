@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-12T15:30:26.960Z",
+  "generatedAt": "2026-12-12T15:40:22.879Z",
   "bootstrap": false,
   "lastRunNewCount": 1,
   "newKeys": [
-    "twilio:8476922"
+    "twilio:8476926"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +12,7 @@
   "levelCounts": {
     "intern": 88,
     "new-grad": 6,
-    "experienced": 2119
+    "experienced": 2120
   },
   "companies": [
     {
@@ -353,10 +353,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -2742,7 +2742,7 @@
       "name": "Lingo.dev",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -2917,7 +2917,7 @@
       "name": "Material Security",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -5226,7 +5226,7 @@
     {
       "name": "Twilio",
       "ok": true,
-      "jobCount": 16,
+      "jobCount": 17,
       "error": null,
       "stale": false
     },
@@ -5701,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8476926",
+      "title": "Machine Learning Engineer L3",
+      "location": "Remote - US",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8476926",
+      "postedAt": "2026-12-12T15:38:35.000Z",
+      "key": "twilio:8476926",
+      "company": "Twilio",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-12T15:40:22.879Z"
+    },
     {
       "id": "8476922",
       "title": "Machine Learning Engineer L2",
