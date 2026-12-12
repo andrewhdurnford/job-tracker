@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T07:00:33.769Z",
+  "generatedAt": "2026-12-12T07:10:27.764Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -1242,7 +1242,7 @@
       "name": "CrowdStrike",
       "ok": false,
       "jobCount": 46,
-      "error": "HTTP 429 Too Many Requests",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -3426,7 +3426,7 @@
       "name": "Nvidia",
       "ok": false,
       "jobCount": 338,
-      "error": "HTTP 429 Too Many Requests",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -4133,7 +4133,7 @@
       "name": "Remitly",
       "ok": false,
       "jobCount": 22,
-      "error": "HTTP 429 Too Many Requests",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -4257,10 +4257,10 @@
     },
     {
       "name": "Rollstack",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 404 Not Found",
+      "stale": true
     },
     {
       "name": "Roofr",
@@ -4434,7 +4434,7 @@
       "name": "ServiceTitan",
       "ok": false,
       "jobCount": 1,
-      "error": "HTTP 429 Too Many Requests",
+      "error": "HTTP 500 Internal Server Error",
       "stale": true
     },
     {
@@ -5036,7 +5036,7 @@
       "name": "Tempus AI",
       "ok": false,
       "jobCount": 3,
-      "error": "HTTP 429 Too Many Requests",
+      "error": "HTTP 500 Internal Server Error",
       "stale": true
     },
     {
@@ -5400,7 +5400,7 @@
       "name": "Visa",
       "ok": false,
       "jobCount": 20,
-      "error": "HTTP 429 Too Many Requests",
+      "error": "response was not valid JSON",
       "stale": true
     },
     {
@@ -5680,7 +5680,7 @@
       "name": "Zoom",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -5694,7 +5694,7 @@
       "name": "Zuma",
       "ok": false,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
+      "error": "HTTP 404 Not Found",
       "stale": true
     }
   ],
