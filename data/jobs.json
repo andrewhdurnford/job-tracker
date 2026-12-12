@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-12T01:30:25.564Z",
+  "generatedAt": "2026-12-12T01:40:23.097Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "Remitly:R_106553"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 88,
     "new-grad": 6,
-    "experienced": 2142
+    "experienced": 2139
   },
   "companies": [
     {
@@ -591,7 +593,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -780,7 +782,7 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -857,7 +859,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -934,7 +936,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1277,7 +1279,7 @@
       "name": "Cursor",
       "ok": false,
       "jobCount": 7,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1626,7 +1628,7 @@
     {
       "name": "Etched",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 5,
       "error": null,
       "stale": false
     },
@@ -4131,10 +4133,10 @@
     },
     {
       "name": "Remitly",
-      "ok": false,
-      "jobCount": 24,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "ok": true,
+      "jobCount": 22,
+      "error": null,
+      "stale": false
     },
     {
       "name": "Remora",
@@ -4726,10 +4728,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "R_106553",
+      "title": "Director of Engineering, Money Platform",
+      "location": "Seattle, Washington United States",
+      "team": null,
+      "url": "https://remitly.wd5.myworkdayjobs.com/en-US/Remitly_Careers/job/Seattle-Washington-United-States/Director-of-Engineering--Money-Platform_R_106553-1",
+      "postedAt": "2026-12-12T01:40:26.488Z",
+      "key": "Remitly:R_106553",
+      "company": "Remitly",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-12T01:40:23.097Z"
+    },
     {
       "id": "18d456d1-587a-4cb2-8faa-5f43af7f700a",
       "title": "Full Stack Engineer",
@@ -15675,22 +15693,6 @@
       "firstSeen": "2026-12-02T14:30:25.714Z"
     },
     {
-      "id": "R_106657",
-      "title": "Senior Software Development Engineer- Trust Intelligence",
-      "location": "Seattle, Washington United States",
-      "team": null,
-      "url": "https://remitly.wd5.myworkdayjobs.com/en-US/Remitly_Careers/job/Seattle-Washington-United-States/Senior-Software-Development-Engineer--Trust-Intelligence_R_106657",
-      "postedAt": "2026-12-02T13:50:21.694Z",
-      "key": "Remitly:R_106657",
-      "company": "Remitly",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-05T13:50:17.666Z"
-    },
-    {
       "id": "R_107118",
       "title": "Senior Software Development Engineer, Customer Success Engineering",
       "location": "Burnaby, British Columbia, Canada",
@@ -20839,22 +20841,6 @@
         "us"
       ],
       "firstSeen": "2026-12-05T06:30:33.177Z"
-    },
-    {
-      "id": "R_106424",
-      "title": "Staff Software Engineer, Regional Experience",
-      "location": "Seattle, Washington United States",
-      "team": null,
-      "url": "https://remitly.wd5.myworkdayjobs.com/en-US/Remitly_Careers/job/Seattle-Washington-United-States/Staff-Software-Engineer_R_106424",
-      "postedAt": "2026-11-26T02:25:19.760Z",
-      "key": "Remitly:R_106424",
-      "company": "Remitly",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-28T02:25:15.445Z"
     },
     {
       "id": "R_107050",
@@ -30053,22 +30039,6 @@
       "firstSeen": "2026-11-17T03:00:29.116Z"
     },
     {
-      "id": "R_106522",
-      "title": "Senior Fullstack Software Development Engineer, USA Regional  Experience",
-      "location": "Seattle, Washington United States",
-      "team": null,
-      "url": "https://remitly.wd5.myworkdayjobs.com/en-US/Remitly_Careers/job/Seattle-Washington-United-States/Senior-Fullstack-Software-Development-Engineer--USA-Regional--Experience_R_106522",
-      "postedAt": "2026-11-17T02:38:17.621Z",
-      "key": "Remitly:R_106522",
-      "company": "Remitly",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-20T02:38:13.571Z"
-    },
-    {
       "id": "8945889002",
       "title": "Sr. Manager, IT Systems Engineering",
       "location": "Memphis, TN",
@@ -34146,22 +34116,6 @@
         "us"
       ],
       "firstSeen": "2026-11-12T02:10:18.486Z"
-    },
-    {
-      "id": "b4ad6323-3d69-4881-a2db-e3967afbae65",
-      "title": "Infrastructure Engineer - Labs",
-      "location": "San Jose",
-      "team": "Software",
-      "url": "https://jobs.ashbyhq.com/Etched/b4ad6323-3d69-4881-a2db-e3967afbae65",
-      "postedAt": "2026-11-12T01:35:15.219Z",
-      "key": "etched:b4ad6323-3d69-4881-a2db-e3967afbae65",
-      "company": "Etched",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-12T02:00:28.309Z"
     },
     {
       "id": "R173462",
