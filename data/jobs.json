@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T21:00:30.144Z",
+  "generatedAt": "2026-12-13T21:10:21.934Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 88,
     "new-grad": 6,
-    "experienced": 2022
+    "experienced": 2020
   },
   "companies": [
     {
@@ -351,10 +351,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -1010,7 +1010,7 @@
     {
       "name": "Cloudflare",
       "ok": true,
-      "jobCount": 22,
+      "jobCount": 21,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -3509,7 +3509,7 @@
     {
       "name": "OpenAI",
       "ok": true,
-      "jobCount": 58,
+      "jobCount": 57,
       "error": null,
       "stale": false
     },
@@ -31854,38 +31854,6 @@
         "canada"
       ],
       "firstSeen": "2026-11-13T21:30:26.354Z"
-    },
-    {
-      "id": "cc1ea124-47ad-4b81-9e4e-0c69e525b62a",
-      "title": "Full Stack Software Engineer, Consumer Health",
-      "location": "San Francisco",
-      "team": "Applied AI Infrastructure",
-      "url": "https://jobs.ashbyhq.com/openai/cc1ea124-47ad-4b81-9e4e-0c69e525b62a",
-      "postedAt": "2026-11-13T21:10:12.048Z",
-      "key": "openai:cc1ea124-47ad-4b81-9e4e-0c69e525b62a",
-      "company": "OpenAI",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-13T21:20:19.513Z"
-    },
-    {
-      "id": "8381749",
-      "title": "Principal, Developer Platform Positioning",
-      "location": "Austin, TX (+2 more)",
-      "team": "Developer Relations",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8381749?gh_jid=8381749",
-      "postedAt": "2026-11-13T21:04:04.000Z",
-      "key": "cloudflare:8381749",
-      "company": "Cloudflare",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-13T21:10:19.810Z"
     },
     {
       "id": "R1005335",
