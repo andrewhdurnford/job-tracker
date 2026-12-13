@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-13T20:40:20.384Z",
+  "generatedAt": "2026-12-13T20:50:21.549Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "Procore:R0019227"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 88,
     "new-grad": 6,
-    "experienced": 2026
+    "experienced": 2027
   },
   "companies": [
     {
@@ -1317,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -3887,7 +3889,7 @@
     {
       "name": "Procore",
       "ok": true,
-      "jobCount": 12,
+      "jobCount": 13,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "R0019227",
+      "title": "Software Engineering Manager",
+      "location": "US - Texas - Austin",
+      "team": null,
+      "url": "https://procore.wd12.myworkdayjobs.com/en-US/Procore_External_Careers/job/US---Texas---Austin/Software-Engineering-Manager_R0019227",
+      "postedAt": "2026-12-13T20:50:23.965Z",
+      "key": "Procore:R0019227",
+      "company": "Procore",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-13T20:50:21.549Z"
+    },
     {
       "id": "63abf041-c7ba-4bd6-840c-1a4ac7925dee",
       "title": "Member of Technical Staff (Application Security Engineer)",
