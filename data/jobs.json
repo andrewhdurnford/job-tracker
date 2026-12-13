@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T17:10:19.205Z",
+  "generatedAt": "2026-12-13T17:20:19.882Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 88,
     "new-grad": 6,
-    "experienced": 2043
+    "experienced": 2042
   },
   "companies": [
     {
@@ -351,10 +351,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -1052,7 +1052,7 @@
     {
       "name": "Coinbase",
       "ok": true,
-      "jobCount": 19,
+      "jobCount": 18,
       "error": null,
       "stale": false
     },
@@ -4432,10 +4432,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": false,
+      "ok": true,
       "jobCount": 1,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Sesame",
@@ -32303,22 +32303,6 @@
         "us"
       ],
       "firstSeen": "2026-11-13T17:30:26.387Z"
-    },
-    {
-      "id": "8368472",
-      "title": "Staff Software Engineer, TRUST Network ",
-      "location": "Remote - USA",
-      "team": null,
-      "url": "https://www.coinbase.com/careers/positions/8368472?gh_jid=8368472",
-      "postedAt": "2026-11-13T17:16:25.000Z",
-      "key": "coinbase:8368472",
-      "company": "Coinbase",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-13T17:20:20.607Z"
     },
     {
       "id": "R30597",
