@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T18:50:26.823Z",
+  "generatedAt": "2026-12-13T19:00:40.397Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 88,
     "new-grad": 6,
-    "experienced": 2036
+    "experienced": 2033
   },
   "companies": [
     {
@@ -303,7 +303,7 @@
     {
       "name": "Anthropic",
       "ok": true,
-      "jobCount": 23,
+      "jobCount": 22,
       "error": null,
       "stale": false
     },
@@ -926,7 +926,7 @@
     {
       "name": "Chime",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 5,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -1549,7 +1549,7 @@
     {
       "name": "Ello",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -32110,54 +32110,6 @@
         "us"
       ],
       "firstSeen": "2026-11-13T19:10:19.959Z"
-    },
-    {
-      "id": "784b20d0-8689-4b61-9267-9254846d3961",
-      "title": "Product Engineer (Learning)",
-      "location": "San Francisco, CA",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/ello/784b20d0-8689-4b61-9267-9254846d3961",
-      "postedAt": "2026-11-13T18:54:49.263Z",
-      "key": "ello:784b20d0-8689-4b61-9267-9254846d3961",
-      "company": "Ello",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-13T19:00:34.093Z"
-    },
-    {
-      "id": "8765680002",
-      "title": "Director, Machine Learning Engineering",
-      "location": "San Francisco, CA, USA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/chime/jobs/8765680002?gh_jid=8765680002",
-      "postedAt": "2026-11-13T18:53:21.000Z",
-      "key": "chime:8765680002",
-      "company": "Chime",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-13T19:00:34.093Z"
-    },
-    {
-      "id": "5477652008",
-      "title": "Staff+ Software Engineer, Consumer",
-      "location": "New York City, NY; San Francisco, CA; Seattle, WA",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5477652008",
-      "postedAt": "2026-11-13T18:51:11.000Z",
-      "key": "anthropic:5477652008",
-      "company": "Anthropic",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-13T19:00:34.093Z"
     },
     {
       "id": "R0019089",
