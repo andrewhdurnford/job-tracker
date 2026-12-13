@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-13T19:40:20.597Z",
+  "generatedAt": "2026-12-13T19:50:19.876Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "perplexity:63abf041-c7ba-4bd6-840c-1a4ac7925dee"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 88,
     "new-grad": 6,
-    "experienced": 2031
+    "experienced": 2032
   },
   "companies": [
     {
@@ -1317,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -2656,7 +2658,7 @@
       "name": "Lago",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -3670,7 +3672,7 @@
     {
       "name": "Perplexity",
       "ok": true,
-      "jobCount": 7,
+      "jobCount": 8,
       "error": null,
       "stale": false
     },
@@ -4131,10 +4133,10 @@
     },
     {
       "name": "Remitly",
-      "ok": false,
+      "ok": true,
       "jobCount": 22,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Remora",
@@ -5636,10 +5638,10 @@
     },
     {
       "name": "Zendesk",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Zerocater",
@@ -5678,10 +5680,10 @@
     },
     {
       "name": "Zoom",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Zscaler",
@@ -5699,6 +5701,23 @@
     }
   ],
   "jobs": [
+    {
+      "id": "63abf041-c7ba-4bd6-840c-1a4ac7925dee",
+      "title": "Member of Technical Staff (Application Security Engineer)",
+      "location": "San Francisco (+5 more)",
+      "team": "Security",
+      "url": "https://jobs.ashbyhq.com/Perplexity/63abf041-c7ba-4bd6-840c-1a4ac7925dee",
+      "postedAt": "2026-12-13T19:43:19.572Z",
+      "key": "perplexity:63abf041-c7ba-4bd6-840c-1a4ac7925dee",
+      "company": "Perplexity",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us",
+        "remote"
+      ],
+      "firstSeen": "2026-12-13T19:50:19.876Z"
+    },
     {
       "id": "8474462",
       "title": "Staff Technical Lead Manager,Driver Refinement and Validation",
