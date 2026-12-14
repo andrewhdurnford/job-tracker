@@ -1,9 +1,11 @@
 {
-  "generatedAt": "2026-12-14T22:20:21.094Z",
+  "generatedAt": "2026-12-14T22:30:25.747Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 3,
   "newKeys": [
-    "Procore:R0019205"
+    "cohere:1a765f7b-ba66-43b1-8b17-86467a897ac4",
+    "databricks:8980152002",
+    "databricks:8980150002"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +14,7 @@
   "levelCounts": {
     "intern": 92,
     "new-grad": 6,
-    "experienced": 2049
+    "experienced": 2052
   },
   "companies": [
     {
@@ -593,7 +595,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -782,7 +784,7 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -859,7 +861,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1047,7 +1049,7 @@
     {
       "name": "Cohere",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -1279,7 +1281,7 @@
       "name": "Cursor",
       "ok": false,
       "jobCount": 7,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1292,7 +1294,7 @@
     {
       "name": "Databricks",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 8,
       "error": null,
       "stale": false
     },
@@ -1319,10 +1321,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -1755,7 +1757,7 @@
       "name": "Finvest",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1776,7 +1778,7 @@
       "name": "Firetiger",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -5702,6 +5704,38 @@
   ],
   "jobs": [
     {
+      "id": "8980152002",
+      "title": "Forward Deployed Engineer- Montreal, CA",
+      "location": "Montréal, Canada",
+      "team": null,
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980152002",
+      "postedAt": "2026-12-14T22:28:51.000Z",
+      "key": "databricks:8980152002",
+      "company": "Databricks",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-14T22:30:25.747Z"
+    },
+    {
+      "id": "8980150002",
+      "title": "Forward Deployed Engineer- Toronto, CA",
+      "location": "Toronto, Canada",
+      "team": null,
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980150002",
+      "postedAt": "2026-12-14T22:21:56.000Z",
+      "key": "databricks:8980150002",
+      "company": "Databricks",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-14T22:30:25.747Z"
+    },
+    {
       "id": "R0019205",
       "title": "Software Engineer",
       "location": "US - Texas - Austin",
@@ -5716,6 +5750,23 @@
         "us"
       ],
       "firstSeen": "2026-12-14T22:20:21.094Z"
+    },
+    {
+      "id": "1a765f7b-ba66-43b1-8b17-86467a897ac4",
+      "title": "Senior Security Operations Engineer",
+      "location": "United States (+1 more)",
+      "team": "Security",
+      "url": "https://jobs.ashbyhq.com/cohere/1a765f7b-ba66-43b1-8b17-86467a897ac4",
+      "postedAt": "2026-12-14T22:19:50.106Z",
+      "key": "cohere:1a765f7b-ba66-43b1-8b17-86467a897ac4",
+      "company": "Cohere",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us",
+        "canada"
+      ],
+      "firstSeen": "2026-12-14T22:30:25.747Z"
     },
     {
       "id": "8478589",
