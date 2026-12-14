@@ -1,13 +1,12 @@
 {
-  "generatedAt": "2026-12-14T15:50:21.912Z",
+  "generatedAt": "2026-12-14T16:00:31.075Z",
   "bootstrap": false,
-  "lastRunNewCount": 5,
+  "lastRunNewCount": 4,
   "newKeys": [
-    "Capital One:R1007254",
-    "mirage:2b5ffd85-c5b8-4bca-bcbd-0de4ca1eb53d",
-    "mirage:bb13a1bc-be92-4131-8391-d07413dd4a50",
-    "mirage:ae1d4c72-7e9a-491b-bc8b-babffe19f48a",
-    "socket:15eca727-9e2e-482d-9f5c-ecc5c82ca619"
+    "Capital One:R1007546",
+    "figma:6283943004",
+    "instacart:8477668",
+    "mirage:beabae05-f8ac-458b-9bf6-23ae5c9d8ed0"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -16,7 +15,7 @@
   "levelCounts": {
     "intern": 88,
     "new-grad": 6,
-    "experienced": 2005
+    "experienced": 2009
   },
   "companies": [
     {
@@ -792,7 +791,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 133,
+      "jobCount": 134,
       "error": null,
       "stale": false
     },
@@ -1197,10 +1196,10 @@
     },
     {
       "name": "Coupa",
-      "ok": false,
+      "ok": true,
       "jobCount": 1,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Coupang",
@@ -1709,7 +1708,7 @@
     {
       "name": "Figma",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -1780,7 +1779,7 @@
       "name": "Firetiger",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1878,7 +1877,7 @@
       "name": "Foursquare",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -2067,7 +2066,7 @@
       "name": "Grammarly",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -2423,7 +2422,7 @@
     {
       "name": "Instacart",
       "ok": true,
-      "jobCount": 13,
+      "jobCount": 14,
       "error": null,
       "stale": false
     },
@@ -3060,7 +3059,7 @@
     {
       "name": "Mirage",
       "ok": true,
-      "jobCount": 4,
+      "jobCount": 5,
       "error": null,
       "stale": false
     },
@@ -3775,7 +3774,7 @@
       "name": "Plaid",
       "ok": false,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -4438,10 +4437,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": false,
+      "ok": true,
       "jobCount": 1,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Sesame",
@@ -4482,7 +4481,7 @@
       "name": "Shiru",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -5706,6 +5705,54 @@
   ],
   "jobs": [
     {
+      "id": "R1007546",
+      "title": "Senior Associate, Data Scientist - Applied AI",
+      "location": "New York, NY",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Senior-Associate--Data-Scientist---Applied-AI_R1007546-2",
+      "postedAt": "2026-12-14T16:00:33.363Z",
+      "key": "Capital One:R1007546",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-14T16:00:31.075Z"
+    },
+    {
+      "id": "6283943004",
+      "title": "AI Engineer",
+      "location": "San Francisco, CA • New York, NY • United States",
+      "team": null,
+      "url": "https://boards.greenhouse.io/figma/jobs/6283943004?gh_jid=6283943004",
+      "postedAt": "2026-12-14T16:00:08.000Z",
+      "key": "figma:6283943004",
+      "company": "Figma",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-14T16:00:31.075Z"
+    },
+    {
+      "id": "8477668",
+      "title": "Senior Software Engineer II - Core Experience, Page Builder",
+      "location": "United States - Remote",
+      "team": null,
+      "url": "https://instacart.careers/job/?gh_jid=8477668",
+      "postedAt": "2026-12-14T15:53:28.000Z",
+      "key": "instacart:8477668",
+      "company": "Instacart",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-14T16:00:31.075Z"
+    },
+    {
       "id": "R1007254",
       "title": "Full-stack Engineer 4 (Java, Python, Node.js, AWS)",
       "location": "Cambridge, MA",
@@ -5720,6 +5767,22 @@
         "us"
       ],
       "firstSeen": "2026-12-14T15:50:21.912Z"
+    },
+    {
+      "id": "beabae05-f8ac-458b-9bf6-23ae5c9d8ed0",
+      "title": "Software Engineer, Agents ",
+      "location": "Union Square, New York City",
+      "team": "Backend",
+      "url": "https://jobs.ashbyhq.com/mirage/beabae05-f8ac-458b-9bf6-23ae5c9d8ed0",
+      "postedAt": "2026-12-14T15:49:25.793Z",
+      "key": "mirage:beabae05-f8ac-458b-9bf6-23ae5c9d8ed0",
+      "company": "Mirage",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-14T16:00:31.075Z"
     },
     {
       "id": "bb13a1bc-be92-4131-8391-d07413dd4a50",
@@ -16630,7 +16693,7 @@
       "title": "Research Internship — RL",
       "location": "San Francisco, CA (Hybrid)",
       "team": null,
-      "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6277005004",
+      "url": "https://job-boards.greenhouse.io/snorkelai?gh_jid=6277005004",
       "postedAt": "2026-12-02T00:02:30.000Z",
       "key": "snorkelai:6277005004",
       "company": "Snorkel AI",
@@ -17443,7 +17506,7 @@
       "title": "Research Internship —  Frontier Benchmarks & Environments ",
       "location": "San Francisco, CA (Hybrid)",
       "team": null,
-      "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275583004",
+      "url": "https://job-boards.greenhouse.io/snorkelai?gh_jid=6275583004",
       "postedAt": "2026-12-01T17:20:32.000Z",
       "key": "snorkelai:6275583004",
       "company": "Snorkel AI",
@@ -18218,7 +18281,7 @@
       "title": "Research Internship — Human AI Systems",
       "location": "San Francisco, CA (Hybrid)",
       "team": null,
-      "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275141004",
+      "url": "https://job-boards.greenhouse.io/snorkelai?gh_jid=6275141004",
       "postedAt": "2026-12-01T01:55:52.000Z",
       "key": "snorkelai:6275141004",
       "company": "Snorkel AI",
@@ -18234,7 +18297,7 @@
       "title": "Research Internship — Open Benchmarks Red Team",
       "location": "San Francisco, CA (Hybrid)",
       "team": null,
-      "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275128004",
+      "url": "https://job-boards.greenhouse.io/snorkelai?gh_jid=6275128004",
       "postedAt": "2026-12-01T01:29:14.000Z",
       "key": "snorkelai:6275128004",
       "company": "Snorkel AI",
@@ -23352,7 +23415,7 @@
       "title": "Engineering Manager, Platform",
       "location": "New York City, NY (Hybrid); San Francisco, CA (Hybrid)",
       "team": null,
-      "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6269345004",
+      "url": "https://job-boards.greenhouse.io/snorkelai?gh_jid=6269345004",
       "postedAt": "2026-11-24T03:15:02.000Z",
       "key": "snorkelai:6269345004",
       "company": "Snorkel AI",
@@ -31109,7 +31172,7 @@
       "title": "Engineering Manager, Data Delivery",
       "location": "New York City, NY (Hybrid); San Francisco, CA (Hybrid)",
       "team": null,
-      "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6254371004",
+      "url": "https://job-boards.greenhouse.io/snorkelai?gh_jid=6254371004",
       "postedAt": "2026-11-16T17:17:20.000Z",
       "key": "snorkelai:6254371004",
       "company": "Snorkel AI",
