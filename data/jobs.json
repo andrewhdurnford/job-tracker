@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-14T20:40:21.599Z",
+  "generatedAt": "2026-12-14T20:50:25.083Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "natera:6291316004"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -1317,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "6291316004",
+      "title": "Sr Director, Security Engineering",
+      "location": "US Remote",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/natera/jobs/6291316004",
+      "postedAt": "2026-12-14T20:45:48.000Z",
+      "key": "natera:6291316004",
+      "company": "Natera",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-14T20:50:25.083Z"
+    },
     {
       "id": "R1007547",
       "title": "Principal Associate, Software Engineer | E360",
@@ -10264,7 +10282,7 @@
     },
     {
       "id": "afbb911e-31db-4cfc-959a-87bbe8912f09",
-      "title": "Principal Software Engineer, Model Serving Platform (Performance)",
+      "title": "Software Engineer, Model Serving Platform (Performance)",
       "location": "San Francisco",
       "team": "Core Product & Platform | API",
       "url": "https://jobs.ashbyhq.com/openai/afbb911e-31db-4cfc-959a-87bbe8912f09",
@@ -29988,22 +30006,6 @@
         "us"
       ],
       "firstSeen": "2026-11-17T22:00:26.887Z"
-    },
-    {
-      "id": "6250652004",
-      "title": "Principal Software Engineer in Test",
-      "location": "US Remote",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/natera/jobs/6250652004",
-      "postedAt": "2026-11-17T21:43:43.000Z",
-      "key": "natera:6250652004",
-      "company": "Natera",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-01T22:30:24.173Z"
     },
     {
       "id": "6250173004",
