@@ -1,8 +1,11 @@
 {
-  "generatedAt": "2026-12-14T19:30:26.246Z",
+  "generatedAt": "2026-12-14T19:40:20.791Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 2,
+  "newKeys": [
+    "ramp:8fda0ec7-e19f-4407-94b8-e1d2cfabdff1",
+    "robinhood:8469647"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -1317,10 +1320,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -3887,7 +3890,7 @@
     {
       "name": "Procore",
       "ok": true,
-      "jobCount": 10,
+      "jobCount": 8,
       "error": null,
       "stale": false
     },
@@ -4034,7 +4037,7 @@
     {
       "name": "Ramp",
       "ok": true,
-      "jobCount": 5,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -4230,7 +4233,7 @@
     {
       "name": "Robinhood",
       "ok": true,
-      "jobCount": 18,
+      "jobCount": 19,
       "error": null,
       "stale": false
     },
@@ -5700,6 +5703,22 @@
   ],
   "jobs": [
     {
+      "id": "8fda0ec7-e19f-4407-94b8-e1d2cfabdff1",
+      "title": "Software Engineer, Backend, Billing",
+      "location": "New York, NY (HQ)",
+      "team": "Backend",
+      "url": "https://jobs.ashbyhq.com/ramp/8fda0ec7-e19f-4407-94b8-e1d2cfabdff1",
+      "postedAt": "2026-12-14T19:33:56.307Z",
+      "key": "ramp:8fda0ec7-e19f-4407-94b8-e1d2cfabdff1",
+      "company": "Ramp",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-14T19:40:20.791Z"
+    },
+    {
       "id": "c2dd1643-7e5f-49a7-b63c-b1effdc6ae10",
       "title": "Senior Robotics Integration Engineer",
       "location": "San Leandro HQ",
@@ -6594,22 +6613,6 @@
         "us"
       ],
       "firstSeen": "2026-12-14T00:50:20.519Z"
-    },
-    {
-      "id": "R0019227",
-      "title": "Software Engineering Manager",
-      "location": "US - Texas - Austin",
-      "team": null,
-      "url": "https://procore.wd12.myworkdayjobs.com/en-US/Procore_External_Careers/job/US---Texas---Austin/Software-Engineering-Manager_R0019227",
-      "postedAt": "2026-12-13T20:50:23.965Z",
-      "key": "Procore:R0019227",
-      "company": "Procore",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-13T20:50:21.549Z"
     },
     {
       "id": "63abf041-c7ba-4bd6-840c-1a4ac7925dee",
@@ -9805,22 +9808,6 @@
       "firstSeen": "2026-12-09T20:50:20.935Z"
     },
     {
-      "id": "R0018865",
-      "title": "Senior Software Engineer",
-      "location": "US - Texas - Austin",
-      "team": null,
-      "url": "https://procore.wd12.myworkdayjobs.com/en-US/Procore_External_Careers/job/US---Texas---Austin/Senior-Software-Engineer_R0018865",
-      "postedAt": "2026-12-09T20:30:28.143Z",
-      "key": "Procore:R0018865",
-      "company": "Procore",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-09T20:30:25.426Z"
-    },
-    {
       "id": "32608",
       "title": "Lead Software Architect, Commerce",
       "location": "US-SFO-Main",
@@ -10001,6 +9988,22 @@
         "us"
       ],
       "firstSeen": "2026-12-09T19:30:28.266Z"
+    },
+    {
+      "id": "8469647",
+      "title": "Senior Software Engineer",
+      "location": "Menlo Park, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8469647?t=gh_src=&gh_jid=8469647",
+      "postedAt": "2026-12-09T18:52:18.000Z",
+      "key": "robinhood:8469647",
+      "company": "Robinhood",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-14T19:40:20.791Z"
     },
     {
       "id": "4762189005",
