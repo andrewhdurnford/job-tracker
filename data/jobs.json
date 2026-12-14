@@ -1,9 +1,13 @@
 {
-  "generatedAt": "2026-12-14T15:40:20.557Z",
+  "generatedAt": "2026-12-14T15:50:21.912Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 5,
   "newKeys": [
-    "instacart:8477637"
+    "Capital One:R1007254",
+    "mirage:2b5ffd85-c5b8-4bca-bcbd-0de4ca1eb53d",
+    "mirage:bb13a1bc-be92-4131-8391-d07413dd4a50",
+    "mirage:ae1d4c72-7e9a-491b-bc8b-babffe19f48a",
+    "socket:15eca727-9e2e-482d-9f5c-ecc5c82ca619"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +16,7 @@
   "levelCounts": {
     "intern": 88,
     "new-grad": 6,
-    "experienced": 2006
+    "experienced": 2005
   },
   "companies": [
     {
@@ -593,7 +597,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -676,7 +680,7 @@
     {
       "name": "Box",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -782,13 +786,13 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 132,
+      "jobCount": 133,
       "error": null,
       "stale": false
     },
@@ -859,7 +863,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -936,7 +940,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1193,10 +1197,10 @@
     },
     {
       "name": "Coupa",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Coupang",
@@ -1279,7 +1283,7 @@
       "name": "Cursor",
       "ok": false,
       "jobCount": 7,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1319,10 +1323,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -1755,7 +1759,7 @@
       "name": "Finvest",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -2063,7 +2067,7 @@
       "name": "Grammarly",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -3056,7 +3060,7 @@
     {
       "name": "Mirage",
       "ok": true,
-      "jobCount": 5,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -3771,7 +3775,7 @@
       "name": "Plaid",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -4652,7 +4656,7 @@
     {
       "name": "Socket",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -5701,6 +5705,86 @@
     }
   ],
   "jobs": [
+    {
+      "id": "R1007254",
+      "title": "Full-stack Engineer 4 (Java, Python, Node.js, AWS)",
+      "location": "Cambridge, MA",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Cambridge-MA/Full-stack-Engineer-4--Java--Python--Nodejs--AWS-_R1007254-1",
+      "postedAt": "2026-12-14T15:50:25.395Z",
+      "key": "Capital One:R1007254",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-14T15:50:21.912Z"
+    },
+    {
+      "id": "bb13a1bc-be92-4131-8391-d07413dd4a50",
+      "title": "Software Engineer, AI Developer Platform ",
+      "location": "Union Square, New York City",
+      "team": "Backend",
+      "url": "https://jobs.ashbyhq.com/mirage/bb13a1bc-be92-4131-8391-d07413dd4a50",
+      "postedAt": "2026-12-14T15:48:56.967Z",
+      "key": "mirage:bb13a1bc-be92-4131-8391-d07413dd4a50",
+      "company": "Mirage",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-14T15:50:21.912Z"
+    },
+    {
+      "id": "2b5ffd85-c5b8-4bca-bcbd-0de4ca1eb53d",
+      "title": "Software Engineer, Backend ",
+      "location": "Union Square, New York City",
+      "team": "Backend",
+      "url": "https://jobs.ashbyhq.com/mirage/2b5ffd85-c5b8-4bca-bcbd-0de4ca1eb53d",
+      "postedAt": "2026-12-14T15:47:53.532Z",
+      "key": "mirage:2b5ffd85-c5b8-4bca-bcbd-0de4ca1eb53d",
+      "company": "Mirage",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-14T15:50:21.912Z"
+    },
+    {
+      "id": "ae1d4c72-7e9a-491b-bc8b-babffe19f48a",
+      "title": "Software Engineer, iOS",
+      "location": "Union Square, New York City",
+      "team": "iOS ",
+      "url": "https://jobs.ashbyhq.com/mirage/ae1d4c72-7e9a-491b-bc8b-babffe19f48a",
+      "postedAt": "2026-12-14T15:46:26.823Z",
+      "key": "mirage:ae1d4c72-7e9a-491b-bc8b-babffe19f48a",
+      "company": "Mirage",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-14T15:50:21.912Z"
+    },
+    {
+      "id": "15eca727-9e2e-482d-9f5c-ecc5c82ca619",
+      "title": "Staff Security Engineer",
+      "location": "United States",
+      "team": "Security",
+      "url": "https://jobs.ashbyhq.com/socket/15eca727-9e2e-482d-9f5c-ecc5c82ca619",
+      "postedAt": "2026-12-14T15:40:15.824Z",
+      "key": "socket:15eca727-9e2e-482d-9f5c-ecc5c82ca619",
+      "company": "Socket",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-14T15:50:21.912Z"
+    },
     {
       "id": "8477637",
       "title": "Senior Software Engineer II - Enterprise AI",
@@ -6785,38 +6869,6 @@
       "postedAt": "2026-12-11T18:21:52.083Z",
       "key": "northwoodspace:39d7a585-76f5-4c39-9a5a-b4e8002cdd43",
       "company": "Northwood Space",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-11T18:30:27.641Z"
-    },
-    {
-      "id": "8477215",
-      "title": "Software Engineer III, Platform as a Service (Kubernetes)",
-      "location": "Redwood City, CA, United States",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/boxinc/jobs/8477215",
-      "postedAt": "2026-12-11T18:21:01.000Z",
-      "key": "boxinc:8477215",
-      "company": "Box",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-11T18:30:27.641Z"
-    },
-    {
-      "id": "8477213",
-      "title": "Software Engineer III, Cloud-Native Platform (Kubernetes)",
-      "location": "Redwood City, CA, United States",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/boxinc/jobs/8477213",
-      "postedAt": "2026-12-11T18:20:33.000Z",
-      "key": "boxinc:8477213",
-      "company": "Box",
       "level": "experienced",
       "term": null,
       "regions": [
@@ -12507,38 +12559,6 @@
         "us"
       ],
       "firstSeen": "2026-12-07T15:50:21.959Z"
-    },
-    {
-      "id": "903aed62-86b7-4fe1-8c61-4d29442fac93",
-      "title": "Software Engineer, iOS",
-      "location": "Union Square, New York City",
-      "team": "iOS ",
-      "url": "https://jobs.ashbyhq.com/mirage/903aed62-86b7-4fe1-8c61-4d29442fac93",
-      "postedAt": "2026-12-07T15:30:25.146Z",
-      "key": "mirage:903aed62-86b7-4fe1-8c61-4d29442fac93",
-      "company": "Mirage",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-07T15:40:21.421Z"
-    },
-    {
-      "id": "5922b018-224c-42b2-bdb5-320f08f38c78",
-      "title": "Software Engineer, Backend ",
-      "location": "Union Square, New York City",
-      "team": "Backend",
-      "url": "https://jobs.ashbyhq.com/mirage/5922b018-224c-42b2-bdb5-320f08f38c78",
-      "postedAt": "2026-12-07T15:28:16.813Z",
-      "key": "mirage:5922b018-224c-42b2-bdb5-320f08f38c78",
-      "company": "Mirage",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-07T15:30:26.567Z"
     },
     {
       "id": "R1006748",
@@ -20665,38 +20685,6 @@
         "us"
       ],
       "firstSeen": "2026-11-30T15:00:32.657Z"
-    },
-    {
-      "id": "a540a037-4306-45de-b2be-968df8ca6b8d",
-      "title": "Software Engineer, AI Developer Platform ",
-      "location": "Union Square, New York City",
-      "team": "Backend",
-      "url": "https://jobs.ashbyhq.com/mirage/a540a037-4306-45de-b2be-968df8ca6b8d",
-      "postedAt": "2026-11-30T14:29:21.742Z",
-      "key": "mirage:a540a037-4306-45de-b2be-968df8ca6b8d",
-      "company": "Mirage",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T14:40:20.801Z"
-    },
-    {
-      "id": "460a7848-c833-49a9-b8dc-5c0fb8243ad9",
-      "title": "Software Engineer, Agents ",
-      "location": "Union Square, New York City",
-      "team": "Backend",
-      "url": "https://jobs.ashbyhq.com/mirage/460a7848-c833-49a9-b8dc-5c0fb8243ad9",
-      "postedAt": "2026-11-30T14:29:03.948Z",
-      "key": "mirage:460a7848-c833-49a9-b8dc-5c0fb8243ad9",
-      "company": "Mirage",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T14:40:20.801Z"
     },
     {
       "id": "8964441002",
