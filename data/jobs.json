@@ -1,11 +1,10 @@
 {
-  "generatedAt": "2026-12-14T21:30:27.948Z",
+  "generatedAt": "2026-12-14T21:40:21.324Z",
   "bootstrap": false,
-  "lastRunNewCount": 3,
+  "lastRunNewCount": 2,
   "newKeys": [
-    "asana:8486270",
-    "openai:e14fc37c-7ae5-4a6b-ba0d-a36860cf9bb2",
-    "pronto:8980761002"
+    "airbnb:8470346",
+    "openai:579595e5-0b16-485e-b7c5-102fc7467def"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -14,7 +13,7 @@
   "levelCounts": {
     "intern": 92,
     "new-grad": 6,
-    "experienced": 2043
+    "experienced": 2042
   },
   "companies": [
     {
@@ -118,7 +117,7 @@
     {
       "name": "Airbnb",
       "ok": true,
-      "jobCount": 5,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -595,7 +594,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -790,7 +789,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 144,
+      "jobCount": 143,
       "error": null,
       "stale": false
     },
@@ -1321,10 +1320,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -1420,7 +1419,7 @@
     {
       "name": "Docker",
       "ok": true,
-      "jobCount": 5,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -3513,7 +3512,7 @@
     {
       "name": "OpenAI",
       "ok": true,
-      "jobCount": 62,
+      "jobCount": 63,
       "error": null,
       "stale": false
     },
@@ -4129,7 +4128,7 @@
     {
       "name": "REGENT",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 5,
       "error": null,
       "stale": false
     },
@@ -5704,6 +5703,38 @@
   ],
   "jobs": [
     {
+      "id": "579595e5-0b16-485e-b7c5-102fc7467def",
+      "title": "Data Engineer, People Innovation Labs",
+      "location": "San Francisco",
+      "team": "People Innovation Labs",
+      "url": "https://jobs.ashbyhq.com/openai/579595e5-0b16-485e-b7c5-102fc7467def",
+      "postedAt": "2026-12-14T21:34:38.908Z",
+      "key": "openai:579595e5-0b16-485e-b7c5-102fc7467def",
+      "company": "OpenAI",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-14T21:40:21.324Z"
+    },
+    {
+      "id": "8470346",
+      "title": "Staff Data Scientist, Marketplace Intelligence and Forecasting",
+      "location": "San Francisco, CA",
+      "team": null,
+      "url": "https://careers.airbnb.com/positions/8470346?gh_jid=8470346",
+      "postedAt": "2026-12-14T21:30:39.000Z",
+      "key": "airbnb:8470346",
+      "company": "Airbnb",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-14T21:40:21.324Z"
+    },
+    {
       "id": "e14fc37c-7ae5-4a6b-ba0d-a36860cf9bb2",
       "title": "Software Engineer, Delivery / CD",
       "location": "San Francisco (+2 more)",
@@ -6148,22 +6179,6 @@
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Chicago-IL/Full-Stack-Engineer-4---Managing-Individual-Contributor---Enterprise-Technologies--Java--Jenkins--Kubernetes-_R1007598-1",
       "postedAt": "2026-12-14T18:50:35.826Z",
       "key": "Capital One:R1007598",
-      "company": "Capital One",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-14T18:50:33.455Z"
-    },
-    {
-      "id": "R1006825",
-      "title": "Senior Manager, Full-stack Engineer",
-      "location": "Richmond, VA",
-      "team": null,
-      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Senior-Manager--Full-stack-Engineer_R1006825-1",
-      "postedAt": "2026-12-14T18:50:35.826Z",
-      "key": "Capital One:R1006825",
       "company": "Capital One",
       "level": "experienced",
       "term": null,
@@ -16713,23 +16728,6 @@
       "firstSeen": "2026-12-02T16:50:21.083Z"
     },
     {
-      "id": "938da791-49e3-41e7-90d8-666f5fbe5753",
-      "title": "Manager, Engineering, Infrastructure & Platform (West Coast Preferred)",
-      "location": "Canada (+1 more)",
-      "team": "ENG-Platform",
-      "url": "https://jobs.ashbyhq.com/docker/938da791-49e3-41e7-90d8-666f5fbe5753",
-      "postedAt": "2026-12-02T16:27:37.946Z",
-      "key": "docker:938da791-49e3-41e7-90d8-666f5fbe5753",
-      "company": "Docker",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us",
-        "canada"
-      ],
-      "firstSeen": "2026-12-02T16:30:25.620Z"
-    },
-    {
       "id": "8403418",
       "title": "Software Engineering Manager II, Retail",
       "location": "Remote, US",
@@ -25429,7 +25427,7 @@
     {
       "id": "8407159",
       "title": "Senior Staff Data Scientist - Community Engagement (Inference)",
-      "location": "Remote - USA",
+      "location": "Remote - San Francisco",
       "team": null,
       "url": "https://careers.airbnb.com/positions/8407159?gh_jid=8407159",
       "postedAt": "2026-11-22T20:17:01.000Z",
@@ -26749,7 +26747,7 @@
     {
       "id": "8350696",
       "title": "Staff Data Scientist - Martech Platform (ML/Algos)",
-      "location": "Remote - USA",
+      "location": "San Francisco, CA",
       "team": null,
       "url": "https://careers.airbnb.com/positions/8350696?gh_jid=8350696",
       "postedAt": "2026-11-20T17:32:18.000Z",
@@ -32343,22 +32341,6 @@
         "us"
       ],
       "firstSeen": "2026-11-14T21:50:26.416Z"
-    },
-    {
-      "id": "5acb5997-ddba-4f8f-89f5-bc70f313400f",
-      "title": "Senior Modeling & Simulation Engineer, HIL & Training Simulator Systems",
-      "location": "North Kingstown, Rhode Island, USA",
-      "team": "Modeling & Simulation",
-      "url": "https://jobs.ashbyhq.com/REGENT/5acb5997-ddba-4f8f-89f5-bc70f313400f",
-      "postedAt": "2026-11-14T21:36:02.180Z",
-      "key": "regent:5acb5997-ddba-4f8f-89f5-bc70f313400f",
-      "company": "REGENT",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-14T21:40:17.666Z"
     },
     {
       "id": "5290321007",
