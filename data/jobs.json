@@ -1,10 +1,11 @@
 {
-  "generatedAt": "2026-12-14T21:20:20.114Z",
+  "generatedAt": "2026-12-14T21:30:27.948Z",
   "bootstrap": false,
-  "lastRunNewCount": 2,
+  "lastRunNewCount": 3,
   "newKeys": [
-    "elevenlabs:a3097257-a07a-4a7e-b9fe-b8555c1a0fa7",
-    "elevenlabs:a787e8ee-f1c4-422d-95f8-61ffd4eefb95"
+    "asana:8486270",
+    "openai:e14fc37c-7ae5-4a6b-ba0d-a36860cf9bb2",
+    "pronto:8980761002"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -13,7 +14,7 @@
   "levelCounts": {
     "intern": 92,
     "new-grad": 6,
-    "experienced": 2040
+    "experienced": 2043
   },
   "companies": [
     {
@@ -390,7 +391,7 @@
     {
       "name": "Asana",
       "ok": true,
-      "jobCount": 5,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -594,7 +595,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -3512,7 +3513,7 @@
     {
       "name": "OpenAI",
       "ok": true,
-      "jobCount": 61,
+      "jobCount": 62,
       "error": null,
       "stale": false
     },
@@ -3925,7 +3926,7 @@
     {
       "name": "Pronto",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -5703,9 +5704,57 @@
   ],
   "jobs": [
     {
+      "id": "e14fc37c-7ae5-4a6b-ba0d-a36860cf9bb2",
+      "title": "Software Engineer, Delivery / CD",
+      "location": "San Francisco (+2 more)",
+      "team": "Applied AI Infrastructure",
+      "url": "https://jobs.ashbyhq.com/openai/e14fc37c-7ae5-4a6b-ba0d-a36860cf9bb2",
+      "postedAt": "2026-12-14T21:28:23.652Z",
+      "key": "openai:e14fc37c-7ae5-4a6b-ba0d-a36860cf9bb2",
+      "company": "OpenAI",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-14T21:30:27.948Z"
+    },
+    {
+      "id": "8980761002",
+      "title": "Senior Director - Mining Autonomous Platform (AV Platform Engineering)",
+      "location": "San Francisco, CA",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/pronto/jobs/8980761002",
+      "postedAt": "2026-12-14T21:24:29.000Z",
+      "key": "pronto:8980761002",
+      "company": "Pronto",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-14T21:30:27.948Z"
+    },
+    {
+      "id": "8486270",
+      "title": "Senior Software Engineer, AI Teammates Platform",
+      "location": "Vancouver, BC",
+      "team": null,
+      "url": "https://www.asana.com/jobs/apply/8486270?gh_jid=8486270",
+      "postedAt": "2026-12-14T21:21:17.000Z",
+      "key": "asana:8486270",
+      "company": "Asana",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-14T21:30:27.948Z"
+    },
+    {
       "id": "a787e8ee-f1c4-422d-95f8-61ffd4eefb95",
       "title": "Safety Engineer (Backend Leaning)",
-      "location": "United Kingdom (+11 more)",
+      "location": "United Kingdom (+7 more)",
       "team": "AI Safety",
       "url": "https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95",
       "postedAt": "2026-12-14T21:19:39.611Z",
