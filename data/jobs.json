@@ -1,9 +1,11 @@
 {
-  "generatedAt": "2026-12-14T16:40:20.651Z",
+  "generatedAt": "2026-12-14T16:50:26.730Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 3,
   "newKeys": [
-    "openai:6fd4c9f4-2599-4017-aed6-de901c9b1a62"
+    "openai:d2389bb3-5c37-46cb-b171-855193b7f149",
+    "openai:e0064896-6918-4b6c-8e85-13f13fecbde8",
+    "twilio:8405793"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +14,7 @@
   "levelCounts": {
     "intern": 88,
     "new-grad": 6,
-    "experienced": 2011
+    "experienced": 2013
   },
   "companies": [
     {
@@ -788,7 +790,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 133,
+      "jobCount": 132,
       "error": null,
       "stale": false
     },
@@ -3511,7 +3513,7 @@
     {
       "name": "OpenAI",
       "ok": true,
-      "jobCount": 60,
+      "jobCount": 62,
       "error": null,
       "stale": false
     },
@@ -4434,10 +4436,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -4728,10 +4730,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Spruce Systems",
@@ -5036,10 +5038,10 @@
     },
     {
       "name": "Tempus AI",
-      "ok": true,
+      "ok": false,
       "jobCount": 2,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Tennr",
@@ -5226,7 +5228,7 @@
     {
       "name": "Twilio",
       "ok": true,
-      "jobCount": 17,
+      "jobCount": 18,
       "error": null,
       "stale": false
     },
@@ -5638,10 +5640,10 @@
     },
     {
       "name": "Zendesk",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zerocater",
@@ -5680,10 +5682,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5701,6 +5703,54 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8405793",
+      "title": "Staff, Applied Data Scientist",
+      "location": "Remote - US",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8405793",
+      "postedAt": "2026-12-14T16:44:39.000Z",
+      "key": "twilio:8405793",
+      "company": "Twilio",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-14T16:50:26.730Z"
+    },
+    {
+      "id": "e0064896-6918-4b6c-8e85-13f13fecbde8",
+      "title": "Forward Deployed Engineer (FDE), Physical Engineering - SF",
+      "location": "New York City (+1 more)",
+      "team": "Forward Deployed Engineering",
+      "url": "https://jobs.ashbyhq.com/openai/e0064896-6918-4b6c-8e85-13f13fecbde8",
+      "postedAt": "2026-12-14T16:42:04.222Z",
+      "key": "openai:e0064896-6918-4b6c-8e85-13f13fecbde8",
+      "company": "OpenAI",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-14T16:50:26.730Z"
+    },
+    {
+      "id": "d2389bb3-5c37-46cb-b171-855193b7f149",
+      "title": "Forward Deployed Engineer (FDE), Physical Engineering - NYC",
+      "location": "New York City (+1 more)",
+      "team": "Forward Deployed Engineering",
+      "url": "https://jobs.ashbyhq.com/openai/d2389bb3-5c37-46cb-b171-855193b7f149",
+      "postedAt": "2026-12-14T16:41:49.336Z",
+      "key": "openai:d2389bb3-5c37-46cb-b171-855193b7f149",
+      "company": "OpenAI",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-14T16:50:26.730Z"
+    },
     {
       "id": "6fd4c9f4-2599-4017-aed6-de901c9b1a62",
       "title": "Data Engineer, People Innovation Labs",
@@ -18022,22 +18072,6 @@
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-stack-Engineer-4--Java--Python--TypeScript-_R1006651-1",
       "postedAt": "2026-12-01T06:30:38.166Z",
       "key": "Capital One:R1006651",
-      "company": "Capital One",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-05T06:30:33.177Z"
-    },
-    {
-      "id": "R1006411",
-      "title": "Full-stack Engineer 4 (TypeScript, Node, AWS)",
-      "location": "Richmond, VA",
-      "team": null,
-      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-stack-Engineer-4--TypeScript--Node--AWS-_R1006411-2",
-      "postedAt": "2026-12-01T06:30:38.166Z",
-      "key": "Capital One:R1006411",
       "company": "Capital One",
       "level": "experienced",
       "term": null,
