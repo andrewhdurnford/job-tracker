@@ -1,10 +1,11 @@
 {
-  "generatedAt": "2026-12-14T21:40:21.324Z",
+  "generatedAt": "2026-12-14T21:50:21.497Z",
   "bootstrap": false,
-  "lastRunNewCount": 2,
+  "lastRunNewCount": 3,
   "newKeys": [
-    "airbnb:8470346",
-    "openai:579595e5-0b16-485e-b7c5-102fc7467def"
+    "databricks:8410762002",
+    "kong:1fe4ace8-a6b7-41ae-bd48-0222727ad57b",
+    "mercury:6292158004"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -13,7 +14,7 @@
   "levelCounts": {
     "intern": 92,
     "new-grad": 6,
-    "experienced": 2042
+    "experienced": 2044
   },
   "companies": [
     {
@@ -1293,7 +1294,7 @@
     {
       "name": "Databricks",
       "ok": true,
-      "jobCount": 5,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -1320,10 +1321,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -2630,7 +2631,7 @@
     {
       "name": "Kong",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -2987,7 +2988,7 @@
     {
       "name": "Mercury",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -4016,7 +4017,7 @@
     {
       "name": "Quindar",
       "ok": true,
-      "jobCount": 10,
+      "jobCount": 9,
       "error": null,
       "stale": false
     },
@@ -5702,6 +5703,55 @@
     }
   ],
   "jobs": [
+    {
+      "id": "1fe4ace8-a6b7-41ae-bd48-0222727ad57b",
+      "title": "Senior Software Engineer, Inference Project",
+      "location": "San Francisco, California, United States",
+      "team": "ENG",
+      "url": "https://jobs.ashbyhq.com/kong/1fe4ace8-a6b7-41ae-bd48-0222727ad57b",
+      "postedAt": "2026-12-14T21:47:33.335Z",
+      "key": "kong:1fe4ace8-a6b7-41ae-bd48-0222727ad57b",
+      "company": "Kong",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-14T21:50:21.497Z"
+    },
+    {
+      "id": "6292158004",
+      "title": "Senior Software Engineer - Banking Integration Platform",
+      "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/mercury/jobs/6292158004",
+      "postedAt": "2026-12-14T21:44:53.000Z",
+      "key": "mercury:6292158004",
+      "company": "Mercury",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us",
+        "canada"
+      ],
+      "firstSeen": "2026-12-14T21:50:21.497Z"
+    },
+    {
+      "id": "8410762002",
+      "title": "AI Engineer – Forward Deployed Engineering (AI FDE)",
+      "location": "United States",
+      "team": null,
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002",
+      "postedAt": "2026-12-14T21:42:19.000Z",
+      "key": "databricks:8410762002",
+      "company": "Databricks",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-14T21:50:21.497Z"
+    },
     {
       "id": "579595e5-0b16-485e-b7c5-102fc7467def",
       "title": "Data Engineer, People Innovation Labs",
@@ -14476,22 +14526,6 @@
         "us"
       ],
       "firstSeen": "2026-12-04T18:20:27.711Z"
-    },
-    {
-      "id": "a28dd8b4-f90c-4a9c-945c-57536e5ce5b1",
-      "title": "Sr. Mission Integration Engineer",
-      "location": "Denver, CO",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/quindar/a28dd8b4-f90c-4a9c-945c-57536e5ce5b1",
-      "postedAt": "2026-12-04T18:04:36.713Z",
-      "key": "quindar:a28dd8b4-f90c-4a9c-945c-57536e5ce5b1",
-      "company": "Quindar",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-04T18:10:33.587Z"
     },
     {
       "id": "1a6cf0ff-dcf9-4199-9637-c56f93255f7d",
