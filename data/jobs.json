@@ -1,19 +1,23 @@
 {
-  "generatedAt": "2026-12-14T19:50:22.163Z",
+  "generatedAt": "2026-12-14T20:00:40.649Z",
   "bootstrap": false,
-  "lastRunNewCount": 2,
+  "lastRunNewCount": 6,
   "newKeys": [
-    "ramp:fd7189e2-dd3d-49af-a98a-7869a91f0bb1",
-    "scaleai:4764248005"
+    "Capital One:R1007271",
+    "Capital One:R1007269",
+    "Capital One:R1007266",
+    "Capital One:R1007201",
+    "Capital One:R1007268",
+    "quindar:e0f9e400-95e5-4ff1-ba05-67f57a56ba9f"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
-    "intern": 86,
+    "intern": 91,
     "new-grad": 6,
-    "experienced": 2034
+    "experienced": 2035
   },
   "companies": [
     {
@@ -789,7 +793,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 134,
+      "jobCount": 139,
       "error": null,
       "stale": false
     },
@@ -1320,10 +1324,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -1875,7 +1879,7 @@
       "name": "Foursquare",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -2034,10 +2038,10 @@
     },
     {
       "name": "Gopuff",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "GovDash",
@@ -2064,7 +2068,7 @@
       "name": "Grammarly",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -2225,7 +2229,7 @@
       "name": "Hilbert",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -4016,7 +4020,7 @@
     {
       "name": "Quindar",
       "ok": true,
-      "jobCount": 9,
+      "jobCount": 10,
       "error": null,
       "stale": false
     },
@@ -5681,10 +5685,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5702,6 +5706,132 @@
     }
   ],
   "jobs": [
+    {
+      "id": "R1007271",
+      "title": "Intern, Backend Software Engineer - Team BackToTheCRedit - Summer 2027",
+      "location": "Toronto, ON",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-BackToTheCRedit---Summer-2027_R1007271",
+      "postedAt": "2026-12-14T20:00:43.194Z",
+      "key": "Capital One:R1007271",
+      "company": "Capital One",
+      "level": "intern",
+      "term": {
+        "label": "Summer 2027",
+        "seasons": [
+          "summer"
+        ],
+        "year": 2027
+      },
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-14T20:00:40.649Z"
+    },
+    {
+      "id": "R1007201",
+      "title": "Intern, Backend Software Engineer - Team Customer Acquisitions App Experience - Summer 2027",
+      "location": "Toronto, ON",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201",
+      "postedAt": "2026-12-14T20:00:43.194Z",
+      "key": "Capital One:R1007201",
+      "company": "Capital One",
+      "level": "intern",
+      "term": {
+        "label": "Summer 2027",
+        "seasons": [
+          "summer"
+        ],
+        "year": 2027
+      },
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-14T20:00:40.649Z"
+    },
+    {
+      "id": "R1007266",
+      "title": "Intern, Full Stack Software Engineer - Team Integrated Storefront - Summer 2027",
+      "location": "Toronto, ON",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266",
+      "postedAt": "2026-12-14T20:00:43.194Z",
+      "key": "Capital One:R1007266",
+      "company": "Capital One",
+      "level": "intern",
+      "term": {
+        "label": "Summer 2027",
+        "seasons": [
+          "summer"
+        ],
+        "year": 2027
+      },
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-14T20:00:40.649Z"
+    },
+    {
+      "id": "R1007269",
+      "title": "Intern, Full Stack Software Engineer - Team Pickle - Summer 2027",
+      "location": "Toronto, ON",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Pickle---Summer-2027_R1007269",
+      "postedAt": "2026-12-14T20:00:43.194Z",
+      "key": "Capital One:R1007269",
+      "company": "Capital One",
+      "level": "intern",
+      "term": {
+        "label": "Summer 2027",
+        "seasons": [
+          "summer"
+        ],
+        "year": 2027
+      },
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-14T20:00:40.649Z"
+    },
+    {
+      "id": "R1007268",
+      "title": "Intern, Full Stack Software Engineer - Team Sprout - Summer 2027",
+      "location": "Toronto, ON",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Sprout---Summer-2027_R1007268",
+      "postedAt": "2026-12-14T20:00:43.194Z",
+      "key": "Capital One:R1007268",
+      "company": "Capital One",
+      "level": "intern",
+      "term": {
+        "label": "Summer 2027",
+        "seasons": [
+          "summer"
+        ],
+        "year": 2027
+      },
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-14T20:00:40.649Z"
+    },
+    {
+      "id": "e0f9e400-95e5-4ff1-ba05-67f57a56ba9f",
+      "title": "Backend Engineer ",
+      "location": "Denver, CO",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/quindar/e0f9e400-95e5-4ff1-ba05-67f57a56ba9f",
+      "postedAt": "2026-12-14T19:59:12.730Z",
+      "key": "quindar:e0f9e400-95e5-4ff1-ba05-67f57a56ba9f",
+      "company": "Quindar",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-14T20:00:40.649Z"
+    },
     {
       "id": "fd7189e2-dd3d-49af-a98a-7869a91f0bb1",
       "title": "Software Engineer, Tech Lead Manager, Card Platform",
