@@ -1,9 +1,10 @@
 {
-  "generatedAt": "2026-12-14T21:10:21.548Z",
+  "generatedAt": "2026-12-14T21:20:20.114Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 2,
   "newKeys": [
-    "Capital One:R1005594"
+    "elevenlabs:a3097257-a07a-4a7e-b9fe-b8555c1a0fa7",
+    "elevenlabs:a787e8ee-f1c4-422d-95f8-61ffd4eefb95"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +13,7 @@
   "levelCounts": {
     "intern": 92,
     "new-grad": 6,
-    "experienced": 2039
+    "experienced": 2040
   },
   "companies": [
     {
@@ -1319,10 +1320,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -1537,7 +1538,7 @@
     {
       "name": "ElevenLabs",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -3056,7 +3057,7 @@
     {
       "name": "Mirage",
       "ok": true,
-      "jobCount": 5,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -5702,6 +5703,39 @@
   ],
   "jobs": [
     {
+      "id": "a787e8ee-f1c4-422d-95f8-61ffd4eefb95",
+      "title": "Safety Engineer (Backend Leaning)",
+      "location": "United Kingdom (+11 more)",
+      "team": "AI Safety",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95",
+      "postedAt": "2026-12-14T21:19:39.611Z",
+      "key": "elevenlabs:a787e8ee-f1c4-422d-95f8-61ffd4eefb95",
+      "company": "ElevenLabs",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-14T21:20:20.114Z"
+    },
+    {
+      "id": "a3097257-a07a-4a7e-b9fe-b8555c1a0fa7",
+      "title": "Engineering - Internal AI Transformation",
+      "location": "United Kingdom (+10 more)",
+      "team": "Automations",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/a3097257-a07a-4a7e-b9fe-b8555c1a0fa7",
+      "postedAt": "2026-12-14T21:19:03.526Z",
+      "key": "elevenlabs:a3097257-a07a-4a7e-b9fe-b8555c1a0fa7",
+      "company": "ElevenLabs",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us",
+        "canada"
+      ],
+      "firstSeen": "2026-12-14T21:20:20.114Z"
+    },
+    {
       "id": "R1005594",
       "title": "Full-stack Engineer 4 (Backend)(Global Payment Network)",
       "location": "Riverwoods, IL",
@@ -7871,7 +7905,7 @@
     {
       "id": "351a4688-4edf-4156-ac3f-53eb61cb1148",
       "title": "Senior Software Engineer, AI Foundations - Agent Optimization ",
-      "location": "United States (Remote)",
+      "location": "San Francisco, California (+1 more)",
       "team": "AI Foundations",
       "url": "https://jobs.ashbyhq.com/temporal/351a4688-4edf-4156-ac3f-53eb61cb1148",
       "postedAt": "2026-12-11T17:36:53.634Z",
@@ -32276,22 +32310,6 @@
         "us"
       ],
       "firstSeen": "2026-11-14T21:40:17.666Z"
-    },
-    {
-      "id": "e1da4a65-5b18-4a9b-873e-5b261a350104",
-      "title": "Software Engineer, 3D Rendering",
-      "location": "Union Square, New York City",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/mirage/e1da4a65-5b18-4a9b-873e-5b261a350104",
-      "postedAt": "2026-11-14T21:13:41.615Z",
-      "key": "mirage:e1da4a65-5b18-4a9b-873e-5b261a350104",
-      "company": "Mirage",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-14T21:20:19.409Z"
     },
     {
       "id": "5290321007",
