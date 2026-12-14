@@ -1,11 +1,9 @@
 {
-  "generatedAt": "2026-12-14T22:30:25.747Z",
+  "generatedAt": "2026-12-14T22:40:20.965Z",
   "bootstrap": false,
-  "lastRunNewCount": 3,
+  "lastRunNewCount": 1,
   "newKeys": [
-    "cohere:1a765f7b-ba66-43b1-8b17-86467a897ac4",
-    "databricks:8980152002",
-    "databricks:8980150002"
+    "fireworks:1cd31af8-b826-49eb-8f32-d8a0eda15e8b"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -14,7 +12,7 @@
   "levelCounts": {
     "intern": 92,
     "new-grad": 6,
-    "experienced": 2052
+    "experienced": 2053
   },
   "companies": [
     {
@@ -1281,7 +1279,7 @@
       "name": "Cursor",
       "ok": false,
       "jobCount": 7,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1321,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -1784,7 +1782,7 @@
     {
       "name": "Fireworks AI",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -5703,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "1cd31af8-b826-49eb-8f32-d8a0eda15e8b",
+      "title": "Member of Technical Staff, Developer Infrastructure",
+      "location": "San Mateo (+2 more)",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/fireworks/1cd31af8-b826-49eb-8f32-d8a0eda15e8b",
+      "postedAt": "2026-12-14T22:35:39.877Z",
+      "key": "fireworks:1cd31af8-b826-49eb-8f32-d8a0eda15e8b",
+      "company": "Fireworks AI",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-14T22:40:20.965Z"
+    },
     {
       "id": "8980152002",
       "title": "Forward Deployed Engineer- Montreal, CA",
