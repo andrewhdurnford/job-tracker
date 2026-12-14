@@ -1,10 +1,9 @@
 {
-  "generatedAt": "2026-12-14T14:50:31.008Z",
+  "generatedAt": "2026-12-14T15:00:35.580Z",
   "bootstrap": false,
-  "lastRunNewCount": 2,
+  "lastRunNewCount": 1,
   "newKeys": [
-    "doordashusa:8484679",
-    "tennr:4b19b1ec-a7ee-43ba-9882-f75bed884b62"
+    "anthropic:5509744008"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -13,7 +12,7 @@
   "levelCounts": {
     "intern": 88,
     "new-grad": 6,
-    "experienced": 2005
+    "experienced": 2006
   },
   "companies": [
     {
@@ -306,7 +305,7 @@
     {
       "name": "Anthropic",
       "ok": true,
-      "jobCount": 22,
+      "jobCount": 23,
       "error": null,
       "stale": false
     },
@@ -354,10 +353,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -5702,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "5509744008",
+      "title": "Staff+ Research Engineer, RL Data",
+      "location": "San Francisco, CA",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509744008",
+      "postedAt": "2026-12-14T14:59:08.000Z",
+      "key": "anthropic:5509744008",
+      "company": "Anthropic",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-14T15:00:35.580Z"
+    },
     {
       "id": "8484679",
       "title": "Engineering Manager,  Data Lakehouse & Orchestration",
