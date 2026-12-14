@@ -1,9 +1,16 @@
 {
-  "generatedAt": "2026-12-14T23:40:22.251Z",
+  "generatedAt": "2026-12-14T23:50:23.947Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 8,
   "newKeys": [
-    "robinhood:8477846"
+    "robinhood:8477674",
+    "robinhood:8486131",
+    "robinhood:8477799",
+    "robinhood:8477801",
+    "robinhood:8477813",
+    "robinhood:8477820",
+    "robinhood:8477816",
+    "robinhood:8417431"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +19,7 @@
   "levelCounts": {
     "intern": 92,
     "new-grad": 6,
-    "experienced": 2053
+    "experienced": 2059
   },
   "companies": [
     {
@@ -4232,7 +4239,7 @@
     {
       "name": "Robinhood",
       "ok": true,
-      "jobCount": 19,
+      "jobCount": 27,
       "error": null,
       "stale": false
     },
@@ -5079,7 +5086,7 @@
     {
       "name": "Thumbtack",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -5680,10 +5687,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5701,6 +5708,134 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8417431",
+      "title": "Senior Software Engineer",
+      "location": "New York, NY",
+      "team": null,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8417431?t=gh_src=&gh_jid=8417431",
+      "postedAt": "2026-12-14T23:47:18.000Z",
+      "key": "robinhood:8417431",
+      "company": "Robinhood",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-14T23:50:23.947Z"
+    },
+    {
+      "id": "8477816",
+      "title": "Senior Android Engineer, Government Products",
+      "location": "New York, NY",
+      "team": null,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8477816?t=gh_src=&gh_jid=8477816",
+      "postedAt": "2026-12-14T23:43:10.000Z",
+      "key": "robinhood:8477816",
+      "company": "Robinhood",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-14T23:50:23.947Z"
+    },
+    {
+      "id": "8477820",
+      "title": "Senior Android Engineer, Event Contracts",
+      "location": "New York, NY",
+      "team": null,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8477820?t=gh_src=&gh_jid=8477820",
+      "postedAt": "2026-12-14T23:43:08.000Z",
+      "key": "robinhood:8477820",
+      "company": "Robinhood",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-14T23:50:23.947Z"
+    },
+    {
+      "id": "8477813",
+      "title": "Senior Android Engineer, Crypto Expansion",
+      "location": "Menlo Park, CA; New York, NY",
+      "team": null,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8477813?t=gh_src=&gh_jid=8477813",
+      "postedAt": "2026-12-14T23:43:07.000Z",
+      "key": "robinhood:8477813",
+      "company": "Robinhood",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-14T23:50:23.947Z"
+    },
+    {
+      "id": "8477801",
+      "title": "Android Engineer II, Social",
+      "location": "Menlo Park, CA; New York, NY",
+      "team": null,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8477801?t=gh_src=&gh_jid=8477801",
+      "postedAt": "2026-12-14T23:41:55.000Z",
+      "key": "robinhood:8477801",
+      "company": "Robinhood",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-14T23:50:23.947Z"
+    },
+    {
+      "id": "8477799",
+      "title": "Android Engineer II, Money Experience",
+      "location": "Menlo Park, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8477799?t=gh_src=&gh_jid=8477799",
+      "postedAt": "2026-12-14T23:41:54.000Z",
+      "key": "robinhood:8477799",
+      "company": "Robinhood",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-14T23:50:23.947Z"
+    },
+    {
+      "id": "8486131",
+      "title": "Android Engineer II, Government Products",
+      "location": "New York, NY",
+      "team": null,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8486131?t=gh_src=&gh_jid=8486131",
+      "postedAt": "2026-12-14T23:41:52.000Z",
+      "key": "robinhood:8486131",
+      "company": "Robinhood",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-14T23:50:23.947Z"
+    },
+    {
+      "id": "8477674",
+      "title": "Android Engineer, Crypto Core Trading",
+      "location": "Menlo Park, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8477674?t=gh_src=&gh_jid=8477674",
+      "postedAt": "2026-12-14T23:40:22.000Z",
+      "key": "robinhood:8477674",
+      "company": "Robinhood",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-14T23:50:23.947Z"
+    },
     {
       "id": "8477846",
       "title": "iOS Engineer II, Government Products",
@@ -18644,38 +18779,6 @@
         "us"
       ],
       "firstSeen": "2026-12-01T15:50:21.564Z"
-    },
-    {
-      "id": "600d023f-734a-4d2b-a1cf-a4f47f711570",
-      "title": "Senior Data Engineer",
-      "location": "Remote, Ontario (+1 more)",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/thumbtack/600d023f-734a-4d2b-a1cf-a4f47f711570",
-      "postedAt": "2026-12-01T15:32:04.093Z",
-      "key": "thumbtack:600d023f-734a-4d2b-a1cf-a4f47f711570",
-      "company": "Thumbtack",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "canada"
-      ],
-      "firstSeen": "2026-12-01T15:40:20.589Z"
-    },
-    {
-      "id": "16396e5f-deb7-4bdc-a9ce-08f6af1a74ed",
-      "title": "Senior Data Engineer",
-      "location": "Remote, Ontario",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/thumbtack/16396e5f-deb7-4bdc-a9ce-08f6af1a74ed",
-      "postedAt": "2026-12-01T15:32:01.429Z",
-      "key": "thumbtack:16396e5f-deb7-4bdc-a9ce-08f6af1a74ed",
-      "company": "Thumbtack",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "canada"
-      ],
-      "firstSeen": "2026-12-01T15:40:20.589Z"
     },
     {
       "id": "8383352",
