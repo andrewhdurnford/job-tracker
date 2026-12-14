@@ -1,10 +1,11 @@
 {
-  "generatedAt": "2026-12-14T17:30:31.678Z",
+  "generatedAt": "2026-12-14T17:40:23.524Z",
   "bootstrap": false,
-  "lastRunNewCount": 2,
+  "lastRunNewCount": 3,
   "newKeys": [
-    "asana:8316267",
-    "handshake:0c8bf209-317f-4c01-ae18-c9a97ab70de9"
+    "encord:4a170d89-a286-45b9-af0c-6891a3c2c35b",
+    "harvey:00e4fffc-b066-4f5b-a829-2aa0b1061614",
+    "lattice:8921160002"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -13,7 +14,7 @@
   "levelCounts": {
     "intern": 87,
     "new-grad": 6,
-    "experienced": 2010
+    "experienced": 2012
   },
   "companies": [
     {
@@ -594,7 +595,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1573,7 +1574,7 @@
     {
       "name": "Encord",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -2175,7 +2176,7 @@
     {
       "name": "Harvey",
       "ok": true,
-      "jobCount": 10,
+      "jobCount": 11,
       "error": null,
       "stale": false
     },
@@ -2700,7 +2701,7 @@
     {
       "name": "Lattice",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -4338,7 +4339,7 @@
     {
       "name": "Samsara",
       "ok": true,
-      "jobCount": 4,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -5681,10 +5682,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5702,6 +5703,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "4a170d89-a286-45b9-af0c-6891a3c2c35b",
+      "title": "Senior Site Reliability Engineer",
+      "location": "San Francisco (+1 more)",
+      "team": "Core Engineering",
+      "url": "https://jobs.ashbyhq.com/encord/4a170d89-a286-45b9-af0c-6891a3c2c35b",
+      "postedAt": "2026-12-14T17:34:43.021Z",
+      "key": "encord:4a170d89-a286-45b9-af0c-6891a3c2c35b",
+      "company": "Encord",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-14T17:40:23.524Z"
+    },
+    {
+      "id": "00e4fffc-b066-4f5b-a829-2aa0b1061614",
+      "title": "Staff Software Engineer, Applied AI",
+      "location": "New York",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/harvey/00e4fffc-b066-4f5b-a829-2aa0b1061614",
+      "postedAt": "2026-12-14T17:33:07.241Z",
+      "key": "harvey:00e4fffc-b066-4f5b-a829-2aa0b1061614",
+      "company": "Harvey",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-14T17:40:23.524Z"
+    },
     {
       "id": "0c8bf209-317f-4c01-ae18-c9a97ab70de9",
       "title": "Senior Staff Software Engineer, AI Developer Platform",
@@ -13294,6 +13327,22 @@
       "firstSeen": "2026-12-04T23:10:18.635Z"
     },
     {
+      "id": "8921160002",
+      "title": "Senior Security Engineer - Governance, Risk & Compliance",
+      "location": "Remote - Canada",
+      "team": null,
+      "url": "https://lattice.com/job?gh_jid=8921160002",
+      "postedAt": "2026-12-04T22:55:58.000Z",
+      "key": "lattice:8921160002",
+      "company": "Lattice",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-14T17:40:23.524Z"
+    },
+    {
       "id": "d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b",
       "title": "Data Scientist, Experimentation Partnerships",
       "location": "San Francisco",
@@ -13776,7 +13825,7 @@
     },
     {
       "id": "a28dd8b4-f90c-4a9c-945c-57536e5ce5b1",
-      "title": "Senior Mission Integration Engineer, Solutions",
+      "title": "Sr. Mission Integration Engineer",
       "location": "Denver, CO",
       "team": "Engineering",
       "url": "https://jobs.ashbyhq.com/quindar/a28dd8b4-f90c-4a9c-945c-57536e5ce5b1",
@@ -31702,22 +31751,6 @@
         "us"
       ],
       "firstSeen": "2026-11-14T20:20:23.547Z"
-    },
-    {
-      "id": "8387609",
-      "title": "Sr Software Engineer I/II, Operational AI",
-      "location": "Remote - Canada",
-      "team": null,
-      "url": "https://www.samsara.com/company/careers/roles/8387609?gh_jid=8387609",
-      "postedAt": "2026-11-14T17:32:25.000Z",
-      "key": "samsara:8387609",
-      "company": "Samsara",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "canada"
-      ],
-      "firstSeen": "2026-11-14T17:40:21.463Z"
     },
     {
       "id": "5290321007",
