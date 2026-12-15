@@ -1,18 +1,22 @@
 {
-  "generatedAt": "2026-12-15T21:40:21.792Z",
+  "generatedAt": "2026-12-15T21:50:19.412Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 5,
   "newKeys": [
-    "cape:80f1c4de-8597-4ebc-9b02-4c898dac5f28"
+    "Capital One:R1007767",
+    "cobot:e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a",
+    "cohere:1fa01a03-9253-4f62-8f10-0fe368b38cb9",
+    "instacart:8488077",
+    "instacart:8488078"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
-    "intern": 95,
+    "intern": 96,
     "new-grad": 6,
-    "experienced": 2092
+    "experienced": 2096
   },
   "companies": [
     {
@@ -353,10 +357,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -788,7 +792,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 144,
+      "jobCount": 145,
       "error": null,
       "stale": false
     },
@@ -1026,7 +1030,7 @@
     {
       "name": "Cobot",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -1047,7 +1051,7 @@
     {
       "name": "Cohere",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -1319,10 +1323,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -2419,7 +2423,7 @@
     {
       "name": "Instacart",
       "ok": true,
-      "jobCount": 17,
+      "jobCount": 19,
       "error": null,
       "stale": false
     },
@@ -4434,10 +4438,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -4728,10 +4732,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -5680,10 +5684,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5701,6 +5705,86 @@
     }
   ],
   "jobs": [
+    {
+      "id": "R1007767",
+      "title": "Full-stack Engineer 4",
+      "location": "New York, NY",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Full-stack-Engineer-4_R1007767-2",
+      "postedAt": "2026-12-15T21:50:22.805Z",
+      "key": "Capital One:R1007767",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-15T21:50:19.412Z"
+    },
+    {
+      "id": "8488078",
+      "title": "Senior Engineering Manager, ML Infrastructure & Generative AI Platform",
+      "location": "Canada - Remote (ON, AB, BC, or NS Only)",
+      "team": null,
+      "url": "https://instacart.careers/job/?gh_jid=8488078",
+      "postedAt": "2026-12-15T21:49:21.000Z",
+      "key": "instacart:8488078",
+      "company": "Instacart",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-15T21:50:19.412Z"
+    },
+    {
+      "id": "8488077",
+      "title": "Senior Engineering Manager, ML Infrastructure & Generative AI Platform",
+      "location": "United States - Remote",
+      "team": null,
+      "url": "https://instacart.careers/job/?gh_jid=8488077",
+      "postedAt": "2026-12-15T21:49:19.000Z",
+      "key": "instacart:8488077",
+      "company": "Instacart",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-15T21:50:19.412Z"
+    },
+    {
+      "id": "1fa01a03-9253-4f62-8f10-0fe368b38cb9",
+      "title": "Forward Deployed Engineer, Agentic Platform",
+      "location": "San Francisco (+1 more)",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/cohere/1fa01a03-9253-4f62-8f10-0fe368b38cb9",
+      "postedAt": "2026-12-15T21:48:45.875Z",
+      "key": "cohere:1fa01a03-9253-4f62-8f10-0fe368b38cb9",
+      "company": "Cohere",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-15T21:50:19.412Z"
+    },
+    {
+      "id": "e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a",
+      "title": "SWE Intern, Platform",
+      "location": "Santa Clara",
+      "team": "Software Engineering",
+      "url": "https://jobs.ashbyhq.com/cobot/e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a",
+      "postedAt": "2026-12-15T21:47:36.655Z",
+      "key": "cobot:e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a",
+      "company": "Cobot",
+      "level": "intern",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-15T21:50:19.412Z"
+    },
     {
       "id": "80f1c4de-8597-4ebc-9b02-4c898dac5f28",
       "title": "Senior Software Engineer, Mobile Core",
