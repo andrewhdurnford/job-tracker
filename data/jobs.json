@@ -1,10 +1,8 @@
 {
-  "generatedAt": "2026-12-15T00:40:20.279Z",
+  "generatedAt": "2026-12-15T00:50:24.975Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
-  "newKeys": [
-    "Capital One:R1005870"
-  ],
+  "lastRunNewCount": 0,
+  "newKeys": [],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -12,7 +10,7 @@
   "levelCounts": {
     "intern": 93,
     "new-grad": 6,
-    "experienced": 2059
+    "experienced": 2058
   },
   "companies": [
     {
@@ -353,10 +351,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -1319,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4232,7 +4230,7 @@
     {
       "name": "Robinhood",
       "ok": true,
-      "jobCount": 27,
+      "jobCount": 26,
       "error": null,
       "stale": false
     },
@@ -5732,22 +5730,6 @@
         "us"
       ],
       "firstSeen": "2026-12-15T00:10:32.766Z"
-    },
-    {
-      "id": "8417431",
-      "title": "Senior Software Engineer",
-      "location": "New York, NY",
-      "team": null,
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8417431?t=gh_src=&gh_jid=8417431",
-      "postedAt": "2026-12-14T23:47:18.000Z",
-      "key": "robinhood:8417431",
-      "company": "Robinhood",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-14T23:50:23.947Z"
     },
     {
       "id": "8477816",
