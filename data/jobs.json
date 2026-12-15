@@ -1,12 +1,9 @@
 {
-  "generatedAt": "2026-12-15T23:40:20.089Z",
+  "generatedAt": "2026-12-15T23:50:25.313Z",
   "bootstrap": false,
-  "lastRunNewCount": 4,
+  "lastRunNewCount": 1,
   "newKeys": [
-    "decagon:36a16618-abdc-41bd-80f6-a1203e38026b",
-    "gusto:8417534",
-    "Remitly:R_107141",
-    "sofi:8236399003"
+    "cohere:35d85b09-5ba2-4855-87b0-eb195e2b6f91"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -15,7 +12,7 @@
   "levelCounts": {
     "intern": 96,
     "new-grad": 11,
-    "experienced": 2109
+    "experienced": 2110
   },
   "companies": [
     {
@@ -1050,7 +1047,7 @@
     {
       "name": "Cohere",
       "ok": true,
-      "jobCount": 4,
+      "jobCount": 5,
       "error": null,
       "stale": false
     },
@@ -1322,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4136,10 +4133,10 @@
     },
     {
       "name": "Remitly",
-      "ok": true,
+      "ok": false,
       "jobCount": 24,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Remora",
@@ -4437,10 +4434,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Sesame",
@@ -5704,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "35d85b09-5ba2-4855-87b0-eb195e2b6f91",
+      "title": "Forward Deployed Engineer - Product Infra - Performance",
+      "location": "Canada (+1 more)",
+      "team": "Infrastructure",
+      "url": "https://jobs.ashbyhq.com/cohere/35d85b09-5ba2-4855-87b0-eb195e2b6f91",
+      "postedAt": "2026-12-15T23:44:17.883Z",
+      "key": "cohere:35d85b09-5ba2-4855-87b0-eb195e2b6f91",
+      "company": "Cohere",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-15T23:50:25.313Z"
+    },
     {
       "id": "8236399003",
       "title": "Staff Software Engineer, Data Platforms - Cost Optimization",
