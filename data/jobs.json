@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-15T16:30:26.524Z",
+  "generatedAt": "2026-12-15T16:40:21.900Z",
   "bootstrap": false,
   "lastRunNewCount": 3,
   "newKeys": [
-    "alpaca:6293312004",
-    "bridgebio:5324569007",
-    "sanity:bb516339-a870-46ea-8bce-5a465774e945"
+    "reflectionai:af9706e4-0bcb-45cf-ac72-b6150875c12b",
+    "spacex:8985662002",
+    "zscaler:5327396007"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -14,7 +14,7 @@
   "levelCounts": {
     "intern": 93,
     "new-grad": 6,
-    "experienced": 2071
+    "experienced": 2074
   },
   "companies": [
     {
@@ -1321,10 +1321,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4122,7 +4122,7 @@
     {
       "name": "Reflection AI",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -4436,10 +4436,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -4696,7 +4696,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 247,
+      "jobCount": 248,
       "error": null,
       "stale": false
     },
@@ -5690,7 +5690,7 @@
     {
       "name": "Zscaler",
       "ok": true,
-      "jobCount": 19,
+      "jobCount": 20,
       "error": null,
       "stale": false
     },
@@ -5703,6 +5703,54 @@
     }
   ],
   "jobs": [
+    {
+      "id": "5327396007",
+      "title": "Sr. Site Reliability Engineer-Federal, Security Clearance",
+      "location": "Denver, Colorado, USA",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5327396007",
+      "postedAt": "2026-12-15T16:36:19.000Z",
+      "key": "zscaler:5327396007",
+      "company": "Zscaler",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-15T16:40:21.900Z"
+    },
+    {
+      "id": "8985662002",
+      "title": "Software Engineer, Ground Network Systems (Starlink)",
+      "location": "Redmond, WA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8985662002?gh_jid=8985662002",
+      "postedAt": "2026-12-15T16:33:59.000Z",
+      "key": "spacex:8985662002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-15T16:40:21.900Z"
+    },
+    {
+      "id": "af9706e4-0bcb-45cf-ac72-b6150875c12b",
+      "title": "MTS, IT Engineer",
+      "location": "San Francisco, CA (+1 more)",
+      "team": "Security",
+      "url": "https://jobs.ashbyhq.com/reflectionai/af9706e4-0bcb-45cf-ac72-b6150875c12b",
+      "postedAt": "2026-12-15T16:32:01.114Z",
+      "key": "reflectionai:af9706e4-0bcb-45cf-ac72-b6150875c12b",
+      "company": "Reflection AI",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-15T16:40:21.900Z"
+    },
     {
       "id": "6293312004",
       "title": "Developer Relations Manager, Trading API",
