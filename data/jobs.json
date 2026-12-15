@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-15T17:20:20.794Z",
+  "generatedAt": "2026-12-15T17:30:33.748Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "genesis:b0852329-0862-4a02-85d1-e1806282b246"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 93,
     "new-grad": 6,
-    "experienced": 2072
+    "experienced": 2073
   },
   "companies": [
     {
@@ -351,10 +353,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -1317,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -1934,7 +1936,7 @@
     {
       "name": "Genesis Molecular AI",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -4432,10 +4434,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "b0852329-0862-4a02-85d1-e1806282b246",
+      "title": "Deployment Platform Engineer",
+      "location": "San Carlos, CA",
+      "team": "Deployment",
+      "url": "https://jobs.ashbyhq.com/genesis/b0852329-0862-4a02-85d1-e1806282b246",
+      "postedAt": "2026-12-15T17:29:44.810Z",
+      "key": "genesis:b0852329-0862-4a02-85d1-e1806282b246",
+      "company": "Genesis Molecular AI",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-15T17:30:33.748Z"
+    },
     {
       "id": "5327400007",
       "title": "Sr. Staff Site Reliability Engineer-Federal, Security Clearance",
@@ -31329,7 +31347,7 @@
     {
       "id": "0547cf3a-856f-4db2-8307-73db634c4096",
       "title": "Full-Stack Engineer - ElevenMusic",
-      "location": "Remote (+5 more)",
+      "location": "Remote (+4 more)",
       "team": "ElevenMusic",
       "url": "https://jobs.ashbyhq.com/ElevenLabs/0547cf3a-856f-4db2-8307-73db634c4096",
       "postedAt": "2026-11-17T16:00:05.862Z",
