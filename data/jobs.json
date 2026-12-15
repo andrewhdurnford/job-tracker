@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-15T02:10:19.955Z",
+  "generatedAt": "2026-12-15T02:20:33.163Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "openai:e9551d67-d247-483f-8e5b-1d6002ce9f3a"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 93,
     "new-grad": 6,
-    "experienced": 2058
+    "experienced": 2059
   },
   "companies": [
     {
@@ -351,10 +353,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -3509,7 +3511,7 @@
     {
       "name": "OpenAI",
       "ok": true,
-      "jobCount": 63,
+      "jobCount": 64,
       "error": null,
       "stale": false
     },
@@ -4432,10 +4434,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -5678,10 +5680,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "e9551d67-d247-483f-8e5b-1d6002ce9f3a",
+      "title": "Data Engineer, Capacity Analysis & Tooling",
+      "location": "San Francisco",
+      "team": "Analytics",
+      "url": "https://jobs.ashbyhq.com/openai/e9551d67-d247-483f-8e5b-1d6002ce9f3a",
+      "postedAt": "2026-12-15T02:09:26.891Z",
+      "key": "openai:e9551d67-d247-483f-8e5b-1d6002ce9f3a",
+      "company": "OpenAI",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-15T02:20:33.163Z"
+    },
     {
       "id": "b3b0d1b8-80f3-41af-89f5-f5dbac039411",
       "title": "Software Engineer, API SDK",
