@@ -1,16 +1,18 @@
 {
-  "generatedAt": "2026-12-15T00:00:33.068Z",
+  "generatedAt": "2026-12-15T00:10:32.766Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "DocuSign:30499"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
-    "intern": 92,
+    "intern": 93,
     "new-grad": 6,
-    "experienced": 2059
+    "experienced": 2058
   },
   "companies": [
     {
@@ -1317,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -1423,7 +1425,7 @@
     {
       "name": "DocuSign",
       "ok": true,
-      "jobCount": 12,
+      "jobCount": 13,
       "error": null,
       "stale": false
     },
@@ -3509,7 +3511,7 @@
     {
       "name": "OpenAI",
       "ok": true,
-      "jobCount": 63,
+      "jobCount": 62,
       "error": null,
       "stale": false
     },
@@ -4432,10 +4434,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -5700,6 +5702,22 @@
   ],
   "jobs": [
     {
+      "id": "30499",
+      "title": "Software Engineer Intern",
+      "location": "US-Seattle-3rd",
+      "team": "University",
+      "url": "https://uscareers-docusign.icims.com/jobs/30499/login",
+      "postedAt": "2026-12-15T00:02:00.000Z",
+      "key": "DocuSign:30499",
+      "company": "DocuSign",
+      "level": "intern",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-15T00:10:32.766Z"
+    },
+    {
       "id": "8417431",
       "title": "Senior Software Engineer",
       "location": "New York, NY",
@@ -6084,22 +6102,6 @@
         "us"
       ],
       "firstSeen": "2026-12-14T21:50:21.497Z"
-    },
-    {
-      "id": "579595e5-0b16-485e-b7c5-102fc7467def",
-      "title": "Data Engineer, People Innovation Labs",
-      "location": "San Francisco",
-      "team": "People Innovation Labs",
-      "url": "https://jobs.ashbyhq.com/openai/579595e5-0b16-485e-b7c5-102fc7467def",
-      "postedAt": "2026-12-14T21:34:38.908Z",
-      "key": "openai:579595e5-0b16-485e-b7c5-102fc7467def",
-      "company": "OpenAI",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-14T21:40:21.324Z"
     },
     {
       "id": "8470346",
