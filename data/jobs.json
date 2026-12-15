@@ -1,10 +1,12 @@
 {
-  "generatedAt": "2026-12-15T23:30:25.785Z",
+  "generatedAt": "2026-12-15T23:40:20.089Z",
   "bootstrap": false,
-  "lastRunNewCount": 2,
+  "lastRunNewCount": 4,
   "newKeys": [
-    "billiontoone:4764908005",
-    "cohere:c0643e5b-41e0-468d-bec9-62f93eae841c"
+    "decagon:36a16618-abdc-41bd-80f6-a1203e38026b",
+    "gusto:8417534",
+    "Remitly:R_107141",
+    "sofi:8236399003"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -13,7 +15,7 @@
   "levelCounts": {
     "intern": 96,
     "new-grad": 11,
-    "experienced": 2105
+    "experienced": 2109
   },
   "companies": [
     {
@@ -783,7 +785,7 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -860,7 +862,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -937,7 +939,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1280,7 +1282,7 @@
       "name": "Cursor",
       "ok": false,
       "jobCount": 7,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1349,7 +1351,7 @@
     {
       "name": "Decagon",
       "ok": true,
-      "jobCount": 8,
+      "jobCount": 9,
       "error": null,
       "stale": false
     },
@@ -2105,7 +2107,7 @@
     {
       "name": "Gusto",
       "ok": true,
-      "jobCount": 9,
+      "jobCount": 10,
       "error": null,
       "stale": false
     },
@@ -4134,10 +4136,10 @@
     },
     {
       "name": "Remitly",
-      "ok": false,
-      "jobCount": 23,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "ok": true,
+      "jobCount": 24,
+      "error": null,
+      "stale": false
     },
     {
       "name": "Remora",
@@ -4435,10 +4437,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -4660,7 +4662,7 @@
     {
       "name": "SoFi",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -5702,6 +5704,54 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8236399003",
+      "title": "Staff Software Engineer, Data Platforms - Cost Optimization",
+      "location": "CA - San Francisco; WA - Seattle; UT - Cottonwood Heights",
+      "team": null,
+      "url": "https://sofi.com/careers/job/8236399003?gh_jid=8236399003",
+      "postedAt": "2026-12-15T23:40:11.000Z",
+      "key": "sofi:8236399003",
+      "company": "SoFi",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-15T23:40:20.089Z"
+    },
+    {
+      "id": "8417534",
+      "title": "Senior Software Engineer, AI Security (Enterprise Security)",
+      "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8417534",
+      "postedAt": "2026-12-15T23:36:37.000Z",
+      "key": "gusto:8417534",
+      "company": "Gusto",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-15T23:40:20.089Z"
+    },
+    {
+      "id": "36a16618-abdc-41bd-80f6-a1203e38026b",
+      "title": "Staff Software Engineer, Platform Security",
+      "location": "San Francisco",
+      "team": "Security",
+      "url": "https://jobs.ashbyhq.com/decagon/36a16618-abdc-41bd-80f6-a1203e38026b",
+      "postedAt": "2026-12-15T23:35:25.639Z",
+      "key": "decagon:36a16618-abdc-41bd-80f6-a1203e38026b",
+      "company": "Decagon",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-15T23:40:20.089Z"
+    },
     {
       "id": "4764908005",
       "title": "Senior Software Engineer",
@@ -7050,6 +7100,22 @@
         "us"
       ],
       "firstSeen": "2026-12-14T23:50:23.947Z"
+    },
+    {
+      "id": "R_107141",
+      "title": "Software Development Engineer II, Regional Experience",
+      "location": "Seattle, Washington United States",
+      "team": null,
+      "url": "https://remitly.wd5.myworkdayjobs.com/en-US/Remitly_Careers/job/Seattle-Washington-United-States/Software-Development-Engineer-II--Regional-Experience_R_107141",
+      "postedAt": "2026-12-14T23:40:23.142Z",
+      "key": "Remitly:R_107141",
+      "company": "Remitly",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-15T23:40:20.089Z"
     },
     {
       "id": "8477674",
