@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T18:20:21.384Z",
+  "generatedAt": "2026-12-15T18:30:25.181Z",
   "bootstrap": false,
   "lastRunNewCount": 1,
   "newKeys": [
-    "okta:8486261"
+    "zscaler:5327644007"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +12,7 @@
   "levelCounts": {
     "intern": 93,
     "new-grad": 6,
-    "experienced": 2075
+    "experienced": 2076
   },
   "companies": [
     {
@@ -593,7 +593,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -782,7 +782,7 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -859,7 +859,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -4434,10 +4434,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Sesame",
@@ -5688,7 +5688,7 @@
     {
       "name": "Zscaler",
       "ok": true,
-      "jobCount": 21,
+      "jobCount": 22,
       "error": null,
       "stale": false
     },
@@ -5701,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "5327644007",
+      "title": "Staff Site Reliability Engineer-Federal, Security Clearance",
+      "location": "Denver, Colorado, USA",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5327644007",
+      "postedAt": "2026-12-15T18:29:50.000Z",
+      "key": "zscaler:5327644007",
+      "company": "Zscaler",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-15T18:30:25.181Z"
+    },
     {
       "id": "8486261",
       "title": "Senior Site Reliability Engineer (Auth0)",
