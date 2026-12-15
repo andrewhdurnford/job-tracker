@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-15T20:00:31.274Z",
+  "generatedAt": "2026-12-15T20:10:25.427Z",
   "bootstrap": false,
   "lastRunNewCount": 2,
   "newKeys": [
-    "Capital One:R1001484",
-    "spacex:8987261002"
+    "robinhood:8348044",
+    "snowflake:ec3a2950-4e2d-4bc5-a4cf-361e44cfc333"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -13,7 +13,7 @@
   "levelCounts": {
     "intern": 93,
     "new-grad": 6,
-    "experienced": 2080
+    "experienced": 2082
   },
   "companies": [
     {
@@ -4233,7 +4233,7 @@
     {
       "name": "Robinhood",
       "ok": true,
-      "jobCount": 28,
+      "jobCount": 29,
       "error": null,
       "stale": false
     },
@@ -4639,7 +4639,7 @@
     {
       "name": "Snowflake",
       "ok": true,
-      "jobCount": 25,
+      "jobCount": 26,
       "error": null,
       "stale": false
     },
@@ -5639,10 +5639,10 @@
     },
     {
       "name": "Zendesk",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zerocater",
@@ -5681,10 +5681,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5702,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8348044",
+      "title": "Applications Engineer, Corporate Systems",
+      "location": "Menlo Park, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8348044?t=gh_src=&gh_jid=8348044",
+      "postedAt": "2026-12-15T20:04:42.000Z",
+      "key": "robinhood:8348044",
+      "company": "Robinhood",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-15T20:10:25.427Z"
+    },
+    {
+      "id": "ec3a2950-4e2d-4bc5-a4cf-361e44cfc333",
+      "title": "Software Engineering Manager - Storage",
+      "location": "US-WA-Bellevue",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/snowflake/ec3a2950-4e2d-4bc5-a4cf-361e44cfc333",
+      "postedAt": "2026-12-15T20:01:48.357Z",
+      "key": "snowflake:ec3a2950-4e2d-4bc5-a4cf-361e44cfc333",
+      "company": "Snowflake",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-15T20:10:25.427Z"
+    },
     {
       "id": "R1001484",
       "title": "Full-stack Engineer 5",
