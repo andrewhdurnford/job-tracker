@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T20:40:20.401Z",
+  "generatedAt": "2026-12-15T20:50:27.013Z",
   "bootstrap": false,
   "lastRunNewCount": 1,
   "newKeys": [
-    "mongodb:8383896"
+    "reddit:8477534"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +12,7 @@
   "levelCounts": {
     "intern": 93,
     "new-grad": 6,
-    "experienced": 2084
+    "experienced": 2085
   },
   "companies": [
     {
@@ -593,7 +593,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -782,7 +782,7 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -859,7 +859,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -936,7 +936,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1319,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -4106,7 +4106,7 @@
     {
       "name": "Reddit",
       "ok": true,
-      "jobCount": 13,
+      "jobCount": 14,
       "error": null,
       "stale": false
     },
@@ -4434,10 +4434,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Sesame",
@@ -5638,10 +5638,10 @@
     },
     {
       "name": "Zendesk",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Zerocater",
@@ -5680,10 +5680,10 @@
     },
     {
       "name": "Zoom",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Zscaler",
@@ -5701,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8477534",
+      "title": "Staff Machine Learning Engineer, Ads",
+      "location": "Remote - United States",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8477534",
+      "postedAt": "2026-12-15T20:50:20.000Z",
+      "key": "reddit:8477534",
+      "company": "Reddit",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-15T20:50:27.013Z"
+    },
     {
       "id": "8383896",
       "title": "Software Engineer 2, Atlas Growth Partner Integrations",
@@ -8385,7 +8401,7 @@
     },
     {
       "id": "8e222954-261c-41b8-ab71-340a78309dac",
-      "title": "Engineering Manager - Foundations",
+      "title": "Lead Backend Engineer - Foundations",
       "location": "Seattle, WA (+1 more)",
       "team": "Engineering",
       "url": "https://jobs.ashbyhq.com/runetech/8e222954-261c-41b8-ab71-340a78309dac",
