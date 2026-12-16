@@ -1,9 +1,10 @@
 {
-  "generatedAt": "2026-12-15T23:50:25.313Z",
+  "generatedAt": "2026-12-16T00:00:30.236Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 2,
   "newKeys": [
-    "cohere:35d85b09-5ba2-4855-87b0-eb195e2b6f91"
+    "brettonai:4216c365-eaff-4334-9e17-1554d8db80d3",
+    "brettonai:26419ad7-1ed2-4856-b8ca-dc1207be29a2"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +13,7 @@
   "levelCounts": {
     "intern": 96,
     "new-grad": 11,
-    "experienced": 2110
+    "experienced": 2112
   },
   "companies": [
     {
@@ -704,7 +705,7 @@
     {
       "name": "Bretton AI",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -4434,10 +4435,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -5701,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "26419ad7-1ed2-4856-b8ca-dc1207be29a2",
+      "title": "Founding Research Engineer, Synthetic Data and Post-Training",
+      "location": "San Francisco, CA",
+      "team": "Engineering ",
+      "url": "https://jobs.ashbyhq.com/brettonai/26419ad7-1ed2-4856-b8ca-dc1207be29a2",
+      "postedAt": "2026-12-15T23:54:48.048Z",
+      "key": "brettonai:26419ad7-1ed2-4856-b8ca-dc1207be29a2",
+      "company": "Bretton AI",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T00:00:30.236Z"
+    },
+    {
+      "id": "4216c365-eaff-4334-9e17-1554d8db80d3",
+      "title": "Software Engineer, Infrastructure",
+      "location": "San Francisco, CA",
+      "team": "Engineering ",
+      "url": "https://jobs.ashbyhq.com/brettonai/4216c365-eaff-4334-9e17-1554d8db80d3",
+      "postedAt": "2026-12-15T23:52:51.715Z",
+      "key": "brettonai:4216c365-eaff-4334-9e17-1554d8db80d3",
+      "company": "Bretton AI",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T00:00:30.236Z"
+    },
     {
       "id": "35d85b09-5ba2-4855-87b0-eb195e2b6f91",
       "title": "Forward Deployed Engineer - Product Infra - Performance",
