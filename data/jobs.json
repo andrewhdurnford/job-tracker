@@ -1,8 +1,11 @@
 {
-  "generatedAt": "2026-12-16T18:10:25.377Z",
+  "generatedAt": "2026-12-16T18:20:24.623Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 2,
+  "newKeys": [
+    "cerebras:cf45f13c-b6a9-4df2-b6c3-eefea14a024f",
+    "robinhood:8476413"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +13,7 @@
   "levelCounts": {
     "intern": 101,
     "new-grad": 11,
-    "experienced": 2119
+    "experienced": 2120
   },
   "companies": [
     {
@@ -351,10 +354,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -863,7 +866,7 @@
     {
       "name": "Cerebras Systems",
       "ok": true,
-      "jobCount": 10,
+      "jobCount": 11,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1320,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4230,7 +4233,7 @@
     {
       "name": "Robinhood",
       "ok": true,
-      "jobCount": 29,
+      "jobCount": 30,
       "error": null,
       "stale": false
     },
@@ -4432,10 +4435,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -4797,7 +4800,7 @@
     {
       "name": "Stripe",
       "ok": true,
-      "jobCount": 14,
+      "jobCount": 13,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5702,39 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8476413",
+      "title": "Senior Software Engineer Web, Crypto Transfers ",
+      "location": "Menlo Park, CA; New York, NY",
+      "team": null,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8476413?t=gh_src=&gh_jid=8476413",
+      "postedAt": "2026-12-16T18:13:51.000Z",
+      "key": "robinhood:8476413",
+      "company": "Robinhood",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T18:20:24.623Z"
+    },
+    {
+      "id": "cf45f13c-b6a9-4df2-b6c3-eefea14a024f",
+      "title": "Senior Inference ML API SDET",
+      "location": "Sunnyvale, CA (+1 more)",
+      "team": "Inference Service",
+      "url": "https://jobs.ashbyhq.com/cerebras/cf45f13c-b6a9-4df2-b6c3-eefea14a024f",
+      "postedAt": "2026-12-16T18:13:43.603Z",
+      "key": "cerebras:cf45f13c-b6a9-4df2-b6c3-eefea14a024f",
+      "company": "Cerebras Systems",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us",
+        "canada"
+      ],
+      "firstSeen": "2026-12-16T18:20:24.623Z"
+    },
     {
       "id": "8488643",
       "title": "Senior Software Engineer, Agentic Trading.",
@@ -30388,22 +30424,6 @@
         "remote"
       ],
       "firstSeen": "2026-11-19T14:40:18.808Z"
-    },
-    {
-      "id": "8317310",
-      "title": "Engineering Manager, Stream Analytics",
-      "location": "US-Remote",
-      "team": "8127 Core Infrastructure",
-      "url": "https://stripe.com/jobs/search?gh_jid=8317310",
-      "postedAt": "2026-11-19T14:23:56.000Z",
-      "key": "stripe:8317310",
-      "company": "Stripe",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-09T19:10:19.367Z"
     },
     {
       "id": "4a9e0649-a925-4b25-914d-1eea058a3e01",
