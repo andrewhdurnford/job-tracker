@@ -1,10 +1,9 @@
 {
-  "generatedAt": "2026-12-16T19:28:10.060Z",
+  "generatedAt": "2026-12-16T19:30:28.691Z",
   "bootstrap": false,
-  "lastRunNewCount": 2,
+  "lastRunNewCount": 1,
   "newKeys": [
-    "gusto:8417522",
-    "mercor:ae344099-3fde-4027-bfde-f953db8b4728"
+    "flexport:8490141"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -594,7 +593,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1818,7 +1817,7 @@
     {
       "name": "Flexport",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -2951,10 +2950,10 @@
     },
     {
       "name": "Meesho",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Melio",
@@ -5066,7 +5065,7 @@
     {
       "name": "Thinking Machines Lab",
       "ok": true,
-      "jobCount": 9,
+      "jobCount": 8,
       "error": null,
       "stale": false
     },
@@ -5702,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8490141",
+      "title": "Security Engineer, Product Security",
+      "location": "Bellevue, Washington, United States",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8490141",
+      "postedAt": "2026-12-16T19:30:21.000Z",
+      "key": "flexport:8490141",
+      "company": "Flexport",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T19:30:28.691Z"
+    },
     {
       "id": "ae344099-3fde-4027-bfde-f953db8b4728",
       "title": "Software Engineer, Frontier Data Products ",
@@ -33823,22 +33838,6 @@
         "us"
       ],
       "firstSeen": "2026-11-16T19:50:18.940Z"
-    },
-    {
-      "id": "3882fc2b-6d28-4498-b6e3-ef53e22f8f03",
-      "title": "Software Engineer, Frameworks & Libraries",
-      "location": "San Francisco (+1 more)",
-      "team": "Core Engineering",
-      "url": "https://jobs.ashbyhq.com/ThinkingMachines/3882fc2b-6d28-4498-b6e3-ef53e22f8f03",
-      "postedAt": "2026-11-16T19:30:04.035Z",
-      "key": "thinkingmachines:3882fc2b-6d28-4498-b6e3-ef53e22f8f03",
-      "company": "Thinking Machines Lab",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T19:40:22.043Z"
     },
     {
       "id": "b7f12834-78d2-424d-bf83-0c942815fbf7",
