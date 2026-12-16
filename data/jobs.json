@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:10:20.787Z",
+  "generatedAt": "2026-12-16T15:20:24.087Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 101,
     "new-grad": 11,
-    "experienced": 2121
+    "experienced": 2119
   },
   "companies": [
     {
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -1753,7 +1753,7 @@
       "name": "Finvest",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -4432,10 +4432,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -5021,7 +5021,7 @@
     {
       "name": "Temporal",
       "ok": true,
-      "jobCount": 11,
+      "jobCount": 10,
       "error": null,
       "stale": false
     },
@@ -5252,7 +5252,7 @@
     {
       "name": "UiPath",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -5678,10 +5678,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -33740,22 +33740,6 @@
       "firstSeen": "2026-11-16T15:50:23.482Z"
     },
     {
-      "id": "dd862627-1663-414d-9820-3f05bfbd9a8a",
-      "title": "Staff Enterprise Security Engineer",
-      "location": "United States (Remote)",
-      "team": "Security",
-      "url": "https://jobs.ashbyhq.com/temporal/dd862627-1663-414d-9820-3f05bfbd9a8a",
-      "postedAt": "2026-11-16T15:15:16.718Z",
-      "key": "temporal:dd862627-1663-414d-9820-3f05bfbd9a8a",
-      "company": "Temporal",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T15:20:22.410Z"
-    },
-    {
       "id": "4ee99986-77ad-4113-8058-891d5cc7284a",
       "title": "Staff Software Engineer, AI Foundations (Agent Optimization) ",
       "location": "United States (Remote) (+2 more)",
@@ -33764,22 +33748,6 @@
       "postedAt": "2026-11-16T15:12:09.886Z",
       "key": "temporal:4ee99986-77ad-4113-8058-891d5cc7284a",
       "company": "Temporal",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T15:20:22.410Z"
-    },
-    {
-      "id": "733b5306-61f9-4320-904b-7e32fbdb32ac",
-      "title": "Senior Software Engineer",
-      "location": "Bellevue",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/uipath/733b5306-61f9-4320-904b-7e32fbdb32ac",
-      "postedAt": "2026-11-16T15:10:51.825Z",
-      "key": "uipath:733b5306-61f9-4320-904b-7e32fbdb32ac",
-      "company": "UiPath",
       "level": "experienced",
       "term": null,
       "regions": [
