@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16T17:40:26.093Z",
+  "generatedAt": "2026-12-16T17:50:24.341Z",
   "bootstrap": false,
   "lastRunNewCount": 3,
   "newKeys": [
-    "akunacapital:8403931",
-    "Capital One:R1001712",
-    "databricks:8980150002"
+    "reddit:8414951",
+    "spacex:8989101002",
+    "spacex:8983424002"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -14,7 +14,7 @@
   "levelCounts": {
     "intern": 101,
     "new-grad": 11,
-    "experienced": 2118
+    "experienced": 2119
   },
   "companies": [
     {
@@ -355,10 +355,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -1056,7 +1056,7 @@
     {
       "name": "Coinbase",
       "ok": true,
-      "jobCount": 18,
+      "jobCount": 17,
       "error": null,
       "stale": false
     },
@@ -1321,10 +1321,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4108,7 +4108,7 @@
     {
       "name": "Reddit",
       "ok": true,
-      "jobCount": 12,
+      "jobCount": 13,
       "error": null,
       "stale": false
     },
@@ -4436,10 +4436,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -4480,7 +4480,7 @@
       "name": "Shiru",
       "ok": false,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -4696,7 +4696,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 250,
+      "jobCount": 252,
       "error": null,
       "stale": false
     },
@@ -5682,15 +5682,15 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
       "ok": true,
-      "jobCount": 24,
+      "jobCount": 23,
       "error": null,
       "stale": false
     },
@@ -5703,6 +5703,54 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8414951",
+      "title": "Learning Architect, AI Readiness",
+      "location": "Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8414951",
+      "postedAt": "2026-12-16T17:48:11.000Z",
+      "key": "reddit:8414951",
+      "company": "Reddit",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T17:50:24.341Z"
+    },
+    {
+      "id": "8989101002",
+      "title": "Full Stack Analyst, Marketing",
+      "location": "New York City, NY",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8989101002?gh_jid=8989101002",
+      "postedAt": "2026-12-16T17:47:36.000Z",
+      "key": "spacex:8989101002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T17:50:24.341Z"
+    },
+    {
+      "id": "8983424002",
+      "title": "Full Stack Analyst, Marketing",
+      "location": "San Francisco, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8983424002?gh_jid=8983424002",
+      "postedAt": "2026-12-16T17:47:05.000Z",
+      "key": "spacex:8983424002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T17:50:24.341Z"
+    },
     {
       "id": "R1001712",
       "title": "Full-stack Engineer 4",
@@ -33678,38 +33726,6 @@
         "us"
       ],
       "firstSeen": "2026-11-16T18:22:08.155Z"
-    },
-    {
-      "id": "5263590007",
-      "title": "Staff Security Engineer (Identity & Access Systems)",
-      "location": "Santa Clara, California, USA",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5263590007",
-      "postedAt": "2026-11-16T17:42:58.000Z",
-      "key": "zscaler:5263590007",
-      "company": "Zscaler",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T17:50:20.979Z"
-    },
-    {
-      "id": "8237493",
-      "title": "Senior Software Engineer, Core Reliability",
-      "location": "Remote - USA",
-      "team": null,
-      "url": "https://www.coinbase.com/careers/positions/8237493?gh_jid=8237493",
-      "postedAt": "2026-11-16T17:42:11.000Z",
-      "key": "coinbase:8237493",
-      "company": "Coinbase",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T17:50:20.979Z"
     },
     {
       "id": "b7f12834-78d2-424d-bf83-0c942815fbf7",
