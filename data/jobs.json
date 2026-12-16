@@ -1,8 +1,11 @@
 {
-  "generatedAt": "2026-12-16T14:50:22.180Z",
+  "generatedAt": "2026-12-16T15:00:40.576Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 2,
+  "newKeys": [
+    "Capital One:R1007601",
+    "Capital One:R1007739"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +13,7 @@
   "levelCounts": {
     "intern": 101,
     "new-grad": 11,
-    "experienced": 2119
+    "experienced": 2121
   },
   "companies": [
     {
@@ -786,7 +789,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 145,
+      "jobCount": 147,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1320,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4726,10 +4729,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -5678,10 +5681,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5699,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "R1007601",
+      "title": "Enterprise Sales Development Representative - Capital One Software (Remote)",
+      "location": "2 Locations",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Enterprise-Sales-Development-Representative---Capital-One-Software--Remote-_R1007601-1",
+      "postedAt": "2026-12-16T15:00:43.056Z",
+      "key": "Capital One:R1007601",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "remote"
+      ],
+      "firstSeen": "2026-12-16T15:00:40.576Z"
+    },
+    {
+      "id": "R1007739",
+      "title": "Full-stack Engineer 4",
+      "location": "McLean, VA",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1007739-1",
+      "postedAt": "2026-12-16T15:00:43.056Z",
+      "key": "Capital One:R1007739",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T15:00:40.576Z"
+    },
     {
       "id": "8494049",
       "title": "Corporate Infrastructure Engineer lll",
