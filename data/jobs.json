@@ -1,9 +1,13 @@
 {
-  "generatedAt": "2026-12-16T20:00:31.809Z",
+  "generatedAt": "2026-12-16T20:10:29.975Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 5,
   "newKeys": [
-    "asana:8496458"
+    "elastic:8468914",
+    "flexport:8489274",
+    "robinhood:8469234",
+    "robinhood:8469457",
+    "robinhood:8469242"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +16,7 @@
   "levelCounts": {
     "intern": 101,
     "new-grad": 11,
-    "experienced": 2119
+    "experienced": 2123
   },
   "companies": [
     {
@@ -593,7 +597,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -782,7 +786,7 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -859,7 +863,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -936,7 +940,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1279,7 +1283,7 @@
       "name": "Cursor",
       "ok": false,
       "jobCount": 7,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1523,7 +1527,7 @@
     {
       "name": "Elastic",
       "ok": true,
-      "jobCount": 9,
+      "jobCount": 10,
       "error": null,
       "stale": false
     },
@@ -1817,7 +1821,7 @@
     {
       "name": "Flexport",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -3511,7 +3515,7 @@
     {
       "name": "OpenAI",
       "ok": true,
-      "jobCount": 64,
+      "jobCount": 63,
       "error": null,
       "stale": false
     },
@@ -4232,7 +4236,7 @@
     {
       "name": "Robinhood",
       "ok": true,
-      "jobCount": 31,
+      "jobCount": 34,
       "error": null,
       "stale": false
     },
@@ -5701,6 +5705,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8468914",
+      "title": "Principal Security Research Engineer, AI Security (Endpoint)",
+      "location": "United States",
+      "team": null,
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8468914&gh_jid=8468914",
+      "postedAt": "2026-12-16T20:03:36.000Z",
+      "key": "elastic:8468914",
+      "company": "Elastic",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T20:10:29.975Z"
+    },
+    {
+      "id": "8489274",
+      "title": "Security Engineer, Corporate Security",
+      "location": "Bellevue, Washington, United States",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8489274",
+      "postedAt": "2026-12-16T20:02:24.000Z",
+      "key": "flexport:8489274",
+      "company": "Flexport",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T20:10:29.975Z"
+    },
     {
       "id": "8496458",
       "title": "Senior Software Engineer, Product",
@@ -12948,6 +12984,54 @@
         "us"
       ],
       "firstSeen": "2026-12-09T18:30:25.209Z"
+    },
+    {
+      "id": "8469242",
+      "title": "Software Engineer ",
+      "location": "Bellevue, WA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8469242?t=gh_src=&gh_jid=8469242",
+      "postedAt": "2026-12-09T18:22:50.000Z",
+      "key": "robinhood:8469242",
+      "company": "Robinhood",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T20:10:29.975Z"
+    },
+    {
+      "id": "8469234",
+      "title": "Quality Engineer",
+      "location": "New York, NY",
+      "team": null,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8469234?t=gh_src=&gh_jid=8469234",
+      "postedAt": "2026-12-09T18:21:43.000Z",
+      "key": "robinhood:8469234",
+      "company": "Robinhood",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T20:10:29.975Z"
+    },
+    {
+      "id": "8469457",
+      "title": "Senior Machine Learning Engineer",
+      "location": "Menlo Park, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8469457?t=gh_src=&gh_jid=8469457",
+      "postedAt": "2026-12-09T18:13:45.000Z",
+      "key": "robinhood:8469457",
+      "company": "Robinhood",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T20:10:29.975Z"
     },
     {
       "id": "R1007039",
@@ -26710,7 +26794,7 @@
     },
     {
       "id": "4c637b38-63f5-4de9-a561-6d2777e2a273",
-      "title": "Quality Engineer ",
+      "title": "Quality Engineer - QMS",
       "location": "Austin, TX",
       "team": "Quality",
       "url": "https://jobs.ashbyhq.com/saronic/4c637b38-63f5-4de9-a561-6d2777e2a273",
@@ -33727,22 +33811,6 @@
         "us"
       ],
       "firstSeen": "2026-11-16T20:30:24.804Z"
-    },
-    {
-      "id": "be87a51f-067f-499c-a4df-97c145946ae6",
-      "title": "Applied AI Architect",
-      "location": "US - Remote",
-      "team": "Technical Success",
-      "url": "https://jobs.ashbyhq.com/openai/be87a51f-067f-499c-a4df-97c145946ae6",
-      "postedAt": "2026-11-16T20:06:36.497Z",
-      "key": "openai:be87a51f-067f-499c-a4df-97c145946ae6",
-      "company": "OpenAI",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T20:10:26.632Z"
     },
     {
       "id": "b7f12834-78d2-424d-bf83-0c942815fbf7",
