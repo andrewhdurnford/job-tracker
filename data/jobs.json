@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16T23:10:19.663Z",
+  "generatedAt": "2026-12-16T23:20:19.540Z",
   "bootstrap": false,
   "lastRunNewCount": 3,
   "newKeys": [
-    "instacart:8488275",
-    "multiplylabs:c193195b-e763-4908-9a81-07c05bf605ac",
-    "robinhood:8477126"
+    "multiplylabs:09a94738-a6cc-443a-82c3-b878d0e1d198",
+    "robinhood:8477132",
+    "zscaler:5328936007"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -14,7 +14,7 @@
   "levelCounts": {
     "intern": 102,
     "new-grad": 11,
-    "experienced": 2131
+    "experienced": 2133
   },
   "companies": [
     {
@@ -307,7 +307,7 @@
     {
       "name": "Anthropic",
       "ok": true,
-      "jobCount": 24,
+      "jobCount": 23,
       "error": null,
       "stale": false
     },
@@ -3156,7 +3156,7 @@
     {
       "name": "Multiply Labs",
       "ok": true,
-      "jobCount": 4,
+      "jobCount": 5,
       "error": null,
       "stale": false
     },
@@ -4234,7 +4234,7 @@
     {
       "name": "Robinhood",
       "ok": true,
-      "jobCount": 43,
+      "jobCount": 44,
       "error": null,
       "stale": false
     },
@@ -4436,10 +4436,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Sesame",
@@ -5690,7 +5690,7 @@
     {
       "name": "Zscaler",
       "ok": true,
-      "jobCount": 23,
+      "jobCount": 24,
       "error": null,
       "stale": false
     },
@@ -5703,6 +5703,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "5328936007",
+      "title": "Sr Staff Site Reliability Engineer, Cloud Infrastructure & Operations",
+      "location": "Santa Clara, California, USA",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5328936007",
+      "postedAt": "2026-12-16T23:16:20.000Z",
+      "key": "zscaler:5328936007",
+      "company": "Zscaler",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T23:20:19.540Z"
+    },
+    {
+      "id": "09a94738-a6cc-443a-82c3-b878d0e1d198",
+      "title": "Software Engineer, Planning",
+      "location": "San Francisco",
+      "team": "System Software",
+      "url": "https://jobs.lever.co/multiplylabs/09a94738-a6cc-443a-82c3-b878d0e1d198",
+      "postedAt": "2026-12-16T23:12:38.419Z",
+      "key": "multiplylabs:09a94738-a6cc-443a-82c3-b878d0e1d198",
+      "company": "Multiply Labs",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T23:20:19.540Z"
+    },
     {
       "id": "c193195b-e763-4908-9a81-07c05bf605ac",
       "title": "Senior Robotics Perception Engineer",
@@ -9107,6 +9139,22 @@
         "canada"
       ],
       "firstSeen": "2026-12-14T20:30:34.640Z"
+    },
+    {
+      "id": "8477132",
+      "title": "Software Engineer",
+      "location": "Menlo Park, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8477132?t=gh_src=&gh_jid=8477132",
+      "postedAt": "2026-12-14T20:23:24.000Z",
+      "key": "robinhood:8477132",
+      "company": "Robinhood",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T23:20:19.540Z"
     },
     {
       "id": "8477126",
@@ -33936,22 +33984,6 @@
         "us"
       ],
       "firstSeen": "2026-11-16T23:30:23.407Z"
-    },
-    {
-      "id": "5484035008",
-      "title": "Applied AI Architect, Beneficial Deployments (Non-Profits)",
-      "location": "San Francisco, CA | New York City, NY",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5484035008",
-      "postedAt": "2026-11-16T23:14:39.000Z",
-      "key": "anthropic:5484035008",
-      "company": "Anthropic",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T23:20:19.543Z"
     },
     {
       "id": "b7f12834-78d2-424d-bf83-0c942815fbf7",
