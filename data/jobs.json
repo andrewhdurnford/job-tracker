@@ -1,12 +1,11 @@
 {
-  "generatedAt": "2026-12-16T20:50:21.740Z",
+  "generatedAt": "2026-12-16T21:00:32.588Z",
   "bootstrap": false,
-  "lastRunNewCount": 4,
+  "lastRunNewCount": 3,
   "newKeys": [
-    "benchling:23329cd4-9160-4ada-ae28-ce45449a2618",
-    "benchling:036ce141-6461-4a5c-9a4f-4b3c2652fd7a",
-    "robinhood:8469593",
-    "robinhood:8469647"
+    "natera:6274278004",
+    "robinhood:8469412",
+    "toast:8457548"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -15,7 +14,7 @@
   "levelCounts": {
     "intern": 101,
     "new-grad": 11,
-    "experienced": 2127
+    "experienced": 2120
   },
   "companies": [
     {
@@ -596,7 +595,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -785,7 +784,7 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -862,7 +861,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -939,7 +938,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1057,7 +1056,7 @@
     {
       "name": "Coinbase",
       "ok": true,
-      "jobCount": 17,
+      "jobCount": 16,
       "error": null,
       "stale": false
     },
@@ -1295,7 +1294,7 @@
     {
       "name": "Databricks",
       "ok": true,
-      "jobCount": 16,
+      "jobCount": 15,
       "error": null,
       "stale": false
     },
@@ -1322,10 +1321,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -2058,7 +2057,7 @@
     {
       "name": "Grafana Labs",
       "ok": true,
-      "jobCount": 20,
+      "jobCount": 15,
       "error": null,
       "stale": false
     },
@@ -3248,7 +3247,7 @@
     {
       "name": "Natera",
       "ok": true,
-      "jobCount": 7,
+      "jobCount": 8,
       "error": null,
       "stale": false
     },
@@ -4235,14 +4234,14 @@
     {
       "name": "Robinhood",
       "ok": true,
-      "jobCount": 37,
+      "jobCount": 38,
       "error": null,
       "stale": false
     },
     {
       "name": "Roblox",
       "ok": true,
-      "jobCount": 38,
+      "jobCount": 37,
       "error": null,
       "stale": false
     },
@@ -4437,10 +4436,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -4802,7 +4801,7 @@
     {
       "name": "Stripe",
       "ok": true,
-      "jobCount": 12,
+      "jobCount": 10,
       "error": null,
       "stale": false
     },
@@ -5110,7 +5109,7 @@
     {
       "name": "Toast",
       "ok": true,
-      "jobCount": 8,
+      "jobCount": 9,
       "error": null,
       "stale": false
     },
@@ -5683,10 +5682,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5704,6 +5703,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "6274278004",
+      "title": "Senior LIMS Systems Engineer (contract)",
+      "location": "US Remote",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/natera/jobs/6274278004",
+      "postedAt": "2026-12-16T20:58:42.000Z",
+      "key": "natera:6274278004",
+      "company": "Natera",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T21:00:32.588Z"
+    },
+    {
+      "id": "8457548",
+      "title": "Staff Software Engineer, Toast Books",
+      "location": "Remote - US",
+      "team": null,
+      "url": "https://careers.toasttab.com/jobs?gh_jid=8457548",
+      "postedAt": "2026-12-16T20:58:13.000Z",
+      "key": "toast:8457548",
+      "company": "Toast",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T21:00:32.588Z"
+    },
     {
       "id": "036ce141-6461-4a5c-9a4f-4b3c2652fd7a",
       "title": "Software Engineer, Cloud Infrastructure",
@@ -10604,22 +10635,6 @@
       "firstSeen": "2026-12-11T18:10:21.072Z"
     },
     {
-      "id": "8477185",
-      "title": "Staff Software Engineer, Core Infrastructure",
-      "location": "Seattle, San Francisco, New York",
-      "team": "8134 Operations Platform",
-      "url": "https://stripe.com/jobs/search?gh_jid=8477185",
-      "postedAt": "2026-12-11T18:02:22.000Z",
-      "key": "stripe:8477185",
-      "company": "Stripe",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-11T18:10:21.072Z"
-    },
-    {
       "id": "34357",
       "title": "Software Engineer",
       "location": "US-Seattle-3rd",
@@ -13030,6 +13045,22 @@
         "us"
       ],
       "firstSeen": "2026-12-09T19:30:28.266Z"
+    },
+    {
+      "id": "8469412",
+      "title": "Software Engineer",
+      "location": "Bellevue, WA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8469412?t=gh_src=&gh_jid=8469412",
+      "postedAt": "2026-12-09T18:56:16.000Z",
+      "key": "robinhood:8469412",
+      "company": "Robinhood",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T21:00:32.588Z"
     },
     {
       "id": "8469647",
@@ -15736,22 +15767,6 @@
         "us"
       ],
       "firstSeen": "2026-12-07T19:50:19.292Z"
-    },
-    {
-      "id": "8971681002",
-      "title": "Senior Forward Deployed Engineer (Retail)",
-      "location": "Atlanta, Georgia; Austin, Texas; Boston, Massachusetts; Chicago, Illinois; Connecticut; Dallas, Texas; Denver, Colorado; Detroit, Michigan; Florida, United States; Indiana; Kansas City, Missouri; Los Angeles, California; Minnesota; Nevada; New Jersey; New Mexico; New York City, New York; Ohio; Phoenix, Arizona; San Francisco, California; Wisconsin",
-      "team": null,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8971681002",
-      "postedAt": "2026-12-07T19:45:13.000Z",
-      "key": "databricks:8971681002",
-      "company": "Databricks",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-16T14:30:28.550Z"
     },
     {
       "id": "aafb1cde-3545-4c6f-ac57-6a8d462199c3",
@@ -18819,86 +18834,6 @@
       "firstSeen": "2026-12-02T22:10:21.424Z"
     },
     {
-      "id": "6278574004",
-      "title": "Senior AI Engineer - Grafana AI/ML | Australia | Remote",
-      "location": "Australia (Remote)",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278574004",
-      "postedAt": "2026-12-02T22:04:23.000Z",
-      "key": "grafanalabs:6278574004",
-      "company": "Grafana Labs",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "remote"
-      ],
-      "firstSeen": "2026-12-09T21:50:20.592Z"
-    },
-    {
-      "id": "6278569004",
-      "title": "Senior AI Engineer - Grafana AI/ML | Ireland | Remote",
-      "location": "Republic of Ireland (Remote)",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278569004",
-      "postedAt": "2026-12-02T22:01:12.000Z",
-      "key": "grafanalabs:6278569004",
-      "company": "Grafana Labs",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "remote"
-      ],
-      "firstSeen": "2026-12-09T21:50:20.592Z"
-    },
-    {
-      "id": "6278568004",
-      "title": "Senior AI Engineer - Grafana AI/ML | Germany | Remote",
-      "location": "Germany (Remote)",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278568004",
-      "postedAt": "2026-12-02T22:00:15.000Z",
-      "key": "grafanalabs:6278568004",
-      "company": "Grafana Labs",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "remote"
-      ],
-      "firstSeen": "2026-12-09T21:50:20.592Z"
-    },
-    {
-      "id": "6278562004",
-      "title": "Senior AI Engineer - Grafana AI/ML | Spain | Remote",
-      "location": "Spain (Remote)",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278562004",
-      "postedAt": "2026-12-02T21:59:07.000Z",
-      "key": "grafanalabs:6278562004",
-      "company": "Grafana Labs",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "remote"
-      ],
-      "firstSeen": "2026-12-09T21:50:20.592Z"
-    },
-    {
-      "id": "6278559004",
-      "title": "Senior AI Engineer - Grafana AI/ML | United Kingdom | Remote",
-      "location": "United Kingdom (Remote)",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278559004",
-      "postedAt": "2026-12-02T21:57:35.000Z",
-      "key": "grafanalabs:6278559004",
-      "company": "Grafana Labs",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "remote"
-      ],
-      "firstSeen": "2026-12-09T21:50:20.592Z"
-    },
-    {
       "id": "13c6317e-4b89-4b34-8f0f-4473db854bc6",
       "title": "Software Engineer, Money Team",
       "location": "Remote (North America)",
@@ -21831,22 +21766,6 @@
         "us"
       ],
       "firstSeen": "2026-12-01T00:00:29.171Z"
-    },
-    {
-      "id": "8430938",
-      "title": "Analytics Engineer",
-      "location": "New York or San Francisco",
-      "team": "9001 Privy - R&D",
-      "url": "https://stripe.com/jobs/search?gh_jid=8430938",
-      "postedAt": "2026-11-30T23:42:46.000Z",
-      "key": "stripe:8430938",
-      "company": "Stripe",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T23:50:18.796Z"
     },
     {
       "id": "8962640002",
@@ -33841,38 +33760,6 @@
         "us"
       ],
       "firstSeen": "2026-11-16T21:20:20.947Z"
-    },
-    {
-      "id": "8394163",
-      "title": "Software Engineering Manager - 2D Engine",
-      "location": "San Mateo, CA, United States",
-      "team": null,
-      "url": "https://careers.roblox.com/jobs/8394163?gh_jid=8394163",
-      "postedAt": "2026-11-16T20:59:50.000Z",
-      "key": "roblox:8394163",
-      "company": "Roblox",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T21:00:35.010Z"
-    },
-    {
-      "id": "8286487",
-      "title": "Staff Software Engineer, Infrastructure (Datastores)",
-      "location": "Remote - USA",
-      "team": null,
-      "url": "https://www.coinbase.com/careers/positions/8286487?gh_jid=8286487",
-      "postedAt": "2026-11-16T20:59:45.000Z",
-      "key": "coinbase:8286487",
-      "company": "Coinbase",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T21:00:35.010Z"
     },
     {
       "id": "b7f12834-78d2-424d-bf83-0c942815fbf7",
