@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:40:23.101Z",
+  "generatedAt": "2026-12-16T15:50:20.338Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 101,
     "new-grad": 11,
-    "experienced": 2119
+    "experienced": 2117
   },
   "companies": [
     {
@@ -351,10 +351,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -3936,7 +3936,7 @@
     {
       "name": "Propel",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 0,
       "error": null,
       "stale": false
     },
@@ -4230,7 +4230,7 @@
     {
       "name": "Robinhood",
       "ok": true,
-      "jobCount": 29,
+      "jobCount": 28,
       "error": null,
       "stale": false
     },
@@ -4432,10 +4432,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -33706,38 +33706,6 @@
         "us"
       ],
       "firstSeen": "2026-11-16T16:00:29.066Z"
-    },
-    {
-      "id": "8354333",
-      "title": "Senior Client Platform Engineer",
-      "location": "Menlo Park, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8354333?t=gh_src=&gh_jid=8354333",
-      "postedAt": "2026-11-16T15:50:13.000Z",
-      "key": "robinhood:8354333",
-      "company": "Robinhood",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T15:50:23.482Z"
-    },
-    {
-      "id": "21faa4f1-6fff-4f93-8c6b-ced611e4e533",
-      "title": "Product Data Scientist",
-      "location": "USA",
-      "team": "Data Science",
-      "url": "https://jobs.ashbyhq.com/propel/21faa4f1-6fff-4f93-8c6b-ced611e4e533",
-      "postedAt": "2026-11-16T15:48:20.623Z",
-      "key": "propel:21faa4f1-6fff-4f93-8c6b-ced611e4e533",
-      "company": "Propel",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T15:50:23.482Z"
     },
     {
       "id": "4ee99986-77ad-4113-8058-891d5cc7284a",
