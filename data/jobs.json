@@ -1,12 +1,9 @@
 {
-  "generatedAt": "2026-12-16T17:10:21.197Z",
+  "generatedAt": "2026-12-16T17:20:21.747Z",
   "bootstrap": false,
-  "lastRunNewCount": 4,
+  "lastRunNewCount": 1,
   "newKeys": [
-    "braintrust:37f450b5-5327-4bb1-9ace-fe29d4dda77c",
-    "vercel:6288853004",
-    "zscaler:5283494007",
-    "zscaler:5283490007"
+    "mednet:5c3c0b0b-8cca-42b3-aa34-54785c596260"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -15,7 +12,7 @@
   "levelCounts": {
     "intern": 101,
     "new-grad": 11,
-    "experienced": 2116
+    "experienced": 2114
   },
   "companies": [
     {
@@ -356,10 +353,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -1295,7 +1292,7 @@
     {
       "name": "Databricks",
       "ok": true,
-      "jobCount": 16,
+      "jobCount": 15,
       "error": null,
       "stale": false
     },
@@ -1322,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -2556,7 +2553,7 @@
       "name": "KAYAK",
       "ok": false,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -2947,7 +2944,7 @@
     {
       "name": "Mednet",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -4437,10 +4434,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -4634,7 +4631,7 @@
     {
       "name": "Snorkel AI",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 5,
       "error": null,
       "stale": false
     },
@@ -4802,7 +4799,7 @@
     {
       "name": "Stripe",
       "ok": true,
-      "jobCount": 15,
+      "jobCount": 14,
       "error": null,
       "stale": false
     },
@@ -7735,22 +7732,6 @@
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980152002",
       "postedAt": "2026-12-14T22:28:51.000Z",
       "key": "databricks:8980152002",
-      "company": "Databricks",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "canada"
-      ],
-      "firstSeen": "2026-12-14T22:30:25.747Z"
-    },
-    {
-      "id": "8980150002",
-      "title": "Forward Deployed Engineer- Toronto, CA",
-      "location": "Toronto, Canada",
-      "team": null,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980150002",
-      "postedAt": "2026-12-14T22:21:56.000Z",
-      "key": "databricks:8980150002",
       "company": "Databricks",
       "level": "experienced",
       "term": null,
@@ -16647,6 +16628,22 @@
         "us"
       ],
       "firstSeen": "2026-12-04T16:40:21.545Z"
+    },
+    {
+      "id": "5c3c0b0b-8cca-42b3-aa34-54785c596260",
+      "title": "VP of Engineering",
+      "location": "New York City, NY, USA",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/mednet/5c3c0b0b-8cca-42b3-aa34-54785c596260",
+      "postedAt": "2026-12-04T15:57:17.971Z",
+      "key": "mednet:5c3c0b0b-8cca-42b3-aa34-54785c596260",
+      "company": "Mednet",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T17:20:21.747Z"
     },
     {
       "id": "114188ad-ce2b-4cbf-afd1-c1ce118dd6b9",
@@ -33647,38 +33644,6 @@
         "us"
       ],
       "firstSeen": "2026-11-16T17:40:19.968Z"
-    },
-    {
-      "id": "8358071",
-      "title": "Product Integration Reliability Engineer, Money Management",
-      "location": "Toronto",
-      "team": "8531 Crypto Product",
-      "url": "https://stripe.com/jobs/search?gh_jid=8358071",
-      "postedAt": "2026-11-16T17:19:43.000Z",
-      "key": "stripe:8358071",
-      "company": "Stripe",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "canada"
-      ],
-      "firstSeen": "2026-11-16T17:20:20.034Z"
-    },
-    {
-      "id": "6254371004",
-      "title": "Engineering Manager, Data Delivery",
-      "location": "New York City, NY (Hybrid); San Francisco, CA (Hybrid)",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6254371004",
-      "postedAt": "2026-11-16T17:17:20.000Z",
-      "key": "snorkelai:6254371004",
-      "company": "Snorkel AI",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-18T04:40:20.763Z"
     },
     {
       "id": "b7f12834-78d2-424d-bf83-0c942815fbf7",
