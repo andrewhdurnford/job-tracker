@@ -1,13 +1,11 @@
 {
-  "generatedAt": "2026-12-16T20:10:29.975Z",
+  "generatedAt": "2026-12-16T20:20:26.483Z",
   "bootstrap": false,
-  "lastRunNewCount": 5,
+  "lastRunNewCount": 3,
   "newKeys": [
-    "elastic:8468914",
-    "flexport:8489274",
-    "robinhood:8469234",
-    "robinhood:8469457",
-    "robinhood:8469242"
+    "janestreet:8972214002",
+    "janestreet:8972173002",
+    "robinhood:8469399"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -16,7 +14,7 @@
   "levelCounts": {
     "intern": 101,
     "new-grad": 11,
-    "experienced": 2123
+    "experienced": 2124
   },
   "companies": [
     {
@@ -597,7 +595,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -786,7 +784,7 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -863,7 +861,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -876,7 +874,7 @@
     {
       "name": "Chai Discovery",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 0,
       "error": null,
       "stale": false
     },
@@ -940,7 +938,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1283,7 +1281,7 @@
       "name": "Cursor",
       "ok": false,
       "jobCount": 7,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1541,7 +1539,7 @@
     {
       "name": "ElevenLabs",
       "ok": true,
-      "jobCount": 4,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -2479,7 +2477,7 @@
     {
       "name": "Jane Street",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -4236,7 +4234,7 @@
     {
       "name": "Robinhood",
       "ok": true,
-      "jobCount": 34,
+      "jobCount": 35,
       "error": null,
       "stale": false
     },
@@ -5705,6 +5703,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8972173002",
+      "title": "Data Center Operations Engineering Lead",
+      "location": "Oklahoma",
+      "team": null,
+      "url": "https://www.janestreet.com/join-jane-street/apply/8972173002?gh_jid=8972173002",
+      "postedAt": "2026-12-16T20:19:37.000Z",
+      "key": "janestreet:8972173002",
+      "company": "Jane Street",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T20:20:26.483Z"
+    },
+    {
+      "id": "8972214002",
+      "title": "Data Center Engineer",
+      "location": "Oklahoma",
+      "team": null,
+      "url": "https://www.janestreet.com/join-jane-street/apply/8972214002?gh_jid=8972214002",
+      "postedAt": "2026-12-16T20:17:05.000Z",
+      "key": "janestreet:8972214002",
+      "company": "Jane Street",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T20:20:26.483Z"
+    },
     {
       "id": "8468914",
       "title": "Principal Security Research Engineer, AI Security (Endpoint)",
@@ -8482,23 +8512,6 @@
       "term": null,
       "regions": [
         "us"
-      ],
-      "firstSeen": "2026-12-14T21:20:20.114Z"
-    },
-    {
-      "id": "a3097257-a07a-4a7e-b9fe-b8555c1a0fa7",
-      "title": "Engineering - Internal AI Transformation",
-      "location": "United Kingdom (+10 more)",
-      "team": "Automations",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/a3097257-a07a-4a7e-b9fe-b8555c1a0fa7",
-      "postedAt": "2026-12-14T21:19:03.526Z",
-      "key": "elevenlabs:a3097257-a07a-4a7e-b9fe-b8555c1a0fa7",
-      "company": "ElevenLabs",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us",
-        "canada"
       ],
       "firstSeen": "2026-12-14T21:20:20.114Z"
     },
@@ -12986,6 +12999,22 @@
       "firstSeen": "2026-12-09T18:30:25.209Z"
     },
     {
+      "id": "8469399",
+      "title": "Software Engineer ",
+      "location": "Menlo Park, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8469399?t=gh_src=&gh_jid=8469399",
+      "postedAt": "2026-12-09T18:24:08.000Z",
+      "key": "robinhood:8469399",
+      "company": "Robinhood",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T20:20:26.483Z"
+    },
+    {
       "id": "8469242",
       "title": "Software Engineer ",
       "location": "Bellevue, WA",
@@ -13529,22 +13558,6 @@
         "us"
       ],
       "firstSeen": "2026-12-09T02:50:19.236Z"
-    },
-    {
-      "id": "c3750df4-1e0d-4c4c-b9a8-ed8359c03087",
-      "title": "Security Engineer, Detection & Response",
-      "location": "San Francisco office",
-      "team": "Platform & Products",
-      "url": "https://jobs.ashbyhq.com/chaidiscovery/c3750df4-1e0d-4c4c-b9a8-ed8359c03087",
-      "postedAt": "2026-12-09T02:02:46.546Z",
-      "key": "chaidiscovery:c3750df4-1e0d-4c4c-b9a8-ed8359c03087",
-      "company": "Chai Discovery",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-09T02:10:19.787Z"
     },
     {
       "id": "22d479f0-d6ed-488f-bc54-cb28b31d3643",
