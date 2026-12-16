@@ -1,11 +1,10 @@
 {
-  "generatedAt": "2026-12-16T20:20:26.483Z",
+  "generatedAt": "2026-12-16T20:30:25.262Z",
   "bootstrap": false,
-  "lastRunNewCount": 3,
+  "lastRunNewCount": 2,
   "newKeys": [
-    "janestreet:8972214002",
-    "janestreet:8972173002",
-    "robinhood:8469399"
+    "anthropic:5512426008",
+    "numeral:85397912-3c70-4384-bd24-34c3f4dc2cbf"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -14,7 +13,7 @@
   "levelCounts": {
     "intern": 101,
     "new-grad": 11,
-    "experienced": 2124
+    "experienced": 2123
   },
   "companies": [
     {
@@ -307,7 +306,7 @@
     {
       "name": "Anthropic",
       "ok": true,
-      "jobCount": 23,
+      "jobCount": 24,
       "error": null,
       "stale": false
     },
@@ -1321,10 +1320,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -3401,14 +3400,14 @@
     {
       "name": "Nubank",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 5,
       "error": null,
       "stale": false
     },
     {
       "name": "Numeral",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -3758,7 +3757,7 @@
     {
       "name": "Pinterest",
       "ok": true,
-      "jobCount": 14,
+      "jobCount": 13,
       "error": null,
       "stale": false
     },
@@ -5375,7 +5374,7 @@
     {
       "name": "Verkada",
       "ok": true,
-      "jobCount": 14,
+      "jobCount": 13,
       "error": null,
       "stale": false
     },
@@ -5703,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "5512426008",
+      "title": "Research Scientist, Life Sciences (Infectious Disease)",
+      "location": "San Francisco, CA | New York City, NY",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5512426008",
+      "postedAt": "2026-12-16T20:21:40.000Z",
+      "key": "anthropic:5512426008",
+      "company": "Anthropic",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T20:30:25.262Z"
+    },
+    {
+      "id": "85397912-3c70-4384-bd24-34c3f4dc2cbf",
+      "title": "Software Engineer, Infrastructure",
+      "location": "San Francisco (HQ)",
+      "team": "Engineering & Product",
+      "url": "https://jobs.ashbyhq.com/numeral/85397912-3c70-4384-bd24-34c3f4dc2cbf",
+      "postedAt": "2026-12-16T20:19:57.901Z",
+      "key": "numeral:85397912-3c70-4384-bd24-34c3f4dc2cbf",
+      "company": "Numeral",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T20:30:25.262Z"
+    },
     {
       "id": "8972173002",
       "title": "Data Center Operations Engineering Lead",
@@ -6525,7 +6556,7 @@
     },
     {
       "id": "413b33ca-8093-484e-9fc7-a434ed1e2686",
-      "title": "SWE Intern, Agentic Robotics - Rising Senior Undergraduate",
+      "title": "SWE Intern, Agentic Robotics - Rising Senior",
       "location": "Santa Clara",
       "team": "Internships",
       "url": "https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686",
@@ -6573,7 +6604,7 @@
     },
     {
       "id": "dccda7eb-ecb0-4b68-ad18-cc974c6904a5",
-      "title": "SWE Intern, Agentic Robotics - Graduate",
+      "title": "SWE Intern, Agentic Robotics - Graduate Level",
       "location": "Santa Clara",
       "team": "Internships",
       "url": "https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5",
@@ -13750,22 +13781,6 @@
         "us"
       ],
       "firstSeen": "2026-12-09T00:40:18.744Z"
-    },
-    {
-      "id": "17052935-b6f3-4653-b990-5627e48ea4ac",
-      "title": "Staff Engineer, AI Agents",
-      "location": "Toronto",
-      "team": "Engineer",
-      "url": "https://jobs.ashbyhq.com/nubank/17052935-b6f3-4653-b990-5627e48ea4ac",
-      "postedAt": "2026-12-09T00:13:51.295Z",
-      "key": "nubank:17052935-b6f3-4653-b990-5627e48ea4ac",
-      "company": "Nubank",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "canada"
-      ],
-      "firstSeen": "2026-12-09T00:20:18.318Z"
     },
     {
       "id": "a5363c05-6def-43d1-9491-d7acea0061cf",
@@ -33792,38 +33807,6 @@
         "us"
       ],
       "firstSeen": "2026-11-16T20:50:20.548Z"
-    },
-    {
-      "id": "5296748007",
-      "title": "Backend Engineer - Connectivity",
-      "location": "San Mateo, CA United States",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5296748007",
-      "postedAt": "2026-11-16T20:28:17.000Z",
-      "key": "verkada:5296748007",
-      "company": "Verkada",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T20:30:24.804Z"
-    },
-    {
-      "id": "8336944",
-      "title": "Staff Software Engineer, Delivery Infrastructure",
-      "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US",
-      "team": null,
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8336944",
-      "postedAt": "2026-11-16T20:26:18.000Z",
-      "key": "pinterest:8336944",
-      "company": "Pinterest",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T20:30:24.804Z"
     },
     {
       "id": "b7f12834-78d2-424d-bf83-0c942815fbf7",
