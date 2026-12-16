@@ -1,9 +1,12 @@
 {
-  "generatedAt": "2026-12-16T17:00:33.201Z",
+  "generatedAt": "2026-12-16T17:10:21.197Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 4,
   "newKeys": [
-    "Capital One:R999798"
+    "braintrust:37f450b5-5327-4bb1-9ace-fe29d4dda77c",
+    "vercel:6288853004",
+    "zscaler:5283494007",
+    "zscaler:5283490007"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +15,7 @@
   "levelCounts": {
     "intern": 101,
     "new-grad": 11,
-    "experienced": 2113
+    "experienced": 2116
   },
   "companies": [
     {
@@ -683,7 +686,7 @@
     {
       "name": "Braintrust",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -2553,7 +2556,7 @@
       "name": "KAYAK",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -3511,7 +3514,7 @@
     {
       "name": "OpenAI",
       "ok": true,
-      "jobCount": 65,
+      "jobCount": 64,
       "error": null,
       "stale": false
     },
@@ -5345,7 +5348,7 @@
     {
       "name": "Vercel",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -5421,10 +5424,10 @@
     },
     {
       "name": "Volta Labs",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Vori",
@@ -5680,15 +5683,15 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
       "ok": true,
-      "jobCount": 22,
+      "jobCount": 24,
       "error": null,
       "stale": false
     },
@@ -5701,6 +5704,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "37f450b5-5327-4bb1-9ace-fe29d4dda77c",
+      "title": "Director of Engineering, Infrastructure",
+      "location": "San Francisco (+2 more)",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/Braintrust/37f450b5-5327-4bb1-9ace-fe29d4dda77c",
+      "postedAt": "2026-12-16T17:07:32.748Z",
+      "key": "braintrust:37f450b5-5327-4bb1-9ace-fe29d4dda77c",
+      "company": "Braintrust",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T17:10:21.197Z"
+    },
+    {
+      "id": "6288853004",
+      "title": "Software Engineer, Full-Stack",
+      "location": "Hybrid - San Francisco, New York City",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/6288853004",
+      "postedAt": "2026-12-16T17:00:59.000Z",
+      "key": "vercel:6288853004",
+      "company": "Vercel",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T17:10:21.197Z"
+    },
     {
       "id": "R999798",
       "title": "Director, Demand Generation- Capital One Software (Remote)",
@@ -28529,6 +28564,38 @@
       "firstSeen": "2026-11-20T17:50:20.622Z"
     },
     {
+      "id": "5283494007",
+      "title": "Software Development Engineer",
+      "location": "Santa Clara, California, USA",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283494007",
+      "postedAt": "2026-11-20T17:38:40.000Z",
+      "key": "zscaler:5283494007",
+      "company": "Zscaler",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T17:10:21.197Z"
+    },
+    {
+      "id": "5283490007",
+      "title": "Sr. Software Development Engineer",
+      "location": "Santa Clara, California, USA",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283490007",
+      "postedAt": "2026-11-20T17:38:35.000Z",
+      "key": "zscaler:5283490007",
+      "company": "Zscaler",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T17:10:21.197Z"
+    },
+    {
       "id": "8350696",
       "title": "Staff Data Scientist - Martech Platform (ML/Algos)",
       "location": "San Francisco, CA",
@@ -33612,22 +33679,6 @@
         "us"
       ],
       "firstSeen": "2026-11-18T04:40:20.763Z"
-    },
-    {
-      "id": "9635775d-18fa-47bb-9ede-9a4137618de0",
-      "title": "Partner Applied AI Engineer, AWS ",
-      "location": "San Francisco (+1 more)",
-      "team": "Technical Success",
-      "url": "https://jobs.ashbyhq.com/openai/9635775d-18fa-47bb-9ede-9a4137618de0",
-      "postedAt": "2026-11-16T17:04:53.604Z",
-      "key": "openai:9635775d-18fa-47bb-9ede-9a4137618de0",
-      "company": "OpenAI",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T17:10:20.632Z"
     },
     {
       "id": "b7f12834-78d2-424d-bf83-0c942815fbf7",
