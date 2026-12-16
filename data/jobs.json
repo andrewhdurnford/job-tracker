@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16T21:50:22.289Z",
+  "generatedAt": "2026-12-16T22:00:32.773Z",
   "bootstrap": false,
   "lastRunNewCount": 3,
   "newKeys": [
-    "grafanalabs:6296898004",
-    "grafanalabs:6296896004",
-    "waymo:8487535"
+    "cerebras:fe581188-2bc1-4fce-856d-2df0936a7f56",
+    "flexport:8490147",
+    "waymo:8495497"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -14,7 +14,7 @@
   "levelCounts": {
     "intern": 101,
     "new-grad": 11,
-    "experienced": 2126
+    "experienced": 2127
   },
   "companies": [
     {
@@ -355,10 +355,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": false,
+      "ok": true,
       "jobCount": 1,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Arini",
@@ -867,7 +867,7 @@
     {
       "name": "Cerebras Systems",
       "ok": true,
-      "jobCount": 11,
+      "jobCount": 12,
       "error": null,
       "stale": false
     },
@@ -1819,7 +1819,7 @@
     {
       "name": "Flexport",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -3541,7 +3541,7 @@
     {
       "name": "Oscar Health",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 5,
       "error": null,
       "stale": false
     },
@@ -4436,10 +4436,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Sesame",
@@ -4696,7 +4696,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 250,
+      "jobCount": 249,
       "error": null,
       "stale": false
     },
@@ -5480,7 +5480,7 @@
     {
       "name": "Waymo",
       "ok": true,
-      "jobCount": 20,
+      "jobCount": 21,
       "error": null,
       "stale": false
     },
@@ -5703,6 +5703,54 @@
     }
   ],
   "jobs": [
+    {
+      "id": "fe581188-2bc1-4fce-856d-2df0936a7f56",
+      "title": "ML Algorithm Mapping and Performance Engineer, Core ML",
+      "location": "Sunnyvale, CA",
+      "team": "Inference Core",
+      "url": "https://jobs.ashbyhq.com/cerebras/fe581188-2bc1-4fce-856d-2df0936a7f56",
+      "postedAt": "2026-12-16T21:57:41.845Z",
+      "key": "cerebras:fe581188-2bc1-4fce-856d-2df0936a7f56",
+      "company": "Cerebras Systems",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T22:00:32.773Z"
+    },
+    {
+      "id": "8495497",
+      "title": "Strategic Partnerships Development Manager - International Ride Hailing Operations",
+      "location": "New York City, New York, USA; Washington, D.C., USA",
+      "team": null,
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8495497",
+      "postedAt": "2026-12-16T21:57:32.000Z",
+      "key": "waymo:8495497",
+      "company": "Waymo",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T22:00:32.773Z"
+    },
+    {
+      "id": "8490147",
+      "title": "Senior Security Engineer, Detection & Response ",
+      "location": "Bellevue, Washington, United States",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8490147",
+      "postedAt": "2026-12-16T21:52:17.000Z",
+      "key": "flexport:8490147",
+      "company": "Flexport",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T22:00:32.773Z"
+    },
     {
       "id": "6296898004",
       "title": "Senior Engineering Manager, Grafana AI | Canada | Remote",
@@ -7203,7 +7251,7 @@
     },
     {
       "id": "8228625003",
-      "title": "Manager, Software Engineering (Servicing Platforms)",
+      "title": "Manager, Software Engineering (Purchase Protection)",
       "location": "Remote Canada",
       "team": null,
       "url": "https://job-boards.greenhouse.io/affirm/jobs/8228625003",
@@ -33825,38 +33873,6 @@
         "us"
       ],
       "firstSeen": "2026-12-11T19:30:33.826Z"
-    },
-    {
-      "id": "8386377",
-      "title": "Senior Data Engineer II",
-      "location": "New York, New York, United States",
-      "team": null,
-      "url": "https://oscarhealth.com/careers/jobs?gh_jid=8386377",
-      "postedAt": "2026-11-16T21:52:43.000Z",
-      "key": "oscar:8386377",
-      "company": "Oscar Health",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T22:00:28.097Z"
-    },
-    {
-      "id": "8945762002",
-      "title": "Sr. Offensive Security Engineer (Starshield)",
-      "location": "Washington, DC",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8945762002?gh_jid=8945762002",
-      "postedAt": "2026-11-16T21:50:44.000Z",
-      "key": "spacex:8945762002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T22:10:19.954Z"
     },
     {
       "id": "b7f12834-78d2-424d-bf83-0c942815fbf7",
