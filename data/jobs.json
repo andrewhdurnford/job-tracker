@@ -1,9 +1,10 @@
 {
-  "generatedAt": "2026-12-16T19:20:20.438Z",
+  "generatedAt": "2026-12-16T19:28:10.060Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 2,
   "newKeys": [
-    "Capital One:R1007811"
+    "gusto:8417522",
+    "mercor:ae344099-3fde-4027-bfde-f953db8b4728"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +13,7 @@
   "levelCounts": {
     "intern": 101,
     "new-grad": 11,
-    "experienced": 2123
+    "experienced": 2125
   },
   "companies": [
     {
@@ -1319,10 +1320,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -2104,7 +2105,7 @@
     {
       "name": "Gusto",
       "ok": true,
-      "jobCount": 10,
+      "jobCount": 11,
       "error": null,
       "stale": false
     },
@@ -2972,7 +2973,7 @@
     {
       "name": "Mercor",
       "ok": true,
-      "jobCount": 8,
+      "jobCount": 9,
       "error": null,
       "stale": false
     },
@@ -5701,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "ae344099-3fde-4027-bfde-f953db8b4728",
+      "title": "Software Engineer, Frontier Data Products ",
+      "location": "San Francisco",
+      "team": "Core Engineering",
+      "url": "https://jobs.ashbyhq.com/mercor/ae344099-3fde-4027-bfde-f953db8b4728",
+      "postedAt": "2026-12-16T19:25:24.303Z",
+      "key": "mercor:ae344099-3fde-4027-bfde-f953db8b4728",
+      "company": "Mercor",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T19:28:10.060Z"
+    },
+    {
+      "id": "8417522",
+      "title": "Senior Security Engineer, Endpoint & IT Security",
+      "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8417522",
+      "postedAt": "2026-12-16T19:24:56.000Z",
+      "key": "gusto:8417522",
+      "company": "Gusto",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T19:28:10.060Z"
+    },
     {
       "id": "R1007811",
       "title": "Staff Full-stack Engineer",
