@@ -1,11 +1,9 @@
 {
-  "generatedAt": "2026-12-16T22:00:32.773Z",
+  "generatedAt": "2026-12-16T22:10:24.027Z",
   "bootstrap": false,
-  "lastRunNewCount": 3,
+  "lastRunNewCount": 1,
   "newKeys": [
-    "cerebras:fe581188-2bc1-4fce-856d-2df0936a7f56",
-    "flexport:8490147",
-    "waymo:8495497"
+    "grafanalabs:6296985004"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -14,7 +12,7 @@
   "levelCounts": {
     "intern": 101,
     "new-grad": 11,
-    "experienced": 2127
+    "experienced": 2126
   },
   "companies": [
     {
@@ -355,10 +353,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -1301,7 +1299,7 @@
     {
       "name": "Datadog",
       "ok": true,
-      "jobCount": 5,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -1321,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -2057,7 +2055,7 @@
     {
       "name": "Grafana Labs",
       "ok": true,
-      "jobCount": 17,
+      "jobCount": 18,
       "error": null,
       "stale": false
     },
@@ -2974,7 +2972,7 @@
     {
       "name": "Mercor",
       "ok": true,
-      "jobCount": 9,
+      "jobCount": 8,
       "error": null,
       "stale": false
     },
@@ -4436,10 +4434,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -4730,10 +4728,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Spruce Systems",
@@ -5703,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "6296985004",
+      "title": "Staff Machine Learning Engineer, AI Models - Grafana AI/ML | USA | Remote",
+      "location": "United States (Remote)",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6296985004",
+      "postedAt": "2026-12-16T22:09:35.000Z",
+      "key": "grafanalabs:6296985004",
+      "company": "Grafana Labs",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T22:10:24.027Z"
+    },
     {
       "id": "fe581188-2bc1-4fce-856d-2df0936a7f56",
       "title": "ML Algorithm Mapping and Performance Engineer, Core ML",
@@ -33841,38 +33855,6 @@
         "us"
       ],
       "firstSeen": "2026-11-16T22:20:19.172Z"
-    },
-    {
-      "id": "f6035e89-f820-482c-9500-efb70226b134",
-      "title": "Software Engineer, Agents",
-      "location": "New York City",
-      "team": "Core Engineering",
-      "url": "https://jobs.ashbyhq.com/mercor/f6035e89-f820-482c-9500-efb70226b134",
-      "postedAt": "2026-11-16T22:08:41.031Z",
-      "key": "mercor:f6035e89-f820-482c-9500-efb70226b134",
-      "company": "Mercor",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T22:10:19.954Z"
-    },
-    {
-      "id": "8346224",
-      "title": "Senior Forward Deployed Engineer",
-      "location": "Denver, Colorado, USA; New York, New York, USA; San Francisco, California, USA",
-      "team": null,
-      "url": "https://careers.datadoghq.com/detail/8346224/?gh_jid=8346224",
-      "postedAt": "2026-11-16T22:01:15.000Z",
-      "key": "datadog:8346224",
-      "company": "Datadog",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-11T19:30:33.826Z"
     },
     {
       "id": "b7f12834-78d2-424d-bf83-0c942815fbf7",
