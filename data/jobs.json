@@ -1,11 +1,10 @@
 {
-  "generatedAt": "2026-12-16T23:20:19.540Z",
+  "generatedAt": "2026-12-16T23:30:26.527Z",
   "bootstrap": false,
-  "lastRunNewCount": 3,
+  "lastRunNewCount": 2,
   "newKeys": [
-    "multiplylabs:09a94738-a6cc-443a-82c3-b878d0e1d198",
-    "robinhood:8477132",
-    "zscaler:5328936007"
+    "robinhood:8477149",
+    "robinhood:8477136"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -595,7 +594,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -3415,7 +3414,7 @@
     {
       "name": "Nuro",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -4234,7 +4233,7 @@
     {
       "name": "Robinhood",
       "ok": true,
-      "jobCount": 44,
+      "jobCount": 46,
       "error": null,
       "stale": false
     },
@@ -4436,10 +4435,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -4696,7 +4695,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 248,
+      "jobCount": 247,
       "error": null,
       "stale": false
     },
@@ -9123,6 +9122,38 @@
         "us"
       ],
       "firstSeen": "2026-12-14T20:50:25.083Z"
+    },
+    {
+      "id": "8477149",
+      "title": "Data Scientist Product, Corporate Strategy",
+      "location": "Menlo Park, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8477149?t=gh_src=&gh_jid=8477149",
+      "postedAt": "2026-12-14T20:33:05.000Z",
+      "key": "robinhood:8477149",
+      "company": "Robinhood",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T23:30:26.527Z"
+    },
+    {
+      "id": "8477136",
+      "title": "Software Engineer",
+      "location": "Menlo Park, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8477136?t=gh_src=&gh_jid=8477136",
+      "postedAt": "2026-12-14T20:31:22.000Z",
+      "key": "robinhood:8477136",
+      "company": "Robinhood",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T23:30:26.527Z"
     },
     {
       "id": "R1007547",
@@ -33952,38 +33983,6 @@
         "us"
       ],
       "firstSeen": "2026-11-16T23:40:31.877Z"
-    },
-    {
-      "id": "8945761002",
-      "title": "Principal Offensive Security Engineer (Starshield) ",
-      "location": "Washington, DC",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8945761002?gh_jid=8945761002",
-      "postedAt": "2026-11-16T23:29:25.000Z",
-      "key": "spacex:8945761002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T23:50:20.096Z"
-    },
-    {
-      "id": "8341046",
-      "title": "Machine Learning Research Scientist, Active Learning",
-      "location": "Mountain View, California (HQ)",
-      "team": null,
-      "url": "https://nuro.ai/careersitem?gh_jid=8341046",
-      "postedAt": "2026-11-16T23:29:06.000Z",
-      "key": "nuro:8341046",
-      "company": "Nuro",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T23:30:23.407Z"
     },
     {
       "id": "b7f12834-78d2-424d-bf83-0c942815fbf7",
