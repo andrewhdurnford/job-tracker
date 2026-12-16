@@ -1,10 +1,11 @@
 {
-  "generatedAt": "2026-12-16T17:30:28.218Z",
+  "generatedAt": "2026-12-16T17:40:26.093Z",
   "bootstrap": false,
-  "lastRunNewCount": 2,
+  "lastRunNewCount": 3,
   "newKeys": [
-    "Capital One:R1001715",
-    "cloudflare:8474725"
+    "akunacapital:8403931",
+    "Capital One:R1001712",
+    "databricks:8980150002"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -13,7 +14,7 @@
   "levelCounts": {
     "intern": 101,
     "new-grad": 11,
-    "experienced": 2116
+    "experienced": 2118
   },
   "companies": [
     {
@@ -152,7 +153,7 @@
     {
       "name": "Akuna Capital",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -354,10 +355,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": false,
+      "ok": true,
       "jobCount": 1,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Arini",
@@ -789,7 +790,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 150,
+      "jobCount": 151,
       "error": null,
       "stale": false
     },
@@ -1293,7 +1294,7 @@
     {
       "name": "Databricks",
       "ok": true,
-      "jobCount": 15,
+      "jobCount": 16,
       "error": null,
       "stale": false
     },
@@ -3049,10 +3050,10 @@
     },
     {
       "name": "Mindy",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Mirage",
@@ -4204,10 +4205,10 @@
     },
     {
       "name": "Rigetti Quantum Computing",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Rilla",
@@ -4435,10 +4436,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Sesame",
@@ -4479,7 +4480,7 @@
       "name": "Shiru",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -4695,7 +4696,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 251,
+      "jobCount": 250,
       "error": null,
       "stale": false
     },
@@ -5681,10 +5682,10 @@
     },
     {
       "name": "Zoom",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Zscaler",
@@ -5702,6 +5703,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "R1001712",
+      "title": "Full-stack Engineer 4",
+      "location": "Plano, TX",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-stack-Engineer-4_R1001712-1",
+      "postedAt": "2026-12-16T17:40:28.794Z",
+      "key": "Capital One:R1001712",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T17:40:26.093Z"
+    },
+    {
+      "id": "8403931",
+      "title": "Software Engineer - Python, Agentic Systems",
+      "location": "Chicago, IL",
+      "team": null,
+      "url": "https://www.akunacapital.com/careers/job/8403931/?gh_jid=8403931",
+      "postedAt": "2026-12-16T17:38:34.000Z",
+      "key": "akunacapital:8403931",
+      "company": "Akuna Capital",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T17:40:26.093Z"
+    },
     {
       "id": "R1001715",
       "title": "Full-stack Engineer 4",
@@ -7772,6 +7805,22 @@
         "canada"
       ],
       "firstSeen": "2026-12-14T22:30:25.747Z"
+    },
+    {
+      "id": "8980150002",
+      "title": "Forward Deployed Engineer- Toronto, CA",
+      "location": "Toronto, Canada",
+      "team": null,
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980150002",
+      "postedAt": "2026-12-14T22:21:56.000Z",
+      "key": "databricks:8980150002",
+      "company": "Databricks",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-16T17:40:26.093Z"
     },
     {
       "id": "R0019205",
@@ -33661,22 +33710,6 @@
         "us"
       ],
       "firstSeen": "2026-11-16T17:50:20.979Z"
-    },
-    {
-      "id": "8942436002",
-      "title": "Power Systems Engineer",
-      "location": "Starbase, TX",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8942436002?gh_jid=8942436002",
-      "postedAt": "2026-11-16T17:34:53.000Z",
-      "key": "spacex:8942436002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T17:40:19.968Z"
     },
     {
       "id": "b7f12834-78d2-424d-bf83-0c942815fbf7",
