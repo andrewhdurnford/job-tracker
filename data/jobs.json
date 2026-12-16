@@ -1,10 +1,12 @@
 {
-  "generatedAt": "2026-12-16T20:40:20.712Z",
+  "generatedAt": "2026-12-16T20:50:21.740Z",
   "bootstrap": false,
-  "lastRunNewCount": 2,
+  "lastRunNewCount": 4,
   "newKeys": [
-    "DocuSign:34719",
-    "DocuSign:34721"
+    "benchling:23329cd4-9160-4ada-ae28-ce45449a2618",
+    "benchling:036ce141-6461-4a5c-9a4f-4b3c2652fd7a",
+    "robinhood:8469593",
+    "robinhood:8469647"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -13,7 +15,7 @@
   "levelCounts": {
     "intern": 101,
     "new-grad": 11,
-    "experienced": 2125
+    "experienced": 2127
   },
   "companies": [
     {
@@ -551,7 +553,7 @@
     {
       "name": "Benchling",
       "ok": true,
-      "jobCount": 4,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -1320,10 +1322,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -3295,7 +3297,7 @@
     {
       "name": "Netskope",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -4233,7 +4235,7 @@
     {
       "name": "Robinhood",
       "ok": true,
-      "jobCount": 35,
+      "jobCount": 37,
       "error": null,
       "stale": false
     },
@@ -4639,7 +4641,7 @@
     {
       "name": "Snowflake",
       "ok": true,
-      "jobCount": 28,
+      "jobCount": 27,
       "error": null,
       "stale": false
     },
@@ -5681,10 +5683,10 @@
     },
     {
       "name": "Zoom",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Zscaler",
@@ -5702,6 +5704,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "036ce141-6461-4a5c-9a4f-4b3c2652fd7a",
+      "title": "Software Engineer, Cloud Infrastructure",
+      "location": "San Francisco, CA",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/benchling/036ce141-6461-4a5c-9a4f-4b3c2652fd7a",
+      "postedAt": "2026-12-16T20:46:21.956Z",
+      "key": "benchling:036ce141-6461-4a5c-9a4f-4b3c2652fd7a",
+      "company": "Benchling",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T20:50:21.740Z"
+    },
+    {
+      "id": "23329cd4-9160-4ada-ae28-ce45449a2618",
+      "title": "Software Engineer, Cloud Infrastructure",
+      "location": "San Francisco, CA",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/benchling/23329cd4-9160-4ada-ae28-ce45449a2618",
+      "postedAt": "2026-12-16T20:46:20.255Z",
+      "key": "benchling:23329cd4-9160-4ada-ae28-ce45449a2618",
+      "company": "Benchling",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T20:50:21.740Z"
+    },
     {
       "id": "34719",
       "title": "Platform Engineer, Distributed Systems and Infrastructure",
@@ -12998,6 +13032,22 @@
       "firstSeen": "2026-12-09T19:30:28.266Z"
     },
     {
+      "id": "8469647",
+      "title": "Senior Software Engineer",
+      "location": "Menlo Park, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8469647?t=gh_src=&gh_jid=8469647",
+      "postedAt": "2026-12-09T18:52:18.000Z",
+      "key": "robinhood:8469647",
+      "company": "Robinhood",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T20:50:21.740Z"
+    },
+    {
       "id": "4762189005",
       "title": "Principal Cybersecurity Engineer",
       "location": "Menlo Park, CA",
@@ -13044,6 +13094,22 @@
         "us"
       ],
       "firstSeen": "2026-12-09T18:30:25.209Z"
+    },
+    {
+      "id": "8469593",
+      "title": "Senior Software Engineer",
+      "location": "Menlo Park, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8469593?t=gh_src=&gh_jid=8469593",
+      "postedAt": "2026-12-09T18:26:22.000Z",
+      "key": "robinhood:8469593",
+      "company": "Robinhood",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T20:50:21.740Z"
     },
     {
       "id": "afbb911e-31db-4cfc-959a-87bbe8912f09",
@@ -33807,38 +33873,6 @@
         "us"
       ],
       "firstSeen": "2026-11-16T21:00:35.010Z"
-    },
-    {
-      "id": "850fe52e-5137-4fbb-966a-ef8e89cf6245",
-      "title": "Principal Software Engineer (Outer Loop), Engineering Systems",
-      "location": "US-CA-Menlo Park (+1 more)",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/snowflake/850fe52e-5137-4fbb-966a-ef8e89cf6245",
-      "postedAt": "2026-11-16T20:49:41.257Z",
-      "key": "snowflake:850fe52e-5137-4fbb-966a-ef8e89cf6245",
-      "company": "Snowflake",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T21:00:35.010Z"
-    },
-    {
-      "id": "8394120",
-      "title": "Staff Data SRE",
-      "location": "Santa Clara, California, United States",
-      "team": null,
-      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8394120",
-      "postedAt": "2026-11-16T20:42:48.000Z",
-      "key": "netskope:8394120",
-      "company": "Netskope",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T20:50:20.548Z"
     },
     {
       "id": "b7f12834-78d2-424d-bf83-0c942815fbf7",
