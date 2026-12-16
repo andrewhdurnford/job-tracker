@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-16T14:20:20.407Z",
+  "generatedAt": "2026-12-16T14:30:28.550Z",
   "bootstrap": false,
   "lastRunNewCount": 1,
   "newKeys": [
-    "doordashusa:8494049"
+    "databricks:8971681002"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -353,10 +353,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -1054,7 +1054,7 @@
     {
       "name": "Coinbase",
       "ok": true,
-      "jobCount": 19,
+      "jobCount": 18,
       "error": null,
       "stale": false
     },
@@ -1292,7 +1292,7 @@
     {
       "name": "Databricks",
       "ok": true,
-      "jobCount": 15,
+      "jobCount": 16,
       "error": null,
       "stale": false
     },
@@ -1319,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4133,10 +4133,10 @@
     },
     {
       "name": "Remitly",
-      "ok": true,
+      "ok": false,
       "jobCount": 24,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Remora",
@@ -4434,10 +4434,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -4728,10 +4728,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -5680,10 +5680,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -11010,7 +11010,7 @@
       "id": "fc2c1221-2aba-4c3e-907c-20fc0db7758d",
       "title": "Team Lead, Platform Engineering ",
       "location": "Palo Alto, CA",
-      "team": "Engineering",
+      "team": "AI Factory",
       "url": "https://jobs.ashbyhq.com/volta/fc2c1221-2aba-4c3e-907c-20fc0db7758d",
       "postedAt": "2026-12-10T18:04:59.530Z",
       "key": "volta:fc2c1221-2aba-4c3e-907c-20fc0db7758d",
@@ -15059,6 +15059,22 @@
         "us"
       ],
       "firstSeen": "2026-12-07T19:50:19.292Z"
+    },
+    {
+      "id": "8971681002",
+      "title": "Senior Forward Deployed Engineer (Retail)",
+      "location": "Atlanta, Georgia; Austin, Texas; Boston, Massachusetts; Chicago, Illinois; Connecticut; Dallas, Texas; Denver, Colorado; Detroit, Michigan; Florida, United States; Indiana; Kansas City, Missouri; Los Angeles, California; Minnesota; Nevada; New Jersey; New Mexico; New York City, New York; Ohio; Phoenix, Arizona; San Francisco, California; Wisconsin",
+      "team": null,
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8971681002",
+      "postedAt": "2026-12-07T19:45:13.000Z",
+      "key": "databricks:8971681002",
+      "company": "Databricks",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T14:30:28.550Z"
     },
     {
       "id": "aafb1cde-3545-4c6f-ac57-6a8d462199c3",
@@ -33788,22 +33804,6 @@
         "us"
       ],
       "firstSeen": "2026-11-16T15:20:22.410Z"
-    },
-    {
-      "id": "8368463",
-      "title": "Senior Software Engineer, TRUST Network",
-      "location": "Remote - USA",
-      "team": null,
-      "url": "https://www.coinbase.com/careers/positions/8368463?gh_jid=8368463",
-      "postedAt": "2026-11-16T14:22:31.000Z",
-      "key": "coinbase:8368463",
-      "company": "Coinbase",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T14:30:26.772Z"
     },
     {
       "id": "R30913",
