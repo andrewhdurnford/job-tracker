@@ -1,8 +1,11 @@
 {
-  "generatedAt": "2026-12-16T19:40:19.990Z",
+  "generatedAt": "2026-12-16T19:50:22.422Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 2,
+  "newKeys": [
+    "anrok:5228fe46-62f7-4950-aac4-c72a54c849ee",
+    "robinhood:8469139"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +13,7 @@
   "levelCounts": {
     "intern": 101,
     "new-grad": 11,
-    "experienced": 2124
+    "experienced": 2123
   },
   "companies": [
     {
@@ -282,7 +285,7 @@
     {
       "name": "Anrok",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1320,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -2270,7 +2273,7 @@
     {
       "name": "Hudu",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -4230,7 +4233,7 @@
     {
       "name": "Robinhood",
       "ok": true,
-      "jobCount": 30,
+      "jobCount": 31,
       "error": null,
       "stale": false
     },
@@ -4432,10 +4435,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -5063,7 +5066,7 @@
     {
       "name": "Thinking Machines Lab",
       "ok": true,
-      "jobCount": 8,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5702,23 @@
     }
   ],
   "jobs": [
+    {
+      "id": "5228fe46-62f7-4950-aac4-c72a54c849ee",
+      "title": "Data Engineer",
+      "location": "San Francisco (+3 more)",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/anrok/5228fe46-62f7-4950-aac4-c72a54c849ee",
+      "postedAt": "2026-12-16T19:42:22.854Z",
+      "key": "anrok:5228fe46-62f7-4950-aac4-c72a54c849ee",
+      "company": "Anrok",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us",
+        "remote"
+      ],
+      "firstSeen": "2026-12-16T19:50:22.422Z"
+    },
     {
       "id": "8490141",
       "title": "Security Engineer, Product Security",
@@ -12931,6 +12951,22 @@
       "firstSeen": "2026-12-09T18:12:57.522Z"
     },
     {
+      "id": "8469139",
+      "title": "Software Engineer ",
+      "location": "Menlo Park, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8469139?t=gh_src=&gh_jid=8469139",
+      "postedAt": "2026-12-09T18:12:59.000Z",
+      "key": "robinhood:8469139",
+      "company": "Robinhood",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T19:50:22.422Z"
+    },
+    {
       "id": "8976518002",
       "title": "Regional Director, Forward Deployed Engineering - Healthcare and Life Sciences",
       "location": "New York City, NY",
@@ -14152,7 +14188,7 @@
       "id": "cfed8419-296e-4a15-8944-9c6821aace79",
       "title": "Senior Software Engineer II, Payroll & Withholdings",
       "location": "Remote - Canada Only",
-      "team": "Payroll & Withholdings",
+      "team": "Product",
       "url": "https://jobs.ashbyhq.com/wrapbook/cfed8419-296e-4a15-8944-9c6821aace79",
       "postedAt": "2026-12-08T20:21:39.931Z",
       "key": "wrapbook:cfed8419-296e-4a15-8944-9c6821aace79",
@@ -33772,54 +33808,6 @@
         "us"
       ],
       "firstSeen": "2026-11-16T20:10:26.632Z"
-    },
-    {
-      "id": "ec5f88b6-e221-499c-bc8f-a27b66213b87",
-      "title": "Software Engineer, Data Infrastructure",
-      "location": "San Francisco (+1 more)",
-      "team": "Core Engineering",
-      "url": "https://jobs.ashbyhq.com/ThinkingMachines/ec5f88b6-e221-499c-bc8f-a27b66213b87",
-      "postedAt": "2026-11-16T19:46:28.895Z",
-      "key": "thinkingmachines:ec5f88b6-e221-499c-bc8f-a27b66213b87",
-      "company": "Thinking Machines Lab",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T19:50:18.940Z"
-    },
-    {
-      "id": "5b2ee0dc-0fe5-4c5d-806d-e171187e460e",
-      "title": "Software Engineer, Training Infrastructure",
-      "location": "San Francisco (+1 more)",
-      "team": "Core Engineering",
-      "url": "https://jobs.ashbyhq.com/ThinkingMachines/5b2ee0dc-0fe5-4c5d-806d-e171187e460e",
-      "postedAt": "2026-11-16T19:45:09.268Z",
-      "key": "thinkingmachines:5b2ee0dc-0fe5-4c5d-806d-e171187e460e",
-      "company": "Thinking Machines Lab",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T19:50:18.940Z"
-    },
-    {
-      "id": "d542c082-c405-45e3-abe0-7d0bd8f33445",
-      "title": "Product Security Engineer",
-      "location": "United States",
-      "team": "Core",
-      "url": "https://jobs.ashbyhq.com/hudu/d542c082-c405-45e3-abe0-7d0bd8f33445",
-      "postedAt": "2026-11-16T19:44:00.803Z",
-      "key": "hudu:d542c082-c405-45e3-abe0-7d0bd8f33445",
-      "company": "Hudu",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T19:50:18.940Z"
     },
     {
       "id": "b7f12834-78d2-424d-bf83-0c942815fbf7",
