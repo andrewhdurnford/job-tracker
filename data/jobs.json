@@ -1,9 +1,11 @@
 {
-  "generatedAt": "2026-12-16T22:30:36.895Z",
+  "generatedAt": "2026-12-16T22:40:21.424Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 3,
   "newKeys": [
-    "rillet:24f97e94-7138-4131-8251-d6dd8b99ebc4"
+    "airbnb:8496968",
+    "rillet:2fd3529b-d2d9-424c-8b54-3b19b8de2d1e",
+    "twilio:8396149"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +14,7 @@
   "levelCounts": {
     "intern": 101,
     "new-grad": 11,
-    "experienced": 2125
+    "experienced": 2128
   },
   "companies": [
     {
@@ -116,7 +118,7 @@
     {
       "name": "Airbnb",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -782,7 +784,7 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -859,7 +861,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -936,7 +938,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -4218,7 +4220,7 @@
     {
       "name": "Rillet",
       "ok": true,
-      "jobCount": 4,
+      "jobCount": 5,
       "error": null,
       "stale": false
     },
@@ -5226,7 +5228,7 @@
     {
       "name": "Twilio",
       "ok": true,
-      "jobCount": 15,
+      "jobCount": 16,
       "error": null,
       "stale": false
     },
@@ -5701,6 +5703,54 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8396149",
+      "title": "Sr Architect, Machine Learning – Identity, Fraud & Risk",
+      "location": "Remote - US",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8396149",
+      "postedAt": "2026-12-16T22:39:54.000Z",
+      "key": "twilio:8396149",
+      "company": "Twilio",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T22:40:21.424Z"
+    },
+    {
+      "id": "2fd3529b-d2d9-424c-8b54-3b19b8de2d1e",
+      "title": "Staff Software Engineer, Agent Platform",
+      "location": "New York City",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/rillet/2fd3529b-d2d9-424c-8b54-3b19b8de2d1e",
+      "postedAt": "2026-12-16T22:32:52.025Z",
+      "key": "rillet:2fd3529b-d2d9-424c-8b54-3b19b8de2d1e",
+      "company": "Rillet",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T22:40:21.424Z"
+    },
+    {
+      "id": "8496968",
+      "title": "Senior Software Engineer, Dev Tools",
+      "location": "San Francisco, CA",
+      "team": null,
+      "url": "https://careers.airbnb.com/positions/8496968?gh_jid=8496968",
+      "postedAt": "2026-12-16T22:31:09.000Z",
+      "key": "airbnb:8496968",
+      "company": "Airbnb",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T22:40:21.424Z"
+    },
     {
       "id": "24f97e94-7138-4131-8251-d6dd8b99ebc4",
       "title": "Senior Software Engineer, Agent Platform",
