@@ -1,10 +1,9 @@
 {
-  "generatedAt": "2026-12-16T00:50:19.496Z",
+  "generatedAt": "2026-12-16T01:00:36.737Z",
   "bootstrap": false,
-  "lastRunNewCount": 2,
+  "lastRunNewCount": 1,
   "newKeys": [
-    "cobot:4ebb8088-8efe-4944-b8fd-08747ef7db27",
-    "cobot:413b33ca-8093-484e-9fc7-a434ed1e2686"
+    "factory:3012b856-9dda-48b7-b497-8895de58ce55"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -354,10 +353,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -523,7 +522,7 @@
     {
       "name": "Baseten",
       "ok": true,
-      "jobCount": 8,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -1320,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -1664,7 +1663,7 @@
     {
       "name": "Factory",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -4435,10 +4434,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -5702,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "3012b856-9dda-48b7-b497-8895de58ce55",
+      "title": "Software Engineer, Data and AI",
+      "location": "San Francisco, CA",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/factory/3012b856-9dda-48b7-b497-8895de58ce55",
+      "postedAt": "2026-12-16T00:53:41.394Z",
+      "key": "factory:3012b856-9dda-48b7-b497-8895de58ce55",
+      "company": "Factory",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T01:00:36.737Z"
+    },
     {
       "id": "4ebb8088-8efe-4944-b8fd-08747ef7db27",
       "title": "AI Research Engineer Intern",
@@ -33789,22 +33804,6 @@
         "us"
       ],
       "firstSeen": "2026-11-16T04:20:19.346Z"
-    },
-    {
-      "id": "68401d04-ff32-492e-9258-2b32c5507c06",
-      "title": "Sales Analytics Engineer",
-      "location": "San Francisco",
-      "team": "Revenue Operations",
-      "url": "https://jobs.ashbyhq.com/baseten/68401d04-ff32-492e-9258-2b32c5507c06",
-      "postedAt": "2026-11-16T00:54:40.620Z",
-      "key": "baseten:68401d04-ff32-492e-9258-2b32c5507c06",
-      "company": "Baseten",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T01:00:26.853Z"
     },
     {
       "id": "JR2019127",
