@@ -1,19 +1,20 @@
 {
-  "generatedAt": "2026-12-16T23:00:31.512Z",
+  "generatedAt": "2026-12-16T23:10:19.663Z",
   "bootstrap": false,
-  "lastRunNewCount": 2,
+  "lastRunNewCount": 3,
   "newKeys": [
-    "roblox:8431246",
-    "traversal:a910865f-804f-4412-bc06-9e33888ada53"
+    "instacart:8488275",
+    "multiplylabs:c193195b-e763-4908-9a81-07c05bf605ac",
+    "robinhood:8477126"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
-    "intern": 101,
+    "intern": 102,
     "new-grad": 11,
-    "experienced": 2130
+    "experienced": 2131
   },
   "companies": [
     {
@@ -117,7 +118,7 @@
     {
       "name": "Airbnb",
       "ok": true,
-      "jobCount": 7,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -1320,10 +1321,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -2420,7 +2421,7 @@
     {
       "name": "Instacart",
       "ok": true,
-      "jobCount": 19,
+      "jobCount": 20,
       "error": null,
       "stale": false
     },
@@ -3155,7 +3156,7 @@
     {
       "name": "Multiply Labs",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -4233,7 +4234,7 @@
     {
       "name": "Robinhood",
       "ok": true,
-      "jobCount": 42,
+      "jobCount": 43,
       "error": null,
       "stale": false
     },
@@ -4435,10 +4436,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -5702,6 +5703,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "c193195b-e763-4908-9a81-07c05bf605ac",
+      "title": "Senior Robotics Perception Engineer",
+      "location": "San Francisco",
+      "team": "Robotics Software",
+      "url": "https://jobs.lever.co/multiplylabs/c193195b-e763-4908-9a81-07c05bf605ac",
+      "postedAt": "2026-12-16T23:03:27.224Z",
+      "key": "multiplylabs:c193195b-e763-4908-9a81-07c05bf605ac",
+      "company": "Multiply Labs",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T23:10:19.663Z"
+    },
+    {
+      "id": "8488275",
+      "title": "Data Science PhD Intern",
+      "location": "United States - Remote",
+      "team": null,
+      "url": "https://instacart.careers/job/?gh_jid=8488275",
+      "postedAt": "2026-12-16T23:01:23.000Z",
+      "key": "instacart:8488275",
+      "company": "Instacart",
+      "level": "intern",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T23:10:19.663Z"
+    },
     {
       "id": "8431246",
       "title": "Software Engineer, Subscriptions",
@@ -9074,6 +9107,22 @@
         "canada"
       ],
       "firstSeen": "2026-12-14T20:30:34.640Z"
+    },
+    {
+      "id": "8477126",
+      "title": "Software Engineer",
+      "location": "New York, NY",
+      "team": null,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8477126?t=gh_src=&gh_jid=8477126",
+      "postedAt": "2026-12-14T20:20:51.000Z",
+      "key": "robinhood:8477126",
+      "company": "Robinhood",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-16T23:10:19.663Z"
     },
     {
       "id": "R1007533",
@@ -33903,22 +33952,6 @@
         "us"
       ],
       "firstSeen": "2026-11-16T23:20:19.543Z"
-    },
-    {
-      "id": "8393726",
-      "title": "Engineering Manager, Machine Learning",
-      "location": "San Francisco, CA",
-      "team": null,
-      "url": "https://careers.airbnb.com/positions/8393726?gh_jid=8393726",
-      "postedAt": "2026-11-16T23:01:53.000Z",
-      "key": "airbnb:8393726",
-      "company": "Airbnb",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T23:10:34.963Z"
     },
     {
       "id": "b7f12834-78d2-424d-bf83-0c942815fbf7",
