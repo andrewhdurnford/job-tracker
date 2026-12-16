@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-16T16:50:21.333Z",
+  "generatedAt": "2026-12-16T17:00:33.201Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "Capital One:R999798"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 101,
     "new-grad": 11,
-    "experienced": 2114
+    "experienced": 2113
   },
   "companies": [
     {
@@ -351,10 +353,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": false,
+      "ok": true,
       "jobCount": 1,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Arini",
@@ -786,7 +788,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 148,
+      "jobCount": 149,
       "error": null,
       "stale": false
     },
@@ -3320,7 +3322,7 @@
     {
       "name": "New Relic",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 0,
       "error": null,
       "stale": false
     },
@@ -4797,7 +4799,7 @@
     {
       "name": "Stripe",
       "ok": true,
-      "jobCount": 16,
+      "jobCount": 15,
       "error": null,
       "stale": false
     },
@@ -5419,10 +5421,10 @@
     },
     {
       "name": "Volta Labs",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Vori",
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "R999798",
+      "title": "Director, Demand Generation- Capital One Software (Remote)",
+      "location": "2 Locations",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Director--Demand-Generation--Capital-One-Software--Remote-_R999798-1",
+      "postedAt": "2026-12-16T17:00:35.912Z",
+      "key": "Capital One:R999798",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "remote"
+      ],
+      "firstSeen": "2026-12-16T17:00:33.201Z"
+    },
     {
       "id": "R1007804",
       "title": "Deal Desk Manager, Revenue Operations - Capital One Software (Remote)",
@@ -13426,22 +13444,6 @@
       "firstSeen": "2026-12-08T22:50:18.838Z"
     },
     {
-      "id": "8318506",
-      "title": "Software Engineer, Terminal Developer Productivity",
-      "location": "US - San Francisco, Seattle, New York City",
-      "team": "8512 Terminal - Eng",
-      "url": "https://stripe.com/jobs/search?gh_jid=8318506",
-      "postedAt": "2026-12-08T22:29:44.000Z",
-      "key": "stripe:8318506",
-      "company": "Stripe",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-08T22:30:24.263Z"
-    },
-    {
       "id": "8465328",
       "title": "Android Engineer, Terminal, US",
       "location": "San Francisco, Seattle",
@@ -13713,22 +13715,6 @@
         "us"
       ],
       "firstSeen": "2026-12-08T20:40:20.376Z"
-    },
-    {
-      "id": "5499399008",
-      "title": "Principal Software Engineer - AI Platform",
-      "location": "Los Angeles, California, USA; Portland, Oregon, USA; Sacramento, California, USA; San Diego, California, USA; San Francisco, California, USA; Seattle, Washington, USA",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/newrelic/jobs/5499399008",
-      "postedAt": "2026-12-08T20:37:10.000Z",
-      "key": "newrelic:5499399008",
-      "company": "New Relic",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-14T20:30:34.640Z"
     },
     {
       "id": "8464704",
