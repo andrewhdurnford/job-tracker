@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-16T05:30:30.461Z",
+  "generatedAt": "2026-12-16T05:40:25.921Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "ambrook:5c7cebf8-4d25-43a3-a258-c50811fd23e1"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -219,7 +221,7 @@
     {
       "name": "Ambrook",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4432,10 +4434,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -4692,7 +4694,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 252,
+      "jobCount": 251,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5701,23 @@
     }
   ],
   "jobs": [
+    {
+      "id": "5c7cebf8-4d25-43a3-a258-c50811fd23e1",
+      "title": "Security Engineer",
+      "location": "New York (+3 more)",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/ambrook/5c7cebf8-4d25-43a3-a258-c50811fd23e1",
+      "postedAt": "2026-12-16T05:32:49.410Z",
+      "key": "ambrook:5c7cebf8-4d25-43a3-a258-c50811fd23e1",
+      "company": "Ambrook",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us",
+        "remote"
+      ],
+      "firstSeen": "2026-12-16T05:40:25.921Z"
+    },
     {
       "id": "8470079",
       "title": "Senior Software Engineer, Engine Orchestration",
@@ -33834,22 +33853,6 @@
         "canada"
       ],
       "firstSeen": "2026-11-16T10:40:19.533Z"
-    },
-    {
-      "id": "8944232002",
-      "title": "Site Reliability Engineer, GNC (Falcon)",
-      "location": "Hawthorne, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8944232002?gh_jid=8944232002",
-      "postedAt": "2026-11-16T05:39:26.000Z",
-      "key": "spacex:8944232002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-16T05:40:21.270Z"
     },
     {
       "id": "R30913",
