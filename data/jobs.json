@@ -1,10 +1,14 @@
 {
-  "generatedAt": "2026-12-17T17:20:24.544Z",
+  "generatedAt": "2026-12-17T17:30:25.890Z",
   "bootstrap": false,
-  "lastRunNewCount": 2,
+  "lastRunNewCount": 6,
   "newKeys": [
-    "databricks:8980150002",
-    "fivetran:8230282003"
+    "factory:14449619-5d7a-48e9-8419-d8097657955e",
+    "grafanalabs:6298260004",
+    "grafanalabs:6295339004",
+    "grafanalabs:6298285004",
+    "samsara:8498750",
+    "samsara:8430045"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -13,7 +17,7 @@
   "levelCounts": {
     "intern": 102,
     "new-grad": 10,
-    "experienced": 2132
+    "experienced": 2138
   },
   "companies": [
     {
@@ -860,7 +864,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1664,7 +1668,7 @@
     {
       "name": "Factory",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -2056,7 +2060,7 @@
     {
       "name": "Grafana Labs",
       "ok": true,
-      "jobCount": 24,
+      "jobCount": 27,
       "error": null,
       "stale": false
     },
@@ -4338,7 +4342,7 @@
     {
       "name": "Samsara",
       "ok": true,
-      "jobCount": 7,
+      "jobCount": 9,
       "error": null,
       "stale": false
     },
@@ -5681,10 +5685,10 @@
     },
     {
       "name": "Zoom",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Zscaler",
@@ -5702,6 +5706,102 @@
     }
   ],
   "jobs": [
+    {
+      "id": "14449619-5d7a-48e9-8419-d8097657955e",
+      "title": "Infrastructure Engineer",
+      "location": "San Francisco, CA",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/factory/14449619-5d7a-48e9-8419-d8097657955e",
+      "postedAt": "2026-12-17T17:26:40.063Z",
+      "key": "factory:14449619-5d7a-48e9-8419-d8097657955e",
+      "company": "Factory",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-17T17:30:25.890Z"
+    },
+    {
+      "id": "6298285004",
+      "title": "Senior Observability Architect | UK | Remote",
+      "location": "United Kingdom (Remote)",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6298285004",
+      "postedAt": "2026-12-17T17:22:23.000Z",
+      "key": "grafanalabs:6298285004",
+      "company": "Grafana Labs",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "remote"
+      ],
+      "firstSeen": "2026-12-17T17:30:25.890Z"
+    },
+    {
+      "id": "8498750",
+      "title": "Senior Applied Scientist",
+      "location": "Remote - Calgary; Remote - Canada; Remote - Montreal; Remote - Toronto",
+      "team": null,
+      "url": "https://www.samsara.com/company/careers/roles/8498750?gh_jid=8498750",
+      "postedAt": "2026-12-17T17:22:22.000Z",
+      "key": "samsara:8498750",
+      "company": "Samsara",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-17T17:30:25.890Z"
+    },
+    {
+      "id": "6298260004",
+      "title": "Senior Observability Architect | Germany | Remote",
+      "location": "Netherlands (Remote)",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6298260004",
+      "postedAt": "2026-12-17T17:22:21.000Z",
+      "key": "grafanalabs:6298260004",
+      "company": "Grafana Labs",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "remote"
+      ],
+      "firstSeen": "2026-12-17T17:30:25.890Z"
+    },
+    {
+      "id": "8430045",
+      "title": "Senior Applied Scientist",
+      "location": "Remote - DC; Remote - NYC; Remote - SF Bay Area",
+      "team": null,
+      "url": "https://www.samsara.com/company/careers/roles/8430045?gh_jid=8430045",
+      "postedAt": "2026-12-17T17:22:20.000Z",
+      "key": "samsara:8430045",
+      "company": "Samsara",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-17T17:30:25.890Z"
+    },
+    {
+      "id": "6295339004",
+      "title": "Senior Observability Architect | Germany | Remote",
+      "location": "Germany (Remote)",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6295339004",
+      "postedAt": "2026-12-17T17:22:19.000Z",
+      "key": "grafanalabs:6295339004",
+      "company": "Grafana Labs",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "remote"
+      ],
+      "firstSeen": "2026-12-17T17:30:25.890Z"
+    },
     {
       "id": "8230282003",
       "title": "Director, Systems Engineering",
