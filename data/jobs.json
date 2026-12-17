@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-17T18:43:42.315Z",
+  "generatedAt": "2026-12-17T18:50:20.402Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "anthropic:5513924008"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 101,
     "new-grad": 10,
-    "experienced": 2135
+    "experienced": 2130
   },
   "companies": [
     {
@@ -79,7 +81,7 @@
     {
       "name": "Affirm",
       "ok": true,
-      "jobCount": 20,
+      "jobCount": 18,
       "error": null,
       "stale": false
     },
@@ -303,7 +305,7 @@
     {
       "name": "Anthropic",
       "ok": true,
-      "jobCount": 23,
+      "jobCount": 24,
       "error": null,
       "stale": false
     },
@@ -591,7 +593,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -780,7 +782,7 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -857,7 +859,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -934,7 +936,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1073,7 +1075,7 @@
     {
       "name": "Column",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 0,
       "error": null,
       "stale": false
     },
@@ -2102,7 +2104,7 @@
     {
       "name": "Gusto",
       "ok": true,
-      "jobCount": 7,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -3292,7 +3294,7 @@
     {
       "name": "Netskope",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -5056,7 +5058,7 @@
     {
       "name": "The Trade Desk",
       "ok": true,
-      "jobCount": 22,
+      "jobCount": 21,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "5513924008",
+      "title": "Security Engineer - Threat Intel",
+      "location": "San Francisco, CA | New York City, NY",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513924008",
+      "postedAt": "2026-12-17T18:45:59.000Z",
+      "key": "anthropic:5513924008",
+      "company": "Anthropic",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-17T18:50:20.402Z"
+    },
     {
       "id": "R1007606",
       "title": "Full-stack Engineer 4",
@@ -19192,22 +19210,6 @@
       "postedAt": "2026-12-03T17:53:15.385Z",
       "key": "thumbtack:f8e13e37-c559-49e1-9b52-5871ce5cf2ae",
       "company": "Thumbtack",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-03T18:00:34.979Z"
-    },
-    {
-      "id": "8230900",
-      "title": "Staff Software Engineer, Unified Service Platform",
-      "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/gusto/jobs/8230900",
-      "postedAt": "2026-12-03T17:51:00.000Z",
-      "key": "gusto:8230900",
-      "company": "Gusto",
       "level": "experienced",
       "term": null,
       "regions": [
@@ -33860,86 +33862,6 @@
         "us"
       ],
       "firstSeen": "2026-11-17T19:00:27.519Z"
-    },
-    {
-      "id": "8ad3cf7b-7ea3-47f6-86c4-c83a9d78ff50",
-      "title": "Software Engineer",
-      "location": "San Francisco, CA",
-      "team": "Product & Engineering",
-      "url": "https://jobs.ashbyhq.com/column/8ad3cf7b-7ea3-47f6-86c4-c83a9d78ff50",
-      "postedAt": "2026-11-17T18:50:15.637Z",
-      "key": "column:8ad3cf7b-7ea3-47f6-86c4-c83a9d78ff50",
-      "company": "Column",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-17T18:50:21.544Z"
-    },
-    {
-      "id": "5294149007",
-      "title": "Sr Software Engineer, Agentic Applications",
-      "location": "Bellevue; New York; Seattle",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5294149007",
-      "postedAt": "2026-11-17T18:50:09.000Z",
-      "key": "thetradedesk:5294149007",
-      "company": "The Trade Desk",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-17T18:50:21.544Z"
-    },
-    {
-      "id": "8181193003",
-      "title": "Senior Software Engineer, Backend (Continuous Delivery)",
-      "location": "Remote Canada",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8181193003",
-      "postedAt": "2026-11-17T18:48:40.000Z",
-      "key": "affirm:8181193003",
-      "company": "Affirm",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "canada"
-      ],
-      "firstSeen": "2026-11-17T18:50:21.544Z"
-    },
-    {
-      "id": "8181191003",
-      "title": "Senior Software Engineer, Backend (Continuous Delivery)",
-      "location": "Remote US",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8181191003",
-      "postedAt": "2026-11-17T18:48:18.000Z",
-      "key": "affirm:8181191003",
-      "company": "Affirm",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-17T18:50:21.544Z"
-    },
-    {
-      "id": "8396693",
-      "title": "Cloud Systems Engineer",
-      "location": "United States",
-      "team": null,
-      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8396693",
-      "postedAt": "2026-11-17T18:44:11.000Z",
-      "key": "netskope:8396693",
-      "company": "Netskope",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-17T18:46:23.701Z"
     },
     {
       "id": "5297314007",
