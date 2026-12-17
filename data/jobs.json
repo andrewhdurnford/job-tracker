@@ -1,8 +1,11 @@
 {
-  "generatedAt": "2026-12-17T16:50:23.895Z",
+  "generatedAt": "2026-12-17T17:00:35.108Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 2,
+  "newKeys": [
+    "asana:8221780",
+    "assemblyai:4765046005"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -351,10 +354,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -387,7 +390,7 @@
     {
       "name": "Asana",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -422,7 +425,7 @@
     {
       "name": "AssemblyAI",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -1290,7 +1293,7 @@
     {
       "name": "Databricks",
       "ok": true,
-      "jobCount": 17,
+      "jobCount": 16,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1320,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -2479,10 +2482,10 @@
     },
     {
       "name": "Jeeves",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "JFrog",
@@ -3083,7 +3086,7 @@
       "name": "Mistral AI",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -4432,10 +4435,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -4726,10 +4729,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -5105,7 +5108,7 @@
     {
       "name": "Toast",
       "ok": true,
-      "jobCount": 9,
+      "jobCount": 8,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8221780",
+      "title": "Senior Security Engineer, Threat Response",
+      "location": "Vancouver, BC",
+      "team": null,
+      "url": "https://www.asana.com/jobs/apply/8221780?gh_jid=8221780",
+      "postedAt": "2026-12-17T16:59:32.000Z",
+      "key": "asana:8221780",
+      "company": "Asana",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-17T17:00:35.108Z"
+    },
+    {
+      "id": "4765046005",
+      "title": "Senior Research Engineer, Evaluations",
+      "location": "New York",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4765046005",
+      "postedAt": "2026-12-17T16:59:30.000Z",
+      "key": "assemblyai:4765046005",
+      "company": "AssemblyAI",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-17T17:00:35.108Z"
+    },
     {
       "id": "8496628",
       "title": "Software Developer, Compute",
@@ -9167,22 +9202,6 @@
         "canada"
       ],
       "firstSeen": "2026-12-14T22:30:25.747Z"
-    },
-    {
-      "id": "8980150002",
-      "title": "Forward Deployed Engineer- Toronto, CA",
-      "location": "Toronto, Canada",
-      "team": null,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980150002",
-      "postedAt": "2026-12-14T22:21:56.000Z",
-      "key": "databricks:8980150002",
-      "company": "Databricks",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "canada"
-      ],
-      "firstSeen": "2026-12-16T17:40:26.093Z"
     },
     {
       "id": "R0019205",
@@ -33898,22 +33917,6 @@
         "us"
       ],
       "firstSeen": "2026-11-17T17:10:23.557Z"
-    },
-    {
-      "id": "8327428",
-      "title": "Staff Software Engineer, IQ",
-      "location": "Remote, US",
-      "team": null,
-      "url": "https://careers.toasttab.com/jobs?gh_jid=8327428",
-      "postedAt": "2026-11-17T16:57:31.000Z",
-      "key": "toast:8327428",
-      "company": "Toast",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-17T17:00:32.719Z"
     },
     {
       "id": "5297314007",
