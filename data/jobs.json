@@ -1,8 +1,13 @@
 {
-  "generatedAt": "2026-12-17T21:00:35.829Z",
+  "generatedAt": "2026-12-17T21:10:31.966Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 4,
+  "newKeys": [
+    "docker:e04d8d2c-afd5-4595-93a8-494a304cae4c",
+    "epicgames:6298689004",
+    "mercor:76a155d1-bd69-49a0-9928-c42dc8764f2d",
+    "rillet:acd40feb-d62d-4b08-b368-1b8478cb042f"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +15,7 @@
   "levelCounts": {
     "intern": 101,
     "new-grad": 10,
-    "experienced": 2125
+    "experienced": 2129
   },
   "companies": [
     {
@@ -1416,7 +1421,7 @@
     {
       "name": "Docker",
       "ok": true,
-      "jobCount": 4,
+      "jobCount": 5,
       "error": null,
       "stale": false
     },
@@ -1612,7 +1617,7 @@
     {
       "name": "Epic Games",
       "ok": true,
-      "jobCount": 12,
+      "jobCount": 13,
       "error": null,
       "stale": false
     },
@@ -2970,7 +2975,7 @@
     {
       "name": "Mercor",
       "ok": true,
-      "jobCount": 4,
+      "jobCount": 5,
       "error": null,
       "stale": false
     },
@@ -4216,7 +4221,7 @@
     {
       "name": "Rillet",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -5678,10 +5683,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5699,6 +5704,71 @@
     }
   ],
   "jobs": [
+    {
+      "id": "acd40feb-d62d-4b08-b368-1b8478cb042f",
+      "title": "Senior Software Engineer, Platform",
+      "location": "New York City",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/rillet/acd40feb-d62d-4b08-b368-1b8478cb042f",
+      "postedAt": "2026-12-17T21:07:56.701Z",
+      "key": "rillet:acd40feb-d62d-4b08-b368-1b8478cb042f",
+      "company": "Rillet",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-17T21:10:31.966Z"
+    },
+    {
+      "id": "e04d8d2c-afd5-4595-93a8-494a304cae4c",
+      "title": "Principal Security Engineer",
+      "location": "Canada (+6 more)",
+      "team": "SEC-Ops & Eng",
+      "url": "https://jobs.ashbyhq.com/docker/e04d8d2c-afd5-4595-93a8-494a304cae4c",
+      "postedAt": "2026-12-17T21:04:49.976Z",
+      "key": "docker:e04d8d2c-afd5-4595-93a8-494a304cae4c",
+      "company": "Docker",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us",
+        "canada"
+      ],
+      "firstSeen": "2026-12-17T21:10:31.966Z"
+    },
+    {
+      "id": "6298689004",
+      "title": "ML Engineer",
+      "location": "Cary,North Carolina,United States",
+      "team": "Engineering Specialist",
+      "url": "https://epicgames.com/careers/jobs/6298689004?gh_jid=6298689004",
+      "postedAt": "2026-12-17T21:03:53.000Z",
+      "key": "epicgames:6298689004",
+      "company": "Epic Games",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-17T21:10:31.966Z"
+    },
+    {
+      "id": "76a155d1-bd69-49a0-9928-c42dc8764f2d",
+      "title": "Head of Fraud Engineering ",
+      "location": "New York City",
+      "team": "Security",
+      "url": "https://jobs.ashbyhq.com/mercor/76a155d1-bd69-49a0-9928-c42dc8764f2d",
+      "postedAt": "2026-12-17T21:03:34.629Z",
+      "key": "mercor:76a155d1-bd69-49a0-9928-c42dc8764f2d",
+      "company": "Mercor",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-17T21:10:31.966Z"
+    },
     {
       "id": "8499282",
       "title": "Software Engineer | UI Platform",
