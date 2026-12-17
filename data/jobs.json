@@ -1,10 +1,9 @@
 {
-  "generatedAt": "2026-12-17T20:10:19.739Z",
+  "generatedAt": "2026-12-17T20:20:24.782Z",
   "bootstrap": false,
-  "lastRunNewCount": 2,
+  "lastRunNewCount": 1,
   "newKeys": [
-    "lyft:8989165002",
-    "lyft:8988738002"
+    "openai:9a625bed-2432-43c2-a31e-05e862633819"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -354,10 +353,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -3512,7 +3511,7 @@
     {
       "name": "OpenAI",
       "ok": true,
-      "jobCount": 64,
+      "jobCount": 65,
       "error": null,
       "stale": false
     },
@@ -4435,10 +4434,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -5514,7 +5513,7 @@
     {
       "name": "WHOOP",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -5681,10 +5680,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5702,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "9a625bed-2432-43c2-a31e-05e862633819",
+      "title": "AI Support Engineer, Ads - San Francisco",
+      "location": "San Francisco",
+      "team": "Support Delivery",
+      "url": "https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819",
+      "postedAt": "2026-12-17T20:19:01.402Z",
+      "key": "openai:9a625bed-2432-43c2-a31e-05e862633819",
+      "company": "OpenAI",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-17T20:20:24.782Z"
+    },
     {
       "id": "8989165002",
       "title": "Staff Data Scientist, Rider Experience",
@@ -33863,22 +33878,6 @@
         "us"
       ],
       "firstSeen": "2026-11-17T20:30:28.584Z"
-    },
-    {
-      "id": "d4a657c1-cf85-49d1-bfa8-dfad9cf9e888",
-      "title": "Software Engineering Manager, Business Systems",
-      "location": "Boston, MA",
-      "team": "Business Systems",
-      "url": "https://jobs.ashbyhq.com/whoop/d4a657c1-cf85-49d1-bfa8-dfad9cf9e888",
-      "postedAt": "2026-11-17T20:12:05.943Z",
-      "key": "whoop:d4a657c1-cf85-49d1-bfa8-dfad9cf9e888",
-      "company": "WHOOP",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-17T20:20:20.781Z"
     },
     {
       "id": "5297314007",
