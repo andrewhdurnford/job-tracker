@@ -1,10 +1,9 @@
 {
-  "generatedAt": "2026-12-17T19:20:30.018Z",
+  "generatedAt": "2026-12-17T19:30:51.788Z",
   "bootstrap": false,
-  "lastRunNewCount": 2,
+  "lastRunNewCount": 1,
   "newKeys": [
-    "fastly:8486174",
-    "openai:3403e819-6b6b-4127-abf2-027d28dcee23"
+    "Capital One:R1006666"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -13,7 +12,7 @@
   "levelCounts": {
     "intern": 101,
     "new-grad": 10,
-    "experienced": 2131
+    "experienced": 2130
   },
   "companies": [
     {
@@ -789,7 +788,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 151,
+      "jobCount": 152,
       "error": null,
       "stale": false
     },
@@ -1320,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -2420,7 +2419,7 @@
     {
       "name": "Instacart",
       "ok": true,
-      "jobCount": 20,
+      "jobCount": 19,
       "error": null,
       "stale": false
     },
@@ -4688,7 +4687,7 @@
     {
       "name": "Sourcegraph",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -5702,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "R1006666",
+      "title": "Director, Enterprise SaaS Sales - Capital One Software (Remote)",
+      "location": "2 Locations",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Director--Enterprise-SaaS-Sales---Capital-One-Software--Remote-_R1006666-1",
+      "postedAt": "2026-12-17T19:30:54.129Z",
+      "key": "Capital One:R1006666",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "remote"
+      ],
+      "firstSeen": "2026-12-17T19:30:51.788Z"
+    },
     {
       "id": "3403e819-6b6b-4127-abf2-027d28dcee23",
       "title": "Software Engineer, Distributed Systems Reliability",
@@ -18474,22 +18489,6 @@
         "canada"
       ],
       "firstSeen": "2026-12-04T17:40:22.667Z"
-    },
-    {
-      "id": "8435070",
-      "title": "Software Engineer II, - Ads",
-      "location": "Canada - Remote (ON, AB, BC, or NS Only)",
-      "team": null,
-      "url": "https://instacart.careers/job/?gh_jid=8435070",
-      "postedAt": "2026-12-04T17:29:04.000Z",
-      "key": "instacart:8435070",
-      "company": "Instacart",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "canada"
-      ],
-      "firstSeen": "2026-12-04T17:30:33.950Z"
     },
     {
       "id": "8f1aa776-2c8a-4367-be4d-e25ba5e25fd9",
@@ -31706,22 +31705,6 @@
       "term": null,
       "regions": [
         "us"
-      ],
-      "firstSeen": "2026-11-19T17:20:19.214Z"
-    },
-    {
-      "id": "6264761004",
-      "title": "AI Transformation Architect [IC4]",
-      "location": "Remote",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/sourcegraph91/jobs/6264761004",
-      "postedAt": "2026-11-19T17:10:35.000Z",
-      "key": "sourcegraph91:6264761004",
-      "company": "Sourcegraph",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "remote"
       ],
       "firstSeen": "2026-11-19T17:20:19.214Z"
     },
