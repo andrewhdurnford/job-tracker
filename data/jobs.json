@@ -1,9 +1,12 @@
 {
-  "generatedAt": "2026-12-17T19:50:22.372Z",
+  "generatedAt": "2026-12-17T20:00:33.298Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 4,
   "newKeys": [
-    "spacex:8980338002"
+    "attentive:4532592009",
+    "harvey:92c7241b-1e79-404d-a79d-e19756630f77",
+    "peloton:8495237",
+    "peloton:8494989"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +15,7 @@
   "levelCounts": {
     "intern": 101,
     "new-grad": 10,
-    "experienced": 2126
+    "experienced": 2130
   },
   "companies": [
     {
@@ -473,7 +476,7 @@
     {
       "name": "Attentive",
       "ok": true,
-      "jobCount": 4,
+      "jobCount": 5,
       "error": null,
       "stale": false
     },
@@ -2174,7 +2177,7 @@
     {
       "name": "Harvey",
       "ok": true,
-      "jobCount": 11,
+      "jobCount": 12,
       "error": null,
       "stale": false
     },
@@ -2658,7 +2661,7 @@
       "name": "Lago",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -2742,7 +2745,7 @@
       "name": "Lingo.dev",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -2917,7 +2920,7 @@
       "name": "Material Security",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -3630,7 +3633,7 @@
     {
       "name": "Peloton",
       "ok": true,
-      "jobCount": 4,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -4828,7 +4831,7 @@
       "name": "Suger",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -5701,6 +5704,70 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8495237",
+      "title": "Senior Android Engineer",
+      "location": "New York, New York",
+      "team": null,
+      "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8495237",
+      "postedAt": "2026-12-17T19:58:49.000Z",
+      "key": "peloton:8495237",
+      "company": "Peloton",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-17T20:00:33.298Z"
+    },
+    {
+      "id": "8494989",
+      "title": "Senior Software Engineer",
+      "location": "New York, New York",
+      "team": null,
+      "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8494989",
+      "postedAt": "2026-12-17T19:58:31.000Z",
+      "key": "peloton:8494989",
+      "company": "Peloton",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-17T20:00:33.298Z"
+    },
+    {
+      "id": "92c7241b-1e79-404d-a79d-e19756630f77",
+      "title": "Engineering Manager, Product - SF",
+      "location": "San Francisco",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/harvey/92c7241b-1e79-404d-a79d-e19756630f77",
+      "postedAt": "2026-12-17T19:52:39.094Z",
+      "key": "harvey:92c7241b-1e79-404d-a79d-e19756630f77",
+      "company": "Harvey",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-17T20:00:33.298Z"
+    },
+    {
+      "id": "4532592009",
+      "title": "Senior Security Engineer, InfoSec",
+      "location": "New York, NY (Hybrid)",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/attentive/jobs/4532592009",
+      "postedAt": "2026-12-17T19:50:54.000Z",
+      "key": "attentive:4532592009",
+      "company": "Attentive",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-17T20:00:33.298Z"
+    },
     {
       "id": "8980338002",
       "title": "Software Engineer (Starshield SI)",
