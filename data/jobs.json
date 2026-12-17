@@ -1,15 +1,8 @@
 {
-  "generatedAt": "2026-12-17T17:30:25.890Z",
+  "generatedAt": "2026-12-17T17:40:26.422Z",
   "bootstrap": false,
-  "lastRunNewCount": 6,
-  "newKeys": [
-    "factory:14449619-5d7a-48e9-8419-d8097657955e",
-    "grafanalabs:6298260004",
-    "grafanalabs:6295339004",
-    "grafanalabs:6298285004",
-    "samsara:8498750",
-    "samsara:8430045"
-  ],
+  "lastRunNewCount": 0,
+  "newKeys": [],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -17,7 +10,7 @@
   "levelCounts": {
     "intern": 102,
     "new-grad": 10,
-    "experienced": 2138
+    "experienced": 2135
   },
   "companies": [
     {
@@ -764,10 +757,10 @@
     },
     {
       "name": "Canary Technologies",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Candid Health",
@@ -1297,7 +1290,7 @@
     {
       "name": "Databricks",
       "ok": true,
-      "jobCount": 17,
+      "jobCount": 16,
       "error": null,
       "stale": false
     },
@@ -4244,7 +4237,7 @@
     {
       "name": "Roblox",
       "ok": true,
-      "jobCount": 38,
+      "jobCount": 37,
       "error": null,
       "stale": false
     },
@@ -5322,7 +5315,7 @@
     {
       "name": "Valar Atomics",
       "ok": true,
-      "jobCount": 4,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -5685,10 +5678,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5701,7 +5694,7 @@
       "name": "Zuma",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "HTTP 502 Bad Gateway",
       "stale": true
     }
   ],
@@ -16861,22 +16854,6 @@
         "us"
       ],
       "firstSeen": "2026-12-07T19:50:19.292Z"
-    },
-    {
-      "id": "8971681002",
-      "title": "Senior Forward Deployed Engineer (Retail)",
-      "location": "Atlanta, Georgia; Austin, Texas; Boston, Massachusetts; Chicago, Illinois; Connecticut; Dallas, Texas; Denver, Colorado; Detroit, Michigan; Florida, United States; Indiana; Kansas City, Missouri; Los Angeles, California; Minnesota; Nevada; New Jersey; New Mexico; New York City, New York; Ohio; Phoenix, Arizona; San Francisco, California; Wisconsin",
-      "team": null,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8971681002",
-      "postedAt": "2026-12-07T19:45:13.000Z",
-      "key": "databricks:8971681002",
-      "company": "Databricks",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-17T15:00:31.641Z"
     },
     {
       "id": "aafb1cde-3545-4c6f-ac57-6a8d462199c3",
@@ -33985,38 +33962,6 @@
         "us"
       ],
       "firstSeen": "2026-11-17T17:50:20.039Z"
-    },
-    {
-      "id": "8386848",
-      "title": "Software Engineer, Communication Safety",
-      "location": "San Mateo, CA, United States",
-      "team": null,
-      "url": "https://careers.roblox.com/jobs/8386848?gh_jid=8386848",
-      "postedAt": "2026-11-17T17:39:36.000Z",
-      "key": "roblox:8386848",
-      "company": "Roblox",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-17T17:40:22.298Z"
-    },
-    {
-      "id": "4508690009",
-      "title": "Senior Cloud Infrastructure Engineer (AWS & Azure)",
-      "location": "Torrance, California, United States",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/valaratomics/jobs/4508690009",
-      "postedAt": "2026-11-17T17:33:49.000Z",
-      "key": "valaratomics:4508690009",
-      "company": "Valar Atomics",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-17T17:40:22.298Z"
     },
     {
       "id": "5297314007",
