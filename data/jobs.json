@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T05:50:23.127Z",
+  "generatedAt": "2026-12-17T06:00:38.350Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 103,
     "new-grad": 10,
-    "experienced": 2137
+    "experienced": 2136
   },
   "companies": [
     {
@@ -219,7 +219,7 @@
     {
       "name": "Ambrook",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -591,7 +591,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4432,10 +4432,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -33960,23 +33960,6 @@
         "us"
       ],
       "firstSeen": "2026-12-05T06:30:33.177Z"
-    },
-    {
-      "id": "4e463062-c104-4349-b7c4-14825f3cc44b",
-      "title": "Software Engineer, Product",
-      "location": "New York (+3 more)",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/ambrook/4e463062-c104-4349-b7c4-14825f3cc44b",
-      "postedAt": "2026-11-17T05:56:03.682Z",
-      "key": "ambrook:4e463062-c104-4349-b7c4-14825f3cc44b",
-      "company": "Ambrook",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us",
-        "remote"
-      ],
-      "firstSeen": "2026-11-17T06:00:27.107Z"
     },
     {
       "id": "5297314007",
