@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T21:20:28.175Z",
+  "generatedAt": "2026-12-17T21:30:26.357Z",
   "bootstrap": false,
   "lastRunNewCount": 2,
   "newKeys": [
-    "mercor:da3f6d36-022d-4b64-a2cc-bbf1a424cc70",
-    "rillet:69c10b2e-62cd-4439-af10-92089b9fe87d"
+    "cape:3488bc24-2c00-4e3b-b1e5-ef6db4a575a3",
+    "mercor:b8db5180-ea16-432b-a27c-35cf9554cb05"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -13,7 +13,7 @@
   "levelCounts": {
     "intern": 101,
     "new-grad": 10,
-    "experienced": 2127
+    "experienced": 2126
   },
   "companies": [
     {
@@ -775,7 +775,7 @@
     {
       "name": "Cape",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -1320,10 +1320,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -2420,7 +2420,7 @@
     {
       "name": "Instacart",
       "ok": true,
-      "jobCount": 19,
+      "jobCount": 18,
       "error": null,
       "stale": false
     },
@@ -2973,7 +2973,7 @@
     {
       "name": "Mercor",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -4435,10 +4435,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -5024,7 +5024,7 @@
     {
       "name": "Temporal",
       "ok": true,
-      "jobCount": 10,
+      "jobCount": 9,
       "error": null,
       "stale": false
     },
@@ -5479,7 +5479,7 @@
     {
       "name": "Waymo",
       "ok": true,
-      "jobCount": 20,
+      "jobCount": 19,
       "error": null,
       "stale": false
     },
@@ -5681,10 +5681,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5702,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "3488bc24-2c00-4e3b-b1e5-ef6db4a575a3",
+      "title": "Senior Software Engineer, Backend",
+      "location": "Hybrid: New York, NY",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/Cape/3488bc24-2c00-4e3b-b1e5-ef6db4a575a3",
+      "postedAt": "2026-12-17T21:21:55.181Z",
+      "key": "cape:3488bc24-2c00-4e3b-b1e5-ef6db4a575a3",
+      "company": "Cape",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-17T21:30:26.357Z"
+    },
+    {
+      "id": "b8db5180-ea16-432b-a27c-35cf9554cb05",
+      "title": "Security Engineer",
+      "location": "New York City",
+      "team": "Security",
+      "url": "https://jobs.ashbyhq.com/mercor/b8db5180-ea16-432b-a27c-35cf9554cb05",
+      "postedAt": "2026-12-17T21:19:43.750Z",
+      "key": "mercor:b8db5180-ea16-432b-a27c-35cf9554cb05",
+      "company": "Mercor",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-17T21:30:26.357Z"
+    },
     {
       "id": "69c10b2e-62cd-4439-af10-92089b9fe87d",
       "title": "Staff Software Engineer, Platform Engineering",
@@ -19378,22 +19410,6 @@
         "us"
       ],
       "firstSeen": "2026-12-07T20:50:30.421Z"
-    },
-    {
-      "id": "8443378",
-      "title": "Software Engineer II - Core Experience, Growth",
-      "location": "(Canada - Remote (ON, AB, BC, or NS Only))",
-      "team": null,
-      "url": "https://instacart.careers/job/?gh_jid=8443378",
-      "postedAt": "2026-12-03T19:04:18.000Z",
-      "key": "instacart:8443378",
-      "company": "Instacart",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "canada"
-      ],
-      "firstSeen": "2026-12-03T19:10:20.533Z"
     },
     {
       "id": "ab2b7921-1b08-432b-a04b-f6cdc03803ad",
@@ -33784,38 +33800,6 @@
         "canada"
       ],
       "firstSeen": "2026-11-17T21:40:20.728Z"
-    },
-    {
-      "id": "af8d1e25-14b1-476d-a079-0d72cc5fdcd8",
-      "title": "Senior Software Engineer, Reliability",
-      "location": "United States (Remote)",
-      "team": "Foundations",
-      "url": "https://jobs.ashbyhq.com/temporal/af8d1e25-14b1-476d-a079-0d72cc5fdcd8",
-      "postedAt": "2026-11-17T21:28:38.105Z",
-      "key": "temporal:af8d1e25-14b1-476d-a079-0d72cc5fdcd8",
-      "company": "Temporal",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-17T21:30:23.743Z"
-    },
-    {
-      "id": "8396527",
-      "title": "Director, Software Engineering - Hardware",
-      "location": "Mountain View, California, USA",
-      "team": null,
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8396527",
-      "postedAt": "2026-11-17T21:24:49.000Z",
-      "key": "waymo:8396527",
-      "company": "Waymo",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-01T01:50:21.059Z"
     },
     {
       "id": "5297314007",
