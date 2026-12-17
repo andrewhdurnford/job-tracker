@@ -1,16 +1,18 @@
 {
-  "generatedAt": "2026-12-17T14:30:30.443Z",
+  "generatedAt": "2026-12-17T14:40:22.648Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "palantir:3fad64c5-8560-483b-a73e-c34dec2fda7b"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
-    "intern": 103,
+    "intern": 102,
     "new-grad": 10,
-    "experienced": 2132
+    "experienced": 2133
   },
   "companies": [
     {
@@ -591,7 +593,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1317,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -3586,7 +3588,7 @@
     {
       "name": "Palantir",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -4432,10 +4434,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -4621,10 +4623,10 @@
     },
     {
       "name": "Snappr",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Snorkel AI",
@@ -4650,7 +4652,7 @@
     {
       "name": "Socket",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -4726,10 +4728,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -5678,10 +5680,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "3fad64c5-8560-483b-a73e-c34dec2fda7b",
+      "title": "Software Engineer - Connectivity Platform and Product",
+      "location": "New York, NY",
+      "team": "Dev",
+      "url": "https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b",
+      "postedAt": "2026-12-17T14:31:53.277Z",
+      "key": "palantir:3fad64c5-8560-483b-a73e-c34dec2fda7b",
+      "company": "Palantir",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-17T14:40:22.648Z"
+    },
     {
       "id": "R1007623",
       "title": "Full Stack Engineer 4 (Java, AWS)",
@@ -33912,22 +33930,6 @@
         "us"
       ],
       "firstSeen": "2026-11-17T15:00:34.419Z"
-    },
-    {
-      "id": "7b97ecb2-2fc6-4895-b8d9-7ce4174322e2",
-      "title": "Research Intern",
-      "location": "United States",
-      "team": "Socket Labs",
-      "url": "https://jobs.ashbyhq.com/socket/7b97ecb2-2fc6-4895-b8d9-7ce4174322e2",
-      "postedAt": "2026-11-17T14:38:07.664Z",
-      "key": "socket:7b97ecb2-2fc6-4895-b8d9-7ce4174322e2",
-      "company": "Socket",
-      "level": "intern",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-17T14:40:19.212Z"
     },
     {
       "id": "5297314007",
