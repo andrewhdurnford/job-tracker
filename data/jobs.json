@@ -1,8 +1,13 @@
 {
-  "generatedAt": "2026-12-17T17:40:26.422Z",
+  "generatedAt": "2026-12-17T17:50:20.534Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 4,
+  "newKeys": [
+    "Capital One:R1005289",
+    "kaizenlabs:f43e0a67-e750-4ab3-930a-c553c4eb826a",
+    "nextdoor:8497144",
+    "nextdoor:8497161"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +15,7 @@
   "levelCounts": {
     "intern": 102,
     "new-grad": 10,
-    "experienced": 2135
+    "experienced": 2137
   },
   "companies": [
     {
@@ -79,7 +84,7 @@
     {
       "name": "Affirm",
       "ok": true,
-      "jobCount": 22,
+      "jobCount": 20,
       "error": null,
       "stale": false
     },
@@ -591,7 +596,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -757,10 +762,10 @@
     },
     {
       "name": "Canary Technologies",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Candid Health",
@@ -786,7 +791,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 149,
+      "jobCount": 150,
       "error": null,
       "stale": false
     },
@@ -2536,7 +2541,7 @@
     {
       "name": "Kaizen Labs",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -3327,7 +3332,7 @@
     {
       "name": "Nextdoor",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 8,
       "error": null,
       "stale": false
     },
@@ -5694,11 +5699,75 @@
       "name": "Zuma",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 502 Bad Gateway",
+      "error": "HTTP 404 Not Found",
       "stale": true
     }
   ],
   "jobs": [
+    {
+      "id": "R1005289",
+      "title": "Associate, Data Scientist - US Card",
+      "location": "McLean, VA",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Associate--Data-Scientist---US-Card_R1005289-1",
+      "postedAt": "2026-12-17T17:50:23.891Z",
+      "key": "Capital One:R1005289",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-17T17:50:20.534Z"
+    },
+    {
+      "id": "f43e0a67-e750-4ab3-930a-c553c4eb826a",
+      "title": "Senior Software Engineer, Platform",
+      "location": "New York, NY",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/kaizenlabs/f43e0a67-e750-4ab3-930a-c553c4eb826a",
+      "postedAt": "2026-12-17T17:48:08.086Z",
+      "key": "kaizenlabs:f43e0a67-e750-4ab3-930a-c553c4eb826a",
+      "company": "Kaizen Labs",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-17T17:50:20.534Z"
+    },
+    {
+      "id": "8497161",
+      "title": "Vice President, Software Engineering - Monetization",
+      "location": "US Remote",
+      "team": null,
+      "url": "https://about.nextdoor.com/careers-list/?gh_jid=8497161",
+      "postedAt": "2026-12-17T17:43:54.000Z",
+      "key": "nextdoor:8497161",
+      "company": "Nextdoor",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-17T17:50:20.534Z"
+    },
+    {
+      "id": "8497144",
+      "title": "Vice President, Software Engineering - Monetization",
+      "location": "San Francisco, CA",
+      "team": null,
+      "url": "https://about.nextdoor.com/careers-list/?gh_jid=8497144",
+      "postedAt": "2026-12-17T17:43:51.000Z",
+      "key": "nextdoor:8497144",
+      "company": "Nextdoor",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-17T17:50:20.534Z"
+    },
     {
       "id": "14449619-5d7a-48e9-8419-d8097657955e",
       "title": "Infrastructure Engineer",
@@ -33930,38 +33999,6 @@
         "us"
       ],
       "firstSeen": "2026-11-17T18:00:31.362Z"
-    },
-    {
-      "id": "8197744003",
-      "title": "Manager, Software Engineering (Code Standards)",
-      "location": "Remote Canada",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8197744003",
-      "postedAt": "2026-11-17T17:42:56.000Z",
-      "key": "affirm:8197744003",
-      "company": "Affirm",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "canada"
-      ],
-      "firstSeen": "2026-11-17T17:50:20.039Z"
-    },
-    {
-      "id": "8197742003",
-      "title": "Manager, Software Engineering (Code Standards)",
-      "location": "Remote US",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8197742003",
-      "postedAt": "2026-11-17T17:42:54.000Z",
-      "key": "affirm:8197742003",
-      "company": "Affirm",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-17T17:50:20.039Z"
     },
     {
       "id": "5297314007",
