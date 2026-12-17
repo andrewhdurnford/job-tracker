@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-17T12:30:45.214Z",
+  "generatedAt": "2026-12-17T12:40:20.694Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "Capital One:R1007623"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -786,7 +788,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 149,
+      "jobCount": 150,
       "error": null,
       "stale": false
     },
@@ -1066,7 +1068,7 @@
     {
       "name": "CoLab",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -1753,7 +1755,7 @@
       "name": "Finvest",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1774,7 +1776,7 @@
       "name": "Firetiger",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -2656,7 +2658,7 @@
       "name": "Lago",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -2740,7 +2742,7 @@
       "name": "Lingo.dev",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -3046,10 +3048,10 @@
     },
     {
       "name": "Mindy",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Mirage",
@@ -3991,10 +3993,10 @@
     },
     {
       "name": "Quartzy",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Quicknode",
@@ -4826,7 +4828,7 @@
       "name": "Suger",
       "ok": false,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "R1007623",
+      "title": "Full Stack Engineer 4 (Java, AWS)",
+      "location": "McLean, VA",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Java--AWS-_R1007623-1",
+      "postedAt": "2026-12-17T12:40:24.042Z",
+      "key": "Capital One:R1007623",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-17T12:40:20.694Z"
+    },
     {
       "id": "bc31f60e-b96a-48bf-9f1d-c4e84d1a8864",
       "title": "SDE II Frontend (Contract)",
@@ -33928,22 +33946,6 @@
         "us"
       ],
       "firstSeen": "2026-11-17T13:40:20.700Z"
-    },
-    {
-      "id": "5483077008",
-      "title": "Senior Cloud Architect ",
-      "location": "USA, Remote",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/colabsoftware/jobs/5483077008",
-      "postedAt": "2026-11-17T12:31:07.000Z",
-      "key": "colabsoftware:5483077008",
-      "company": "CoLab",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-02T13:30:24.760Z"
     },
     {
       "id": "5297314007",
