@@ -1,9 +1,10 @@
 {
-  "generatedAt": "2026-12-17T18:50:20.402Z",
+  "generatedAt": "2026-12-17T19:00:31.552Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 2,
   "newKeys": [
-    "anthropic:5513924008"
+    "cobot:76b8ef02-e130-43cb-8167-841081f2f1fa",
+    "okta:8356549"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +13,7 @@
   "levelCounts": {
     "intern": 101,
     "new-grad": 10,
-    "experienced": 2130
+    "experienced": 2129
   },
   "companies": [
     {
@@ -151,7 +152,7 @@
     {
       "name": "Akuna Capital",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -1026,7 +1027,7 @@
     {
       "name": "Cobot",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -1279,7 +1280,7 @@
       "name": "Cursor",
       "ok": false,
       "jobCount": 7,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1755,7 +1756,7 @@
       "name": "Finvest",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1776,7 +1777,7 @@
       "name": "Firetiger",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1874,7 +1875,7 @@
       "name": "Foursquare",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -2063,7 +2064,7 @@
       "name": "Grammarly",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -2209,7 +2210,7 @@
     {
       "name": "Hex",
       "ok": true,
-      "jobCount": 4,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -2224,7 +2225,7 @@
       "name": "Hilbert",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -3469,7 +3470,7 @@
     {
       "name": "Okta",
       "ok": true,
-      "jobCount": 39,
+      "jobCount": 40,
       "error": null,
       "stale": false
     },
@@ -5667,7 +5668,7 @@
     {
       "name": "Zip",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -5701,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8356549",
+      "title": "Staff Software Engineer",
+      "location": "Toronto, Ontario, Canada",
+      "team": null,
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8356549",
+      "postedAt": "2026-12-17T18:58:39.000Z",
+      "key": "okta:8356549",
+      "company": "Okta",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-17T19:00:31.552Z"
+    },
+    {
+      "id": "76b8ef02-e130-43cb-8167-841081f2f1fa",
+      "title": "Staff Software Engineer, Robotics",
+      "location": "Santa Clara",
+      "team": "Software Engineering",
+      "url": "https://jobs.ashbyhq.com/cobot/76b8ef02-e130-43cb-8167-841081f2f1fa",
+      "postedAt": "2026-12-17T18:58:23.395Z",
+      "key": "cobot:76b8ef02-e130-43cb-8167-841081f2f1fa",
+      "company": "Cobot",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-17T19:00:31.552Z"
+    },
     {
       "id": "5513924008",
       "title": "Security Engineer - Threat Intel",
@@ -33814,54 +33847,6 @@
         "us"
       ],
       "firstSeen": "2026-11-17T19:40:19.655Z"
-    },
-    {
-      "id": "8359204",
-      "title": "Software Engineer - Python, Post Trade",
-      "location": "Chicago, IL",
-      "team": null,
-      "url": "https://www.akunacapital.com/careers/job/8359204/?gh_jid=8359204",
-      "postedAt": "2026-11-17T19:00:10.000Z",
-      "key": "akunacapital:8359204",
-      "company": "Akuna Capital",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-17T19:00:27.519Z"
-    },
-    {
-      "id": "ec7b16d7-3385-4675-9b75-86f38616a09b",
-      "title": "Product Security Engineer",
-      "location": "Remote - US (+2 more)",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/hex/ec7b16d7-3385-4675-9b75-86f38616a09b",
-      "postedAt": "2026-11-17T18:59:56.248Z",
-      "key": "hex:ec7b16d7-3385-4675-9b75-86f38616a09b",
-      "company": "Hex",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-17T19:10:19.940Z"
-    },
-    {
-      "id": "92f999b5-d931-443f-9cbb-f282fe0579b8",
-      "title": "Staff Software Engineer, Mobile (React Native)",
-      "location": "San Francisco",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/zip/92f999b5-d931-443f-9cbb-f282fe0579b8",
-      "postedAt": "2026-11-17T18:57:33.966Z",
-      "key": "zip:92f999b5-d931-443f-9cbb-f282fe0579b8",
-      "company": "Zip",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-17T19:00:27.519Z"
     },
     {
       "id": "5297314007",
