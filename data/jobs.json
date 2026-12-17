@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-17T22:20:34.782Z",
+  "generatedAt": "2026-12-17T22:30:49.352Z",
   "bootstrap": false,
   "lastRunNewCount": 1,
   "newKeys": [
-    "openai:9a625bed-2432-43c2-a31e-05e862633819"
+    "airbnb:8495674"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +12,7 @@
   "levelCounts": {
     "intern": 101,
     "new-grad": 10,
-    "experienced": 2111
+    "experienced": 2110
   },
   "companies": [
     {
@@ -116,7 +116,7 @@
     {
       "name": "Airbnb",
       "ok": true,
-      "jobCount": 5,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -214,7 +214,7 @@
     {
       "name": "Ambience Healthcare",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 0,
       "error": null,
       "stale": false
     },
@@ -782,7 +782,7 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1279,7 +1279,7 @@
       "name": "Cursor",
       "ok": false,
       "jobCount": 7,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1755,7 +1755,7 @@
       "name": "Finvest",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1776,7 +1776,7 @@
       "name": "Firetiger",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -5478,7 +5478,7 @@
     {
       "name": "Waymo",
       "ok": true,
-      "jobCount": 19,
+      "jobCount": 18,
       "error": null,
       "stale": false
     },
@@ -5701,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8495674",
+      "title": "Senior Fullstack Software Engineer",
+      "location": "San Francisco, CA",
+      "team": null,
+      "url": "https://careers.airbnb.com/positions/8495674?gh_jid=8495674",
+      "postedAt": "2026-12-17T22:23:01.000Z",
+      "key": "airbnb:8495674",
+      "company": "Airbnb",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-17T22:30:49.352Z"
+    },
     {
       "id": "9a625bed-2432-43c2-a31e-05e862633819",
       "title": "AI Support Engineer, Ads - San Francisco",
@@ -26583,22 +26599,6 @@
       "firstSeen": "2026-11-25T18:00:39.954Z"
     },
     {
-      "id": "c383ea44-20cd-44e4-b0c7-6d23c17f1a71",
-      "title": "IT Support Engineer (Contract)",
-      "location": "San Francisco",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/ambiencehealthcare/c383ea44-20cd-44e4-b0c7-6d23c17f1a71",
-      "postedAt": "2026-11-25T17:32:55.972Z",
-      "key": "ambiencehealthcare:c383ea44-20cd-44e4-b0c7-6d23c17f1a71",
-      "company": "Ambience Healthcare",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-25T17:40:26.357Z"
-    },
-    {
       "id": "8381244",
       "title": "Staff Software Engineer, Customer Care Platforms (SupportX & Agentic Systems)",
       "location": "Menlo Park, CA",
@@ -33527,22 +33527,6 @@
         "canada"
       ],
       "firstSeen": "2026-11-17T22:40:19.224Z"
-    },
-    {
-      "id": "8380137",
-      "title": "Senior Machine Learning Engineer, Driver Refinement & Validation",
-      "location": "Mountain View, CA, USA; San Francisco, CA, USA",
-      "team": null,
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8380137",
-      "postedAt": "2026-11-17T22:24:59.000Z",
-      "key": "waymo:8380137",
-      "company": "Waymo",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-17T22:30:30.293Z"
     },
     {
       "id": "6256104004",
