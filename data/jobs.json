@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-18T21:30:29.362Z",
+  "generatedAt": "2026-12-18T21:40:23.037Z",
   "bootstrap": false,
   "lastRunNewCount": 2,
   "newKeys": [
-    "abridge:bd5ee8ba-0163-445b-aa1a-003108197bfb",
-    "doordashusa:8502159"
+    "affirm:8230078003",
+    "affirm:8230080003"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -13,7 +13,7 @@
   "levelCounts": {
     "intern": 104,
     "new-grad": 10,
-    "experienced": 2088
+    "experienced": 2085
   },
   "companies": [
     {
@@ -82,7 +82,7 @@
     {
       "name": "Affirm",
       "ok": true,
-      "jobCount": 19,
+      "jobCount": 21,
       "error": null,
       "stale": false
     },
@@ -789,7 +789,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 155,
+      "jobCount": 154,
       "error": null,
       "stale": false
     },
@@ -937,7 +937,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1280,7 +1280,7 @@
       "name": "Cursor",
       "ok": false,
       "jobCount": 7,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1293,7 +1293,7 @@
     {
       "name": "Databricks",
       "ok": true,
-      "jobCount": 10,
+      "jobCount": 9,
       "error": null,
       "stale": false
     },
@@ -1320,10 +1320,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -1756,7 +1756,7 @@
       "name": "Finvest",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -2812,7 +2812,7 @@
     {
       "name": "Lucid Motors",
       "ok": true,
-      "jobCount": 19,
+      "jobCount": 18,
       "error": null,
       "stale": false
     },
@@ -4435,10 +4435,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -5304,7 +5304,7 @@
     {
       "name": "Upstart",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -5689,7 +5689,7 @@
     {
       "name": "Zscaler",
       "ok": true,
-      "jobCount": 21,
+      "jobCount": 20,
       "error": null,
       "stale": false
     },
@@ -5702,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8230080003",
+      "title": "Senior Software Engineer, Backend (Code Standards) ",
+      "location": "Remote Canada",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8230080003",
+      "postedAt": "2026-12-18T21:32:10.000Z",
+      "key": "affirm:8230080003",
+      "company": "Affirm",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-18T21:40:23.037Z"
+    },
+    {
+      "id": "8230078003",
+      "title": "Senior Software Engineer, Backend (Code Standards)",
+      "location": "Remote US",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8230078003",
+      "postedAt": "2026-12-18T21:32:07.000Z",
+      "key": "affirm:8230078003",
+      "company": "Affirm",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-18T21:40:23.037Z"
+    },
     {
       "id": "8502159",
       "title": "Senior Security Engineer, Proactive Security - Platform",
@@ -7351,22 +7383,6 @@
         "us"
       ],
       "firstSeen": "2026-12-17T18:00:33.364Z"
-    },
-    {
-      "id": "R1005289",
-      "title": "Associate, Data Scientist - US Card",
-      "location": "McLean, VA",
-      "team": null,
-      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Associate--Data-Scientist---US-Card_R1005289-1",
-      "postedAt": "2026-12-17T17:50:23.891Z",
-      "key": "Capital One:R1005289",
-      "company": "Capital One",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-17T17:50:20.534Z"
     },
     {
       "id": "240b10d9-566a-4d43-9589-80e93c9dc2a9",
@@ -31017,22 +31033,6 @@
       "firstSeen": "2026-11-20T17:50:20.622Z"
     },
     {
-      "id": "5283490007",
-      "title": "Sr. Software Development Engineer",
-      "location": "Santa Clara, California, USA",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283490007",
-      "postedAt": "2026-11-20T17:38:35.000Z",
-      "key": "zscaler:5283490007",
-      "company": "Zscaler",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-16T17:10:21.197Z"
-    },
-    {
       "id": "8350696",
       "title": "Staff Data Scientist - Martech Platform (ML/Algos)",
       "location": "San Francisco, CA",
@@ -32350,22 +32350,6 @@
       "firstSeen": "2026-11-19T18:10:20.873Z"
     },
     {
-      "id": "5286853007",
-      "title": "Sr. Technical Quality Engineer",
-      "location": "Phoenix, AZ",
-      "team": null,
-      "url": "https://lucidmotors.com/careers/search/5286853007?gh_jid=5286853007",
-      "postedAt": "2026-11-19T17:14:10.000Z",
-      "key": "lucidmotors:5286853007",
-      "company": "Lucid Motors",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-19T17:20:19.214Z"
-    },
-    {
       "id": "8204496003",
       "title": "Senior IT Systems Engineer, Migration",
       "location": "United States - Remote",
@@ -33166,39 +33150,6 @@
         "us"
       ],
       "firstSeen": "2026-11-18T21:50:20.522Z"
-    },
-    {
-      "id": "8400676",
-      "title": "Senior Software Engineer, Home Lending",
-      "location": "United States | Remote",
-      "team": null,
-      "url": "https://careers.upstart.com/jobs?gh_jid=8400676",
-      "postedAt": "2026-11-18T21:34:16.000Z",
-      "key": "upstart:8400676",
-      "company": "Upstart",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us",
-        "remote"
-      ],
-      "firstSeen": "2026-11-18T21:40:28.069Z"
-    },
-    {
-      "id": "8950673002",
-      "title": "Staff Software Engineer - Threat and Abuse Defense",
-      "location": "Mountain View, California",
-      "team": null,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8950673002",
-      "postedAt": "2026-11-18T21:32:51.000Z",
-      "key": "databricks:8950673002",
-      "company": "Databricks",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-18T21:40:28.069Z"
     },
     {
       "id": "9f5d7596-501a-4934-9a25-daba53412e95",
