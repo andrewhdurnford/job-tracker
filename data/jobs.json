@@ -1,18 +1,21 @@
 {
-  "generatedAt": "2026-12-18T00:20:25.100Z",
+  "generatedAt": "2026-12-18T00:30:34.747Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 4,
   "newKeys": [
-    "spacex:8991867002"
+    "openai:ee38846e-d933-4711-a406-892c3872833e",
+    "openai:e9a498f6-957c-4a46-921f-da7353baeef1",
+    "openai:bf959f6d-6542-45ca-9aee-44d51832b37a",
+    "roblox:8347779"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
-    "intern": 101,
+    "intern": 102,
     "new-grad": 10,
-    "experienced": 2098
+    "experienced": 2100
   },
   "companies": [
     {
@@ -353,10 +356,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -936,7 +939,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1319,10 +1322,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -3511,7 +3514,7 @@
     {
       "name": "OpenAI",
       "ok": true,
-      "jobCount": 61,
+      "jobCount": 64,
       "error": null,
       "stale": false
     },
@@ -4239,7 +4242,7 @@
     {
       "name": "Roblox",
       "ok": true,
-      "jobCount": 39,
+      "jobCount": 40,
       "error": null,
       "stale": false
     },
@@ -5667,7 +5670,7 @@
     {
       "name": "Zip",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -5680,10 +5683,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5701,6 +5704,74 @@
     }
   ],
   "jobs": [
+    {
+      "id": "ee38846e-d933-4711-a406-892c3872833e",
+      "title": "Principal Full Stack Software Engineer, ChatSRE",
+      "location": "Mountain View",
+      "team": "Applied AI Engineering",
+      "url": "https://jobs.ashbyhq.com/openai/ee38846e-d933-4711-a406-892c3872833e",
+      "postedAt": "2026-12-18T00:27:09.590Z",
+      "key": "openai:ee38846e-d933-4711-a406-892c3872833e",
+      "company": "OpenAI",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-18T00:30:34.747Z"
+    },
+    {
+      "id": "e9a498f6-957c-4a46-921f-da7353baeef1",
+      "title": "Principal Applied AI Engineer, ChatSRE",
+      "location": "Mountain View",
+      "team": "Applied AI Engineering",
+      "url": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1",
+      "postedAt": "2026-12-18T00:26:54.446Z",
+      "key": "openai:e9a498f6-957c-4a46-921f-da7353baeef1",
+      "company": "OpenAI",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-18T00:30:34.747Z"
+    },
+    {
+      "id": "bf959f6d-6542-45ca-9aee-44d51832b37a",
+      "title": "Principal Software Engineer, ChatSRE",
+      "location": "Mountain View",
+      "team": "Applied AI Engineering",
+      "url": "https://jobs.ashbyhq.com/openai/bf959f6d-6542-45ca-9aee-44d51832b37a",
+      "postedAt": "2026-12-18T00:26:11.821Z",
+      "key": "openai:bf959f6d-6542-45ca-9aee-44d51832b37a",
+      "company": "OpenAI",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-18T00:30:34.747Z"
+    },
+    {
+      "id": "8347779",
+      "title": "[2027] Analytics Data Product Intern",
+      "location": "San Mateo, CA, United States",
+      "team": null,
+      "url": "https://careers.roblox.com/jobs/8347779?gh_jid=8347779",
+      "postedAt": "2026-12-18T00:23:06.000Z",
+      "key": "roblox:8347779",
+      "company": "Roblox",
+      "level": "intern",
+      "term": {
+        "label": "2027",
+        "seasons": [],
+        "year": 2027
+      },
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-18T00:30:34.747Z"
+    },
     {
       "id": "8991867002",
       "title": "Software Engineer (Falcon)",
@@ -33312,22 +33383,6 @@
       "postedAt": "2026-11-18T00:30:54.000Z",
       "key": "okta:8385710",
       "company": "Okta",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-18T00:40:25.712Z"
-    },
-    {
-      "id": "9aea2627-bc0a-45ca-9255-e68e79a6e503",
-      "title": "Staff Software Engineer, Approvals",
-      "location": "San Francisco",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/zip/9aea2627-bc0a-45ca-9255-e68e79a6e503",
-      "postedAt": "2026-11-18T00:30:01.248Z",
-      "key": "zip:9aea2627-bc0a-45ca-9255-e68e79a6e503",
-      "company": "Zip",
       "level": "experienced",
       "term": null,
       "regions": [
