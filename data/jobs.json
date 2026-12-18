@@ -1,14 +1,10 @@
 {
-  "generatedAt": "2026-12-18T20:10:25.173Z",
+  "generatedAt": "2026-12-18T20:20:29.182Z",
   "bootstrap": false,
-  "lastRunNewCount": 6,
+  "lastRunNewCount": 2,
   "newKeys": [
-    "faire:8964438002",
-    "faire:8964441002",
-    "okta:8404661",
-    "roblox:8448356",
-    "thumbtack:60a23d36-7d5e-477a-9db3-2d2872da9f4c",
-    "thumbtack:19c470f0-2e30-4b2d-9f8d-251d84e615fd"
+    "datadog:8501791",
+    "fivetran:8238650003"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -1304,7 +1300,7 @@
     {
       "name": "Datadog",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -1324,10 +1320,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -1794,7 +1790,7 @@
     {
       "name": "Fivetran",
       "ok": true,
-      "jobCount": 8,
+      "jobCount": 9,
       "error": null,
       "stale": false
     },
@@ -3957,7 +3953,7 @@
     {
       "name": "Protege",
       "ok": true,
-      "jobCount": 5,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -4439,10 +4435,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Sesame",
@@ -5685,15 +5681,15 @@
     },
     {
       "name": "Zoom",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Zscaler",
       "ok": true,
-      "jobCount": 22,
+      "jobCount": 21,
       "error": null,
       "stale": false
     },
@@ -5706,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8238650003",
+      "title": "Manager, Cloud Onboarding Architects",
+      "location": "Remote, Colorado, United States, AMER",
+      "team": null,
+      "url": "https://www.fivetran.com/careers/job?gh_jid=8238650003",
+      "postedAt": "2026-12-18T20:14:42.000Z",
+      "key": "fivetran:8238650003",
+      "company": "Fivetran",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-18T20:20:29.182Z"
+    },
+    {
+      "id": "8501791",
+      "title": "Staff Software Engineer - Infrastructure Experiences",
+      "location": "New York, New York, USA",
+      "team": null,
+      "url": "https://careers.datadoghq.com/detail/8501791/?gh_jid=8501791",
+      "postedAt": "2026-12-18T20:12:33.000Z",
+      "key": "datadog:8501791",
+      "company": "Datadog",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-18T20:20:29.182Z"
+    },
     {
       "id": "8448356",
       "title": "Software Engineer, Continuous Integration",
@@ -9562,7 +9590,7 @@
     {
       "id": "80f1c4de-8597-4ebc-9b02-4c898dac5f28",
       "title": "Senior Software Engineer, Mobile Core",
-      "location": "Hybrid: Arlington, VA",
+      "location": "Hybrid: New York, NY",
       "team": "Engineering",
       "url": "https://jobs.ashbyhq.com/Cape/80f1c4de-8597-4ebc-9b02-4c898dac5f28",
       "postedAt": "2026-12-15T21:36:29.418Z",
@@ -30861,22 +30889,6 @@
       "firstSeen": "2026-11-20T17:50:20.622Z"
     },
     {
-      "id": "5283494007",
-      "title": "Software Development Engineer",
-      "location": "Santa Clara, California, USA",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283494007",
-      "postedAt": "2026-11-20T17:38:40.000Z",
-      "key": "zscaler:5283494007",
-      "company": "Zscaler",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-16T17:10:21.197Z"
-    },
-    {
       "id": "5283490007",
       "title": "Sr. Software Development Engineer",
       "location": "Santa Clara, California, USA",
@@ -33203,23 +33215,6 @@
         "us"
       ],
       "firstSeen": "2026-11-18T20:40:19.894Z"
-    },
-    {
-      "id": "3ff9849f-4175-4526-adc5-0255d43dd688",
-      "title": "Staff Technical Lead Manager, Ingestion",
-      "location": "Remote",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/protege/3ff9849f-4175-4526-adc5-0255d43dd688",
-      "postedAt": "2026-11-18T20:10:48.988Z",
-      "key": "protege:3ff9849f-4175-4526-adc5-0255d43dd688",
-      "company": "Protege",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us",
-        "remote"
-      ],
-      "firstSeen": "2026-11-18T20:20:18.717Z"
     },
     {
       "id": "9f5d7596-501a-4934-9a25-daba53412e95",
