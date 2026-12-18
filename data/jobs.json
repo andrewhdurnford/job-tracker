@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T09:10:21.404Z",
+  "generatedAt": "2026-12-18T09:20:24.976Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -780,7 +780,7 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -857,7 +857,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4432,10 +4432,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -5678,10 +5678,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -6650,7 +6650,7 @@
     },
     {
       "id": "6298260004",
-      "title": "Senior Observability Architect | Germany | Remote",
+      "title": "Senior Observability Architect | Netherlands | Remote",
       "location": "Netherlands (Remote)",
       "team": null,
       "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6298260004",
