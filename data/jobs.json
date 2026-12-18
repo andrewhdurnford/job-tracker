@@ -1,11 +1,14 @@
 {
-  "generatedAt": "2026-12-18T19:50:25.740Z",
+  "generatedAt": "2026-12-18T20:10:25.173Z",
   "bootstrap": false,
-  "lastRunNewCount": 3,
+  "lastRunNewCount": 6,
   "newKeys": [
-    "anthropic:5515271008",
-    "Capital One:R1008022",
-    "snyk:1eb4c7e5-b289-4990-8d89-963d0a1dd1c9"
+    "faire:8964438002",
+    "faire:8964441002",
+    "okta:8404661",
+    "roblox:8448356",
+    "thumbtack:60a23d36-7d5e-477a-9db3-2d2872da9f4c",
+    "thumbtack:19c470f0-2e30-4b2d-9f8d-251d84e615fd"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -14,7 +17,7 @@
   "levelCounts": {
     "intern": 104,
     "new-grad": 10,
-    "experienced": 2087
+    "experienced": 2089
   },
   "companies": [
     {
@@ -3834,10 +3837,10 @@
     },
     {
       "name": "Porter",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "PostEra",
@@ -4241,7 +4244,7 @@
     {
       "name": "Roblox",
       "ok": true,
-      "jobCount": 41,
+      "jobCount": 42,
       "error": null,
       "stale": false
     },
@@ -4388,7 +4391,7 @@
     {
       "name": "Security Scorecard",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -5081,7 +5084,7 @@
     {
       "name": "Thumbtack",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -5704,6 +5707,22 @@
   ],
   "jobs": [
     {
+      "id": "8448356",
+      "title": "Software Engineer, Continuous Integration",
+      "location": "San Mateo, CA, United States",
+      "team": null,
+      "url": "https://careers.roblox.com/jobs/8448356?gh_jid=8448356",
+      "postedAt": "2026-12-18T19:52:21.000Z",
+      "key": "roblox:8448356",
+      "company": "Roblox",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-18T20:10:25.173Z"
+    },
+    {
       "id": "R1008022",
       "title": "Director, Software Engineering",
       "location": "Toronto, ON",
@@ -5718,6 +5737,38 @@
         "canada"
       ],
       "firstSeen": "2026-12-18T19:50:25.740Z"
+    },
+    {
+      "id": "19c470f0-2e30-4b2d-9f8d-251d84e615fd",
+      "title": "Senior Software Engineer, Design Systems",
+      "location": "Remote, Ontario (+1 more)",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/thumbtack/19c470f0-2e30-4b2d-9f8d-251d84e615fd",
+      "postedAt": "2026-12-18T19:50:05.667Z",
+      "key": "thumbtack:19c470f0-2e30-4b2d-9f8d-251d84e615fd",
+      "company": "Thumbtack",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-18T20:10:25.173Z"
+    },
+    {
+      "id": "60a23d36-7d5e-477a-9db3-2d2872da9f4c",
+      "title": "Senior Software Engineer, Design Systems",
+      "location": "Remote, United States",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/thumbtack/60a23d36-7d5e-477a-9db3-2d2872da9f4c",
+      "postedAt": "2026-12-18T19:50:03.188Z",
+      "key": "thumbtack:60a23d36-7d5e-477a-9db3-2d2872da9f4c",
+      "company": "Thumbtack",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-18T20:10:25.173Z"
     },
     {
       "id": "5515271008",
@@ -17815,38 +17866,6 @@
       "firstSeen": "2026-12-07T21:00:29.097Z"
     },
     {
-      "id": "8974238002",
-      "title": "Senior Security Engineer - Infrastructure Security",
-      "location": "San Francisco, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/faire/jobs/8974238002?gh_jid=8974238002",
-      "postedAt": "2026-12-07T20:40:40.000Z",
-      "key": "faire:8974238002",
-      "company": "Faire",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-07T20:50:30.421Z"
-    },
-    {
-      "id": "8974236002",
-      "title": "Senior Security Engineer - Infrastructure Security",
-      "location": "Toronto, ON",
-      "team": null,
-      "url": "https://boards.greenhouse.io/faire/jobs/8974236002?gh_jid=8974236002",
-      "postedAt": "2026-12-07T20:40:15.000Z",
-      "key": "faire:8974236002",
-      "company": "Faire",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "canada"
-      ],
-      "firstSeen": "2026-12-07T20:40:18.954Z"
-    },
-    {
       "id": "8214631003",
       "title": "Staff Data Scientist - Pricing",
       "location": "United States",
@@ -25863,6 +25882,38 @@
       "firstSeen": "2026-11-30T15:00:32.657Z"
     },
     {
+      "id": "8964441002",
+      "title": "Staff Software Engineer - Product Security",
+      "location": "San Francisco, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/faire/jobs/8964441002?gh_jid=8964441002",
+      "postedAt": "2026-11-30T14:28:59.000Z",
+      "key": "faire:8964441002",
+      "company": "Faire",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-18T20:10:25.173Z"
+    },
+    {
+      "id": "8964438002",
+      "title": "Staff Software Engineer - Product Security",
+      "location": "Toronto, ON",
+      "team": null,
+      "url": "https://boards.greenhouse.io/faire/jobs/8964438002?gh_jid=8964438002",
+      "postedAt": "2026-11-30T14:28:57.000Z",
+      "key": "faire:8964438002",
+      "company": "Faire",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-18T20:10:25.173Z"
+    },
+    {
       "id": "b1026ed1-1134-48cc-a8ad-780241ca7651",
       "title": "Sr. Network Development Engineer",
       "location": "Sunnyvale, CA (+3 more)",
@@ -30554,6 +30605,22 @@
       "firstSeen": "2026-11-20T20:20:18.973Z"
     },
     {
+      "id": "8404661",
+      "title": "Manager, Software Engineering in Test",
+      "location": "Toronto, ON, Canada",
+      "team": null,
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8404661",
+      "postedAt": "2026-11-20T19:34:56.000Z",
+      "key": "okta:8404661",
+      "company": "Okta",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-18T20:10:25.173Z"
+    },
+    {
       "id": "8950837002",
       "title": "Maintenance & Reliability Engineer",
       "location": "Hawthorne, CA",
@@ -33153,38 +33220,6 @@
         "remote"
       ],
       "firstSeen": "2026-11-18T20:20:18.717Z"
-    },
-    {
-      "id": "8396543",
-      "title": "Staff IT Engineer, Security & GRC",
-      "location": "Remote (US/LATAM)",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/securityscorecard/jobs/8396543",
-      "postedAt": "2026-11-18T19:59:20.000Z",
-      "key": "securityscorecard:8396543",
-      "company": "Security Scorecard",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-18T20:00:26.956Z"
-    },
-    {
-      "id": "8359871",
-      "title": "Staff Software Engineer ",
-      "location": "Washington, District of Columbia, United States",
-      "team": null,
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359871",
-      "postedAt": "2026-11-18T19:56:51.000Z",
-      "key": "okta:8359871",
-      "company": "Okta",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-18T20:00:26.956Z"
     },
     {
       "id": "9f5d7596-501a-4934-9a25-daba53412e95",
