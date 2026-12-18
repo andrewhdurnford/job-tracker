@@ -1,19 +1,18 @@
 {
-  "generatedAt": "2026-12-18T23:00:36.740Z",
+  "generatedAt": "2026-12-18T23:10:24.727Z",
   "bootstrap": false,
-  "lastRunNewCount": 2,
+  "lastRunNewCount": 1,
   "newKeys": [
-    "block:5515919008",
-    "block:5515634008"
+    "openai:7f34040e-6963-42bc-be3b-c022e6e205b5"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
-    "intern": 103,
+    "intern": 102,
     "new-grad": 10,
-    "experienced": 2084
+    "experienced": 2085
   },
   "companies": [
     {
@@ -354,10 +353,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -1320,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -3512,7 +3511,7 @@
     {
       "name": "OpenAI",
       "ok": true,
-      "jobCount": 65,
+      "jobCount": 66,
       "error": null,
       "stale": false
     },
@@ -4435,10 +4434,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -5479,7 +5478,7 @@
     {
       "name": "Waymo",
       "ok": true,
-      "jobCount": 18,
+      "jobCount": 17,
       "error": null,
       "stale": false
     },
@@ -5681,10 +5680,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5702,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "7f34040e-6963-42bc-be3b-c022e6e205b5",
+      "title": "Sustaining Test Engineer",
+      "location": "San Francisco",
+      "team": "Compute",
+      "url": "https://jobs.ashbyhq.com/openai/7f34040e-6963-42bc-be3b-c022e6e205b5",
+      "postedAt": "2026-12-18T23:04:24.006Z",
+      "key": "openai:7f34040e-6963-42bc-be3b-c022e6e205b5",
+      "company": "OpenAI",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-18T23:10:24.727Z"
+    },
     {
       "id": "5515919008",
       "title": "Senior Software Engineer, Service Infrastructure — Compute & Observability",
@@ -15491,28 +15506,6 @@
       "company": "Capital One",
       "level": "experienced",
       "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-09T19:40:20.985Z"
-    },
-    {
-      "id": "8465430",
-      "title": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
-      "location": "Mountain View, California, United States",
-      "team": null,
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
-      "postedAt": "2026-12-09T19:38:30.000Z",
-      "key": "waymo:8465430",
-      "company": "Waymo",
-      "level": "intern",
-      "term": {
-        "label": "Summer 2027",
-        "seasons": [
-          "summer"
-        ],
-        "year": 2027
-      },
       "regions": [
         "us"
       ],
