@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-18T04:20:44.377Z",
+  "generatedAt": "2026-12-18T04:30:34.800Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "natera:6271406004"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 102,
     "new-grad": 10,
-    "experienced": 2097
+    "experienced": 2098
   },
   "companies": [
     {
@@ -3243,7 +3245,7 @@
     {
       "name": "Natera",
       "ok": true,
-      "jobCount": 8,
+      "jobCount": 9,
       "error": null,
       "stale": false
     },
@@ -4432,10 +4434,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "6271406004",
+      "title": "Software Engineer III",
+      "location": "US Remote",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/natera/jobs/6271406004",
+      "postedAt": "2026-12-18T04:26:05.000Z",
+      "key": "natera:6271406004",
+      "company": "Natera",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-18T04:30:34.800Z"
+    },
     {
       "id": "7802186003",
       "title": "Senior Software Engineer, Payments",
