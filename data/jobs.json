@@ -1,10 +1,9 @@
 {
-  "generatedAt": "2026-12-18T00:10:28.241Z",
+  "generatedAt": "2026-12-18T00:20:25.100Z",
   "bootstrap": false,
-  "lastRunNewCount": 2,
+  "lastRunNewCount": 1,
   "newKeys": [
-    "airbnb:8496968",
-    "Capital One:R1007663"
+    "spacex:8991867002"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -354,10 +353,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": false,
+      "ok": true,
       "jobCount": 1,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Arini",
@@ -937,7 +936,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1320,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -1790,7 +1789,7 @@
     {
       "name": "Fivetran",
       "ok": true,
-      "jobCount": 9,
+      "jobCount": 8,
       "error": null,
       "stale": false
     },
@@ -4435,10 +4434,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -4695,7 +4694,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 247,
+      "jobCount": 248,
       "error": null,
       "stale": false
     },
@@ -5681,10 +5680,10 @@
     },
     {
       "name": "Zoom",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Zscaler",
@@ -5702,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8991867002",
+      "title": "Software Engineer (Falcon)",
+      "location": "Hawthorne, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8991867002?gh_jid=8991867002",
+      "postedAt": "2026-12-18T00:18:02.000Z",
+      "key": "spacex:8991867002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-18T00:20:25.100Z"
+    },
     {
       "id": "R1007663",
       "title": "Principal Associate, Front End Design Systems",
@@ -19692,22 +19707,6 @@
       "url": "https://www.fivetran.com/careers/job?gh_jid=8221931003",
       "postedAt": "2026-12-03T15:13:40.000Z",
       "key": "fivetran:8221931003",
-      "company": "Fivetran",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-03T16:50:22.330Z"
-    },
-    {
-      "id": "8222366003",
-      "title": "Senior Staff Forward Deployed Engineer",
-      "location": "Remote, California, United States, AMER",
-      "team": null,
-      "url": "https://www.fivetran.com/careers/job?gh_jid=8222366003",
-      "postedAt": "2026-12-03T15:08:54.000Z",
-      "key": "fivetran:8222366003",
       "company": "Fivetran",
       "level": "experienced",
       "term": null,
