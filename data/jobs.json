@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-18T07:20:27.050Z",
+  "generatedAt": "2026-12-18T07:31:00.805Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "etched:b03b607d-88ef-4871-8496-98cfee9cef4b"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 102,
     "new-grad": 10,
-    "experienced": 2096
+    "experienced": 2097
   },
   "companies": [
     {
@@ -351,10 +353,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -1317,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -1626,7 +1628,7 @@
     {
       "name": "Etched",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "b03b607d-88ef-4871-8496-98cfee9cef4b",
+      "title": "Accelerator Software Engineer, Diagnostics and Debug",
+      "location": "San Jose",
+      "team": "Software",
+      "url": "https://jobs.ashbyhq.com/Etched/b03b607d-88ef-4871-8496-98cfee9cef4b",
+      "postedAt": "2026-12-18T07:28:30.410Z",
+      "key": "etched:b03b607d-88ef-4871-8496-98cfee9cef4b",
+      "company": "Etched",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-18T07:31:00.805Z"
+    },
     {
       "id": "6271406004",
       "title": "Software Engineer III",
