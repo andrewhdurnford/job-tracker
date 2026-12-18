@@ -1,8 +1,11 @@
 {
-  "generatedAt": "2026-12-18T16:30:28.981Z",
+  "generatedAt": "2026-12-18T16:40:24.588Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 2,
+  "newKeys": [
+    "tripactions:8499135",
+    "tripactions:8489883"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +13,7 @@
   "levelCounts": {
     "intern": 103,
     "new-grad": 10,
-    "experienced": 2089
+    "experienced": 2090
   },
   "companies": [
     {
@@ -1317,10 +1320,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -2844,7 +2847,7 @@
     {
       "name": "Lyft",
       "ok": true,
-      "jobCount": 11,
+      "jobCount": 10,
       "error": null,
       "stale": false
     },
@@ -3250,7 +3253,7 @@
     {
       "name": "Navan",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -4726,10 +4729,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -5699,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8499135",
+      "title": "Senior Software Engineer (Frontend Fullstack)",
+      "location": "Bengaluru, IN",
+      "team": null,
+      "url": "https://navan.com/careers/openings?gh_jid=8499135",
+      "postedAt": "2026-12-18T16:32:03.000Z",
+      "key": "tripactions:8499135",
+      "company": "Navan",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-18T16:40:24.588Z"
+    },
+    {
+      "id": "8489883",
+      "title": "Staff Software Engineer ",
+      "location": "Bengaluru, IN",
+      "team": null,
+      "url": "https://navan.com/careers/openings?gh_jid=8489883",
+      "postedAt": "2026-12-18T16:31:53.000Z",
+      "key": "tripactions:8489883",
+      "company": "Navan",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-18T16:40:24.588Z"
+    },
     {
       "id": "8495455",
       "title": "Data Scientist, Web Security",
@@ -33195,22 +33230,6 @@
         "us"
       ],
       "firstSeen": "2026-11-18T17:10:19.101Z"
-    },
-    {
-      "id": "8950102002",
-      "title": "Android Software Developer, Lyft Urban Solutions",
-      "location": "Montreal, Canada",
-      "team": null,
-      "url": "https://app.careerpuck.com/job-board/lyft/job/8950102002?gh_jid=8950102002",
-      "postedAt": "2026-11-18T16:32:08.000Z",
-      "key": "lyft:8950102002",
-      "company": "Lyft",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "canada"
-      ],
-      "firstSeen": "2026-11-18T16:40:32.838Z"
     },
     {
       "id": "6264458004",
