@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-18T09:30:30.156Z",
+  "generatedAt": "2026-12-18T09:40:23.382Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "pennylane:e20a4334-e814-4ebf-9e00-e4238ba7bd20"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 102,
     "new-grad": 10,
-    "experienced": 2094
+    "experienced": 2095
   },
   "companies": [
     {
@@ -3083,7 +3085,7 @@
       "name": "Mistral AI",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "HTTP 502 Bad Gateway",
       "stale": true
     },
     {
@@ -3649,7 +3651,7 @@
     {
       "name": "Pennylane",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -4432,10 +4434,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Sesame",
@@ -5678,10 +5680,10 @@
     },
     {
       "name": "Zoom",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Zscaler",
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "e20a4334-e814-4ebf-9e00-e4238ba7bd20",
+      "title": "Staff Engineer",
+      "location": "Remote",
+      "team": "Software Engineering",
+      "url": "https://jobs.ashbyhq.com/pennylane/e20a4334-e814-4ebf-9e00-e4238ba7bd20",
+      "postedAt": "2026-12-18T09:34:35.802Z",
+      "key": "pennylane:e20a4334-e814-4ebf-9e00-e4238ba7bd20",
+      "company": "Pennylane",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "remote"
+      ],
+      "firstSeen": "2026-12-18T09:40:23.382Z"
+    },
     {
       "id": "b03b607d-88ef-4871-8496-98cfee9cef4b",
       "title": "Accelerator Software Engineer, Diagnostics and Debug",
