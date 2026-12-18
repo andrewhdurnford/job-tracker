@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-18T01:30:26.600Z",
+  "generatedAt": "2026-12-18T01:40:28.576Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "halluminate:9927cca0-6fd1-4b2b-988d-f4e8a8e49e85"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 102,
     "new-grad": 10,
-    "experienced": 2097
+    "experienced": 2098
   },
   "companies": [
     {
@@ -591,7 +593,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1317,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -2130,7 +2132,7 @@
     {
       "name": "Halluminate",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "9927cca0-6fd1-4b2b-988d-f4e8a8e49e85",
+      "title": "Member of Technical Staff - IT Engineer",
+      "location": "San Francisco",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/halluminate/9927cca0-6fd1-4b2b-988d-f4e8a8e49e85",
+      "postedAt": "2026-12-18T01:33:38.228Z",
+      "key": "halluminate:9927cca0-6fd1-4b2b-988d-f4e8a8e49e85",
+      "company": "Halluminate",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-18T01:40:28.576Z"
+    },
     {
       "id": "60632beb-2b6d-4c21-a7aa-2905c6b42fc0",
       "title": "Lead, Platform Engineer",
@@ -21321,7 +21339,7 @@
     },
     {
       "id": "8329091",
-      "title": "Senior Software Engineer, Developer Infrastructure ",
+      "title": "Software Engineer, Developer Infrastructure ",
       "location": "Menlo Park, CA",
       "team": null,
       "url": "https://boards.greenhouse.io/robinhood/jobs/8329091?t=gh_src=&gh_jid=8329091",
