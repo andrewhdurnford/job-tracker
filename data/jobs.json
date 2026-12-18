@@ -1,9 +1,11 @@
 {
-  "generatedAt": "2026-12-18T19:40:23.980Z",
+  "generatedAt": "2026-12-18T19:50:25.740Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 3,
   "newKeys": [
-    "roblox:8412820"
+    "anthropic:5515271008",
+    "Capital One:R1008022",
+    "snyk:1eb4c7e5-b289-4990-8d89-963d0a1dd1c9"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +14,7 @@
   "levelCounts": {
     "intern": 104,
     "new-grad": 10,
-    "experienced": 2085
+    "experienced": 2087
   },
   "companies": [
     {
@@ -305,7 +307,7 @@
     {
       "name": "Anthropic",
       "ok": true,
-      "jobCount": 23,
+      "jobCount": 24,
       "error": null,
       "stale": false
     },
@@ -788,7 +790,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 153,
+      "jobCount": 154,
       "error": null,
       "stale": false
     },
@@ -1319,10 +1321,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -2986,7 +2988,7 @@
     {
       "name": "Mercury",
       "ok": true,
-      "jobCount": 4,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -3832,10 +3834,10 @@
     },
     {
       "name": "Porter",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "PostEra",
@@ -4434,10 +4436,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -4645,7 +4647,7 @@
     {
       "name": "Snyk",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -5702,6 +5704,54 @@
   ],
   "jobs": [
     {
+      "id": "R1008022",
+      "title": "Director, Software Engineering",
+      "location": "Toronto, ON",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Director--Software-Engineering_R1008022-1",
+      "postedAt": "2026-12-18T19:50:29.093Z",
+      "key": "Capital One:R1008022",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-18T19:50:25.740Z"
+    },
+    {
+      "id": "5515271008",
+      "title": "Staff+ Security Engineer, Public Sector",
+      "location": "Washington, DC",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515271008",
+      "postedAt": "2026-12-18T19:45:31.000Z",
+      "key": "anthropic:5515271008",
+      "company": "Anthropic",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-18T19:50:25.740Z"
+    },
+    {
+      "id": "1eb4c7e5-b289-4990-8d89-963d0a1dd1c9",
+      "title": "Senior Software Engineer",
+      "location": "United States - Boston Office",
+      "team": "R&D",
+      "url": "https://jobs.ashbyhq.com/Snyk/1eb4c7e5-b289-4990-8d89-963d0a1dd1c9",
+      "postedAt": "2026-12-18T19:41:13.594Z",
+      "key": "snyk:1eb4c7e5-b289-4990-8d89-963d0a1dd1c9",
+      "company": "Snyk",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-18T19:50:25.740Z"
+    },
+    {
       "id": "8412820",
       "title": "Principal Software Engineer, Developer Frameworks & Tools",
       "location": "San Mateo, CA, United States",
@@ -5735,7 +5785,7 @@
     },
     {
       "id": "8469704",
-      "title": "Software Engineer, Authentication",
+      "title": "Software Engineer, Account Authentication",
       "location": "San Mateo, CA, United States",
       "team": null,
       "url": "https://careers.roblox.com/jobs/8469704?gh_jid=8469704",
@@ -7623,23 +7673,6 @@
         "us"
       ],
       "firstSeen": "2026-12-17T00:20:21.780Z"
-    },
-    {
-      "id": "6297109004",
-      "title": "Senior Engineering Manager - Reliability",
-      "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/mercury/jobs/6297109004",
-      "postedAt": "2026-12-17T00:06:08.000Z",
-      "key": "mercury:6297109004",
-      "company": "Mercury",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us",
-        "canada"
-      ],
-      "firstSeen": "2026-12-17T00:10:20.672Z"
     },
     {
       "id": "4c4ca464-3613-4d3d-96e1-980dc4f6e6c8",
