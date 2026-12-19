@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:10:44.002Z",
+  "generatedAt": "2026-12-19T19:20:30.204Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 102,
     "new-grad": 10,
-    "experienced": 2052
+    "experienced": 2050
   },
   "companies": [
     {
@@ -198,7 +198,7 @@
     {
       "name": "Alpaca",
       "ok": true,
-      "jobCount": 4,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4104,7 +4104,7 @@
     {
       "name": "Reddit",
       "ok": true,
-      "jobCount": 12,
+      "jobCount": 11,
       "error": null,
       "stale": false
     },
@@ -4432,10 +4432,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -32519,38 +32519,6 @@
         "us"
       ],
       "firstSeen": "2026-11-19T20:00:27.502Z"
-    },
-    {
-      "id": "8368600",
-      "title": "Senior Staff Machine Learning Engineer, Ads Ranking ",
-      "location": "Remote - United States",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8368600",
-      "postedAt": "2026-11-19T19:18:02.000Z",
-      "key": "reddit:8368600",
-      "company": "Reddit",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-19T19:20:19.704Z"
-    },
-    {
-      "id": "6265262004",
-      "title": "Senior Data Scientist, Research",
-      "location": "Remote - Americas ",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/alpaca/jobs/6265262004",
-      "postedAt": "2026-11-19T19:13:14.000Z",
-      "key": "alpaca:6265262004",
-      "company": "Alpaca",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "remote"
-      ],
-      "firstSeen": "2026-11-19T19:20:19.704Z"
     },
     {
       "id": "R1001437",
