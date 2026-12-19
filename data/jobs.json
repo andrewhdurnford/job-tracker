@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T16:00:32.408Z",
+  "generatedAt": "2026-12-19T16:10:26.812Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,13 +10,13 @@
   "levelCounts": {
     "intern": 102,
     "new-grad": 10,
-    "experienced": 2064
+    "experienced": 2063
   },
   "companies": [
     {
       "name": "1Password",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 5,
       "error": null,
       "stale": false
     },
@@ -780,7 +780,7 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -934,7 +934,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -4432,10 +4432,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Sesame",
@@ -5671,10 +5671,10 @@
     },
     {
       "name": "Zippi",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Zoom",
@@ -32744,23 +32744,6 @@
         "us"
       ],
       "firstSeen": "2026-12-07T16:10:20.994Z"
-    },
-    {
-      "id": "fe895753-ca89-4266-ab5c-85cb39950cee",
-      "title": "Senior Developer, Device Trust",
-      "location": "Remote (United States | Canada)",
-      "team": "Security",
-      "url": "https://jobs.ashbyhq.com/1password/fe895753-ca89-4266-ab5c-85cb39950cee",
-      "postedAt": "2026-11-19T16:03:27.803Z",
-      "key": "1password:fe895753-ca89-4266-ab5c-85cb39950cee",
-      "company": "1Password",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us",
-        "canada"
-      ],
-      "firstSeen": "2026-11-19T16:10:23.526Z"
     },
     {
       "id": "R1003306",
