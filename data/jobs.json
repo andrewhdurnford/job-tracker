@@ -1,10 +1,8 @@
 {
-  "generatedAt": "2026-12-19T01:10:29.824Z",
+  "generatedAt": "2026-12-19T01:20:48.184Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
-  "newKeys": [
-    "anthropic:5515668008"
-  ],
+  "lastRunNewCount": 0,
+  "newKeys": [],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -12,7 +10,7 @@
   "levelCounts": {
     "intern": 102,
     "new-grad": 10,
-    "experienced": 2086
+    "experienced": 2083
   },
   "companies": [
     {
@@ -1319,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -3126,7 +3124,7 @@
     {
       "name": "Momentus",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -3742,7 +3740,7 @@
     {
       "name": "Pinecone",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 0,
       "error": null,
       "stale": false
     },
@@ -4434,10 +4432,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -33078,54 +33076,6 @@
         "canada"
       ],
       "firstSeen": "2026-11-19T01:50:18.669Z"
-    },
-    {
-      "id": "6265858004",
-      "title": "Software Engineering Manager ",
-      "location": "San Jose, CA, United States",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/momentus/jobs/6265858004",
-      "postedAt": "2026-11-19T01:19:24.000Z",
-      "key": "momentus:6265858004",
-      "company": "Momentus",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-19T01:20:18.380Z"
-    },
-    {
-      "id": "8beaa81a-20be-4b3c-a38c-b85d13bf1df9",
-      "title": "Senior/Staff Software Engineer, Search & Retrieval Infrastructure",
-      "location": "New York City",
-      "team": "R&D",
-      "url": "https://jobs.ashbyhq.com/pinecone/8beaa81a-20be-4b3c-a38c-b85d13bf1df9",
-      "postedAt": "2026-11-19T01:15:12.630Z",
-      "key": "pinecone:8beaa81a-20be-4b3c-a38c-b85d13bf1df9",
-      "company": "Pinecone",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-19T01:20:18.380Z"
-    },
-    {
-      "id": "7ef089cb-a721-4ad8-a6d0-c390e64991d2",
-      "title": "Senior/Staff Software Engineer, Search & Retrieval Infrastructure",
-      "location": "US Remote",
-      "team": "R&D",
-      "url": "https://jobs.ashbyhq.com/pinecone/7ef089cb-a721-4ad8-a6d0-c390e64991d2",
-      "postedAt": "2026-11-19T01:15:09.691Z",
-      "key": "pinecone:7ef089cb-a721-4ad8-a6d0-c390e64991d2",
-      "company": "Pinecone",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-19T01:20:18.380Z"
     },
     {
       "id": "9f5d7596-501a-4934-9a25-daba53412e95",
