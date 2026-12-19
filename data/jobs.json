@@ -1,8 +1,11 @@
 {
-  "generatedAt": "2026-12-19T00:10:39.090Z",
+  "generatedAt": "2026-12-19T00:20:41.207Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 2,
+  "newKeys": [
+    "serval:a760beb3-ce7d-45da-a37e-91fefdfd2a1a",
+    "serval:9b9316ed-c6e3-4bac-82ba-7af16f50822f"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +13,7 @@
   "levelCounts": {
     "intern": 102,
     "new-grad": 10,
-    "experienced": 2085
+    "experienced": 2087
   },
   "companies": [
     {
@@ -1317,10 +1320,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -4426,7 +4429,7 @@
     {
       "name": "Serval",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "a760beb3-ce7d-45da-a37e-91fefdfd2a1a",
+      "title": "Software Engineer, Infrastructure, Public Sector",
+      "location": "San Francisco",
+      "team": "Core Engineering",
+      "url": "https://jobs.ashbyhq.com/Serval/a760beb3-ce7d-45da-a37e-91fefdfd2a1a",
+      "postedAt": "2026-12-19T00:17:27.545Z",
+      "key": "serval:a760beb3-ce7d-45da-a37e-91fefdfd2a1a",
+      "company": "Serval",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-19T00:20:41.207Z"
+    },
+    {
+      "id": "9b9316ed-c6e3-4bac-82ba-7af16f50822f",
+      "title": "Software Engineer, Backend, Public Sector",
+      "location": "San Francisco",
+      "team": "Core Engineering",
+      "url": "https://jobs.ashbyhq.com/Serval/9b9316ed-c6e3-4bac-82ba-7af16f50822f",
+      "postedAt": "2026-12-19T00:17:22.283Z",
+      "key": "serval:9b9316ed-c6e3-4bac-82ba-7af16f50822f",
+      "company": "Serval",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-19T00:20:41.207Z"
+    },
     {
       "id": "5516018008",
       "title": "Software Engineer, Cloud Infrastructure — Platform Foundations",
