@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T14:30:34.426Z",
+  "generatedAt": "2026-12-19T14:40:28.121Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 102,
     "new-grad": 10,
-    "experienced": 2071
+    "experienced": 2069
   },
   "companies": [
     {
@@ -591,7 +591,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -780,7 +780,7 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -857,7 +857,7 @@
       "name": "Cedar",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -934,7 +934,7 @@
       "name": "Chronosphere",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1172,7 +1172,7 @@
       "name": "Corvus Robotics",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1277,7 +1277,7 @@
       "name": "Cursor",
       "ok": false,
       "jobCount": 7,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -3537,7 +3537,7 @@
     {
       "name": "Oscar Health",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -4244,7 +4244,7 @@
     {
       "name": "Roboflow",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 0,
       "error": null,
       "stale": false
     },
@@ -32841,39 +32841,6 @@
         "canada"
       ],
       "firstSeen": "2026-11-19T14:50:23.982Z"
-    },
-    {
-      "id": "8346730",
-      "title": "Senior Data Scientist, Oswell",
-      "location": "New York, New York, United States",
-      "team": null,
-      "url": "https://oscarhealth.com/careers/jobs?gh_jid=8346730",
-      "postedAt": "2026-11-19T14:33:49.000Z",
-      "key": "oscar:8346730",
-      "company": "Oscar Health",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-19T14:40:18.808Z"
-    },
-    {
-      "id": "b901822f-46c5-4d03-8e6e-bba36bd1e11f",
-      "title": "Security Engineer",
-      "location": "NY, SF or Remote ",
-      "team": "Infrastructure",
-      "url": "https://jobs.ashbyhq.com/roboflow/b901822f-46c5-4d03-8e6e-bba36bd1e11f",
-      "postedAt": "2026-11-19T14:30:37.276Z",
-      "key": "roboflow:b901822f-46c5-4d03-8e6e-bba36bd1e11f",
-      "company": "Roboflow",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us",
-        "remote"
-      ],
-      "firstSeen": "2026-11-19T14:40:18.808Z"
     },
     {
       "id": "R1003306",
