@@ -1,8 +1,11 @@
 {
-  "generatedAt": "2026-12-19T05:20:22.390Z",
+  "generatedAt": "2026-12-19T05:30:26.662Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 2,
+  "newKeys": [
+    "natera:6301953004",
+    "natera:6291883004"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -785,10 +788,10 @@
     },
     {
       "name": "Capital One",
-      "ok": true,
+      "ok": false,
       "jobCount": 154,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "CaptivateIQ",
@@ -3243,7 +3246,7 @@
     {
       "name": "Natera",
       "ok": true,
-      "jobCount": 7,
+      "jobCount": 9,
       "error": null,
       "stale": false
     },
@@ -3886,10 +3889,10 @@
     },
     {
       "name": "Procore",
-      "ok": true,
+      "ok": false,
       "jobCount": 5,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Prodigal",
@@ -4237,7 +4240,7 @@
     {
       "name": "Roblox",
       "ok": true,
-      "jobCount": 43,
+      "jobCount": 41,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "6301953004",
+      "title": "Lead Quality Engineer",
+      "location": "Austin, TX",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/natera/jobs/6301953004",
+      "postedAt": "2026-12-19T05:25:02.000Z",
+      "key": "natera:6301953004",
+      "company": "Natera",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-19T05:30:26.662Z"
+    },
+    {
+      "id": "6291883004",
+      "title": "Lead Quality Engineer",
+      "location": "San Carlos, CA",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/natera/jobs/6291883004",
+      "postedAt": "2026-12-19T05:25:00.000Z",
+      "key": "natera:6291883004",
+      "company": "Natera",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-19T05:30:26.662Z"
+    },
     {
       "id": "5515668008",
       "title": "Staff+ Hypervisor Engineer, Security Labs",
@@ -8477,22 +8512,6 @@
       "firstSeen": "2026-12-16T21:50:22.289Z"
     },
     {
-      "id": "8445237",
-      "title": "Senior Software Engineer, Data Platform Orchestration",
-      "location": "San Mateo, CA, United States",
-      "team": null,
-      "url": "https://careers.roblox.com/jobs/8445237?gh_jid=8445237",
-      "postedAt": "2026-12-16T21:36:19.000Z",
-      "key": "roblox:8445237",
-      "company": "Roblox",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-16T21:40:21.121Z"
-    },
-    {
       "id": "8477651",
       "title": "Senior Platform Engineer",
       "location": "Salt Lake City, Utah; Toronto, Ontario",
@@ -10741,22 +10760,6 @@
         "us"
       ],
       "firstSeen": "2026-12-15T05:40:29.976Z"
-    },
-    {
-      "id": "8438941",
-      "title": "Senior Software Engineer, Core Services",
-      "location": "San Mateo, CA, United States",
-      "team": null,
-      "url": "https://careers.roblox.com/jobs/8438941?gh_jid=8438941",
-      "postedAt": "2026-12-15T03:04:52.000Z",
-      "key": "roblox:8438941",
-      "company": "Roblox",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-15T03:10:22.638Z"
     },
     {
       "id": "8477890",
