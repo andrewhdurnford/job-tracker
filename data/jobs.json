@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:10:27.296Z",
+  "generatedAt": "2026-12-20T19:30:28.671Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 93,
     "new-grad": 10,
-    "experienced": 1981
+    "experienced": 1976
   },
   "companies": [
     {
@@ -351,10 +351,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4363,7 +4363,7 @@
     {
       "name": "Saronic",
       "ok": true,
-      "jobCount": 7,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -4432,10 +4432,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -4692,7 +4692,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 239,
+      "jobCount": 238,
       "error": null,
       "stale": false
     },
@@ -4853,7 +4853,7 @@
     {
       "name": "Suno",
       "ok": true,
-      "jobCount": 4,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -5224,7 +5224,7 @@
     {
       "name": "Twilio",
       "ok": true,
-      "jobCount": 12,
+      "jobCount": 10,
       "error": null,
       "stale": false
     },
@@ -31093,70 +31093,6 @@
       "firstSeen": "2026-12-18T20:10:25.173Z"
     },
     {
-      "id": "8950837002",
-      "title": "Maintenance & Reliability Engineer",
-      "location": "Hawthorne, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8950837002?gh_jid=8950837002",
-      "postedAt": "2026-11-20T19:29:04.000Z",
-      "key": "spacex:8950837002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-20T19:40:19.144Z"
-    },
-    {
-      "id": "8405805",
-      "title": "Senior Engineer, Security Automation",
-      "location": "Remote - US",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8405805",
-      "postedAt": "2026-11-20T19:23:22.000Z",
-      "key": "twilio:8405805",
-      "company": "Twilio",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-20T19:30:34.594Z"
-    },
-    {
-      "id": "8405813",
-      "title": "Principal Engineer, Cloud Security",
-      "location": "Remote - US",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8405813",
-      "postedAt": "2026-11-20T19:22:00.000Z",
-      "key": "twilio:8405813",
-      "company": "Twilio",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-20T19:30:34.594Z"
-    },
-    {
-      "id": "aafcc246-a98a-4433-ab6f-2eb420368254",
-      "title": "Staff Data Engineer",
-      "location": "Austin, TX",
-      "team": "Internal Business Tools",
-      "url": "https://jobs.ashbyhq.com/saronic/aafcc246-a98a-4433-ab6f-2eb420368254",
-      "postedAt": "2026-11-20T19:16:08.628Z",
-      "key": "saronic:aafcc246-a98a-4433-ab6f-2eb420368254",
-      "company": "Saronic",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-20T19:20:19.386Z"
-    },
-    {
       "id": "6267187004",
       "title": "Staff Software Engineer, Agentic Tools",
       "location": "Remote - United States",
@@ -33318,22 +33254,6 @@
         "us"
       ],
       "firstSeen": "2026-11-03T20:00:28.774Z"
-    },
-    {
-      "id": "84af340c-efff-42b6-9861-4baee60b7405",
-      "title": "Senior/Staff Software Engineer, Bots + Fraud",
-      "location": "San Francisco",
-      "team": "Security Engineering ",
-      "url": "https://jobs.ashbyhq.com/suno/84af340c-efff-42b6-9861-4baee60b7405",
-      "postedAt": "2026-11-03T17:39:18.556Z",
-      "key": "suno:84af340c-efff-42b6-9861-4baee60b7405",
-      "company": "Suno",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-03T17:40:22.828Z"
     },
     {
       "id": "R30689",
