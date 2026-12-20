@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T01:20:35.208Z",
+  "generatedAt": "2026-12-20T01:30:37.012Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -8,7 +8,7 @@
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
-    "intern": 96,
+    "intern": 95,
     "new-grad": 10,
     "experienced": 2026
   },
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -2809,7 +2809,7 @@
     {
       "name": "Lucid Motors",
       "ok": true,
-      "jobCount": 12,
+      "jobCount": 11,
       "error": null,
       "stale": false
     },
@@ -4726,10 +4726,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -31964,28 +31964,6 @@
         "us"
       ],
       "firstSeen": "2026-11-20T01:50:16.998Z"
-    },
-    {
-      "id": "5290921007",
-      "title": "Intern, Infotainment Software, Summer 2027",
-      "location": "Newark, CA",
-      "team": null,
-      "url": "https://lucidmotors.com/careers/search/5290921007?gh_jid=5290921007",
-      "postedAt": "2026-11-20T01:27:26.000Z",
-      "key": "lucidmotors:5290921007",
-      "company": "Lucid Motors",
-      "level": "intern",
-      "term": {
-        "label": "Summer 2027",
-        "seasons": [
-          "summer"
-        ],
-        "year": 2027
-      },
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-20T01:30:24.784Z"
     },
     {
       "id": "R1006281",
