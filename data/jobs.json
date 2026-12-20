@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:50:25.808Z",
+  "generatedAt": "2026-12-20T22:00:43.431Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 93,
     "new-grad": 10,
-    "experienced": 1959
+    "experienced": 1958
   },
   "companies": [
     {
@@ -863,7 +863,7 @@
     {
       "name": "Cerebras Systems",
       "ok": true,
-      "jobCount": 11,
+      "jobCount": 10,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -3769,7 +3769,7 @@
       "name": "Plaid",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 502 Bad Gateway",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -4432,10 +4432,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -30801,22 +30801,6 @@
         "us"
       ],
       "firstSeen": "2026-11-20T22:10:26.016Z"
-    },
-    {
-      "id": "a3f0196e-3ca9-40ca-a3d6-b0c4611b15b6",
-      "title": "Senior Product Quality Engineer",
-      "location": "Sunnyvale, CA",
-      "team": "Quality & Reliability",
-      "url": "https://jobs.ashbyhq.com/cerebras/a3f0196e-3ca9-40ca-a3d6-b0c4611b15b6",
-      "postedAt": "2026-11-20T21:50:46.517Z",
-      "key": "cerebras:a3f0196e-3ca9-40ca-a3d6-b0c4611b15b6",
-      "company": "Cerebras Systems",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-20T22:00:29.364Z"
     },
     {
       "id": "6267187004",
