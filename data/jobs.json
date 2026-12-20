@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:40:25.669Z",
+  "generatedAt": "2026-12-20T22:50:24.445Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -5636,10 +5636,10 @@
     },
     {
       "name": "Zendesk",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zerocater",
@@ -5678,10 +5678,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
