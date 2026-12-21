@@ -1,10 +1,9 @@
 {
-  "generatedAt": "2026-12-21T18:50:37.488Z",
+  "generatedAt": "2026-12-21T19:00:33.704Z",
   "bootstrap": false,
-  "lastRunNewCount": 2,
+  "lastRunNewCount": 1,
   "newKeys": [
-    "airbnb:8506861",
-    "spacex:8995803002"
+    "robinhood:8502577"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -13,7 +12,7 @@
   "levelCounts": {
     "intern": 93,
     "new-grad": 10,
-    "experienced": 1925
+    "experienced": 1926
   },
   "companies": [
     {
@@ -256,10 +255,10 @@
     },
     {
       "name": "Anchorage",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Andera",
@@ -4233,7 +4232,7 @@
     {
       "name": "Robinhood",
       "ok": true,
-      "jobCount": 48,
+      "jobCount": 49,
       "error": null,
       "stale": false
     },
@@ -4435,10 +4434,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -5702,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8502577",
+      "title": "Senior Data Scientist, Brokerage",
+      "location": "Menlo Park, CA; New York, NY",
+      "team": null,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8502577?t=gh_src=&gh_jid=8502577",
+      "postedAt": "2026-12-21T18:58:15.000Z",
+      "key": "robinhood:8502577",
+      "company": "Robinhood",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-21T19:00:33.704Z"
+    },
     {
       "id": "8506861",
       "title": "Data Science Intern, Guest & Host (PhD)",
