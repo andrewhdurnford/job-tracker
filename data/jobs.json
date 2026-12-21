@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T12:50:24.222Z",
+  "generatedAt": "2026-12-21T13:00:34.408Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 92,
     "new-grad": 10,
-    "experienced": 1927
+    "experienced": 1926
   },
   "companies": [
     {
@@ -303,7 +303,7 @@
     {
       "name": "Anthropic",
       "ok": true,
-      "jobCount": 23,
+      "jobCount": 22,
       "error": null,
       "stale": false
     },
@@ -4131,10 +4131,10 @@
     },
     {
       "name": "Remitly",
-      "ok": true,
+      "ok": false,
       "jobCount": 25,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Remora",
@@ -5678,10 +5678,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -30251,22 +30251,6 @@
         "us"
       ],
       "firstSeen": "2026-11-21T17:30:24.195Z"
-    },
-    {
-      "id": "5489567008",
-      "title": "Research Engineer / Research Scientist, Finetuning",
-      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5489567008",
-      "postedAt": "2026-11-21T12:52:27.000Z",
-      "key": "anthropic:5489567008",
-      "company": "Anthropic",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-21T13:00:26.559Z"
     },
     {
       "id": "R_107210",
