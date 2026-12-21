@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-21T16:20:23.808Z",
+  "generatedAt": "2026-12-21T16:30:29.660Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "spacex:8994281002"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 92,
     "new-grad": 10,
-    "experienced": 1928
+    "experienced": 1929
   },
   "companies": [
     {
@@ -1317,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4692,7 +4694,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 237,
+      "jobCount": 238,
       "error": null,
       "stale": false
     },
@@ -4826,7 +4828,7 @@
       "name": "Suger",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "HTTP 504 Gateway Time-out",
       "stale": true
     },
     {
@@ -5636,10 +5638,10 @@
     },
     {
       "name": "Zendesk",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zerocater",
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8994281002",
+      "title": "Security Engineer (Identity and Access Management)",
+      "location": "Redmond, WA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/8994281002?gh_jid=8994281002",
+      "postedAt": "2026-12-21T16:21:31.000Z",
+      "key": "spacex:8994281002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-21T16:30:29.660Z"
+    },
     {
       "id": "8494821",
       "title": "Systems Reliability Engineer (SRE), Edge",
