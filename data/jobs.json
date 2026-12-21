@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T01:30:31.895Z",
+  "generatedAt": "2026-12-21T01:40:30.080Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 92,
     "new-grad": 10,
-    "experienced": 1936
+    "experienced": 1934
   },
   "companies": [
     {
@@ -1290,7 +1290,7 @@
     {
       "name": "Databricks",
       "ok": true,
-      "jobCount": 10,
+      "jobCount": 9,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4432,10 +4432,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -4615,7 +4615,7 @@
     {
       "name": "SnapMagic",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -30379,38 +30379,6 @@
         "us"
       ],
       "firstSeen": "2026-11-21T02:00:25.417Z"
-    },
-    {
-      "id": "8951023002",
-      "title": "Sr. Staff Forward Deployed Engineer",
-      "location": "Remote - Washington D.C.; Washington, D.C.",
-      "team": null,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8951023002",
-      "postedAt": "2026-11-21T01:40:04.000Z",
-      "key": "databricks:8951023002",
-      "company": "Databricks",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-21T01:40:23.221Z"
-    },
-    {
-      "id": "d06f6752-1110-4708-9d80-8cfaf73795fe",
-      "title": "Software Lead",
-      "location": "San Francisco Office",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/snapmagic/d06f6752-1110-4708-9d80-8cfaf73795fe",
-      "postedAt": "2026-11-21T01:37:57.001Z",
-      "key": "snapmagic:d06f6752-1110-4708-9d80-8cfaf73795fe",
-      "company": "SnapMagic",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-21T01:40:23.221Z"
     },
     {
       "id": "R_107210",
