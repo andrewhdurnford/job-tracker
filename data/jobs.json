@@ -1,9 +1,11 @@
 {
-  "generatedAt": "2026-12-21T21:30:40.984Z",
+  "generatedAt": "2026-12-21T21:40:27.822Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 3,
   "newKeys": [
-    "baseten:3a416e0e-0ff8-428a-bbac-9b35bdd4c0d2"
+    "baseten:bb927ddf-d648-4c19-b230-9461d137b01a",
+    "baseten:8bff6ef2-72fe-4369-8e40-bfeb5b0ea91f",
+    "regent:a58ce2b6-9bdc-428e-a658-d85f0c110bd8"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +14,7 @@
   "levelCounts": {
     "intern": 93,
     "new-grad": 10,
-    "experienced": 1943
+    "experienced": 1945
   },
   "companies": [
     {
@@ -522,7 +524,7 @@
     {
       "name": "Baseten",
       "ok": true,
-      "jobCount": 5,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -788,7 +790,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 141,
+      "jobCount": 140,
       "error": null,
       "stale": false
     },
@@ -4127,7 +4129,7 @@
     {
       "name": "REGENT",
       "ok": true,
-      "jobCount": 5,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -5680,10 +5682,10 @@
     },
     {
       "name": "Zoom",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Zscaler",
@@ -5701,6 +5703,56 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8bff6ef2-72fe-4369-8e40-bfeb5b0ea91f",
+      "title": "Security Engineer, Detection and Response",
+      "location": "Remote",
+      "team": "Security",
+      "url": "https://jobs.ashbyhq.com/baseten/8bff6ef2-72fe-4369-8e40-bfeb5b0ea91f",
+      "postedAt": "2026-12-21T21:34:13.482Z",
+      "key": "baseten:8bff6ef2-72fe-4369-8e40-bfeb5b0ea91f",
+      "company": "Baseten",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us",
+        "remote"
+      ],
+      "firstSeen": "2026-12-21T21:40:27.822Z"
+    },
+    {
+      "id": "a58ce2b6-9bdc-428e-a658-d85f0c110bd8",
+      "title": "Staff Certification Engineer - Aviation Systems",
+      "location": "North Kingstown, Rhode Island, USA",
+      "team": "Certification",
+      "url": "https://jobs.ashbyhq.com/REGENT/a58ce2b6-9bdc-428e-a658-d85f0c110bd8",
+      "postedAt": "2026-12-21T21:32:36.584Z",
+      "key": "regent:a58ce2b6-9bdc-428e-a658-d85f0c110bd8",
+      "company": "REGENT",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-21T21:40:27.822Z"
+    },
+    {
+      "id": "bb927ddf-d648-4c19-b230-9461d137b01a",
+      "title": "Security Engineer, Product Security",
+      "location": "Remote",
+      "team": "Security",
+      "url": "https://jobs.ashbyhq.com/baseten/bb927ddf-d648-4c19-b230-9461d137b01a",
+      "postedAt": "2026-12-21T21:31:38.067Z",
+      "key": "baseten:bb927ddf-d648-4c19-b230-9461d137b01a",
+      "company": "Baseten",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us",
+        "remote"
+      ],
+      "firstSeen": "2026-12-21T21:40:27.822Z"
+    },
     {
       "id": "3a416e0e-0ff8-428a-bbac-9b35bdd4c0d2",
       "title": "Security Engineer, Infrastructure Security",
@@ -15918,22 +15970,6 @@
         "us"
       ],
       "firstSeen": "2026-12-09T22:00:36.175Z"
-    },
-    {
-      "id": "R1007367",
-      "title": "Senior Director, Full-stack Engineer (Remote-Eligible) - Global Payment Network",
-      "location": "5 Locations",
-      "team": null,
-      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Senior-Director--Full-stack-Engineer--Remote-Eligible----Global-Payment-Network_R1007367-1",
-      "postedAt": "2026-12-09T21:50:24.152Z",
-      "key": "Capital One:R1007367",
-      "company": "Capital One",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "remote"
-      ],
-      "firstSeen": "2026-12-09T21:50:20.592Z"
     },
     {
       "id": "da8a1da7-2b24-4678-8548-fd2985cd6a18",
