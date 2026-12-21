@@ -1,10 +1,12 @@
 {
-  "generatedAt": "2026-12-21T20:10:22.728Z",
+  "generatedAt": "2026-12-21T20:20:26.750Z",
   "bootstrap": false,
-  "lastRunNewCount": 2,
+  "lastRunNewCount": 4,
   "newKeys": [
-    "anthropic:5468890008",
-    "encord:10efd95e-931a-4d0f-a7ed-1f034368af6a"
+    "Capital One:R1005413",
+    "elastic:8486320",
+    "peloton:8474309",
+    "peloton:8499629"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -13,7 +15,7 @@
   "levelCounts": {
     "intern": 93,
     "new-grad": 10,
-    "experienced": 1932
+    "experienced": 1936
   },
   "companies": [
     {
@@ -594,7 +596,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -789,7 +791,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 141,
+      "jobCount": 142,
       "error": null,
       "stale": false
     },
@@ -1320,10 +1322,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -1524,7 +1526,7 @@
     {
       "name": "Elastic",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -3631,7 +3633,7 @@
     {
       "name": "Peloton",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 8,
       "error": null,
       "stale": false
     },
@@ -5702,6 +5704,70 @@
     }
   ],
   "jobs": [
+    {
+      "id": "R1005413",
+      "title": "Full-stack Engineer 4 (Java & Go)",
+      "location": "Plano, TX",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-stack-Engineer-4--Java---Go-_R1005413-1",
+      "postedAt": "2026-12-21T20:20:30.022Z",
+      "key": "Capital One:R1005413",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-21T20:20:26.750Z"
+    },
+    {
+      "id": "8486320",
+      "title": "Senior AI Platform Engineer, RevTech Engineering",
+      "location": "United States",
+      "team": null,
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8486320&gh_jid=8486320",
+      "postedAt": "2026-12-21T20:16:29.000Z",
+      "key": "elastic:8486320",
+      "company": "Elastic",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-21T20:20:26.750Z"
+    },
+    {
+      "id": "8499629",
+      "title": "Machine Learning Engineer, CV",
+      "location": "New York, New York",
+      "team": null,
+      "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8499629",
+      "postedAt": "2026-12-21T20:14:24.000Z",
+      "key": "peloton:8499629",
+      "company": "Peloton",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-21T20:20:26.750Z"
+    },
+    {
+      "id": "8474309",
+      "title": "Field Quality Engineering, Field Lead",
+      "location": "Linden, New Jersey",
+      "team": null,
+      "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8474309",
+      "postedAt": "2026-12-21T20:12:47.000Z",
+      "key": "peloton:8474309",
+      "company": "Peloton",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-21T20:20:26.750Z"
+    },
     {
       "id": "5468890008",
       "title": "Manager of Applied AI Architecture, FSI",
