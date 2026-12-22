@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-22T21:40:27.696Z",
+  "generatedAt": "2026-12-22T21:50:26.738Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "runetech:5fd4436c-5a86-41a3-9951-891baee9a291"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -1549,7 +1551,7 @@
     {
       "name": "Ello",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -4279,7 +4281,7 @@
     {
       "name": "Rune Technologies",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -4719,17 +4721,17 @@
     },
     {
       "name": "Spotify",
-      "ok": false,
-      "jobCount": 0,
-      "error": "HTTP 502 Bad Gateway",
-      "stale": true
-    },
-    {
-      "name": "Sprinklr",
       "ok": true,
       "jobCount": 0,
       "error": null,
       "stale": false
+    },
+    {
+      "name": "Sprinklr",
+      "ok": false,
+      "jobCount": 0,
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -5694,11 +5696,27 @@
       "name": "Zuma",
       "ok": false,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
+      "error": "HTTP 404 Not Found",
       "stale": true
     }
   ],
   "jobs": [
+    {
+      "id": "5fd4436c-5a86-41a3-9951-891baee9a291",
+      "title": "Backend Software Engineer-SAGA",
+      "location": "Rosslyn, VA",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/runetech/5fd4436c-5a86-41a3-9951-891baee9a291",
+      "postedAt": "2026-12-22T21:42:56.333Z",
+      "key": "runetech:5fd4436c-5a86-41a3-9951-891baee9a291",
+      "company": "Rune Technologies",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-22T21:50:26.738Z"
+    },
     {
       "id": "de35ed25-a5de-4999-81eb-64778261b99a",
       "title": "Business Intelligence Engineer, Product",
@@ -14428,22 +14446,6 @@
       "postedAt": "2026-12-11T19:07:27.000Z",
       "key": "block:5505322008",
       "company": "Block",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-11T19:10:19.813Z"
-    },
-    {
-      "id": "9d704982-08da-46e4-b1a7-c7a3c9c0b435",
-      "title": "Software Engineer (Platform)",
-      "location": "San Francisco, CA",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/ello/9d704982-08da-46e4-b1a7-c7a3c9c0b435",
-      "postedAt": "2026-12-11T19:02:31.483Z",
-      "key": "ello:9d704982-08da-46e4-b1a7-c7a3c9c0b435",
-      "company": "Ello",
       "level": "experienced",
       "term": null,
       "regions": [
