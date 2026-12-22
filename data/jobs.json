@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T07:00:41.322Z",
+  "generatedAt": "2026-12-22T07:10:27.565Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -591,7 +591,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1359,10 +1359,10 @@
     },
     {
       "name": "Deel",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 404 Not Found",
+      "stale": true
     },
     {
       "name": "Deepgram",
