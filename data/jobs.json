@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T15:30:31.136Z",
+  "generatedAt": "2026-12-22T15:35:30.899Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 93,
     "new-grad": 10,
-    "experienced": 1966
+    "experienced": 1965
   },
   "companies": [
     {
@@ -591,7 +591,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -1443,10 +1443,10 @@
     },
     {
       "name": "doola",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "DoorDash",
@@ -4432,10 +4432,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -4692,7 +4692,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 239,
+      "jobCount": 238,
       "error": null,
       "stale": false
     },
@@ -6375,22 +6375,6 @@
         "us"
       ],
       "firstSeen": "2026-12-21T20:10:22.728Z"
-    },
-    {
-      "id": "8994230002",
-      "title": "Power Electronics Research Engineer, Satellites (Starlink) ",
-      "location": "Redmond, WA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8994230002?gh_jid=8994230002",
-      "postedAt": "2026-12-21T19:50:40.000Z",
-      "key": "spacex:8994230002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-21T20:00:36.705Z"
     },
     {
       "id": "e3ba8b9c-b1a4-43af-bafb-bb0a6afaa5cc",
