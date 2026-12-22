@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-22T19:10:25.144Z",
+  "generatedAt": "2026-12-22T19:20:26.751Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "robco:0b0204db-7b59-41c1-8e5a-7731099708bc"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 93,
     "new-grad": 10,
-    "experienced": 1976
+    "experienced": 1975
   },
   "companies": [
     {
@@ -4013,7 +4015,7 @@
     {
       "name": "Quindar",
       "ok": true,
-      "jobCount": 10,
+      "jobCount": 8,
       "error": null,
       "stale": false
     },
@@ -4223,7 +4225,7 @@
     {
       "name": "Robco",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -4432,10 +4434,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -5700,6 +5702,22 @@
   ],
   "jobs": [
     {
+      "id": "0b0204db-7b59-41c1-8e5a-7731099708bc",
+      "title": "(Senior) Robotics Software / Forward Deployed Engineer (US)",
+      "location": "Austin",
+      "team": "Engineering ",
+      "url": "https://jobs.ashbyhq.com/robco/0b0204db-7b59-41c1-8e5a-7731099708bc",
+      "postedAt": "2026-12-22T19:14:32.596Z",
+      "key": "robco:0b0204db-7b59-41c1-8e5a-7731099708bc",
+      "company": "Robco",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-22T19:20:26.751Z"
+    },
+    {
       "id": "5472099008",
       "title": "Applied AI Architect, Financial Institutions (FSI)",
       "location": "Boston, MA; New York City, NY; San Francisco, CA; Washington, DC",
@@ -6118,7 +6136,7 @@
     {
       "id": "8431398",
       "title": "Director, Site Reliability Engineering",
-      "location": "New York",
+      "location": "United States",
       "team": null,
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8431398",
       "postedAt": "2026-12-22T01:39:57.000Z",
@@ -12875,22 +12893,6 @@
       "firstSeen": "2026-12-14T20:00:40.649Z"
     },
     {
-      "id": "e0f9e400-95e5-4ff1-ba05-67f57a56ba9f",
-      "title": "Backend Engineer ",
-      "location": "Denver, CO",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/quindar/e0f9e400-95e5-4ff1-ba05-67f57a56ba9f",
-      "postedAt": "2026-12-14T19:59:12.730Z",
-      "key": "quindar:e0f9e400-95e5-4ff1-ba05-67f57a56ba9f",
-      "company": "Quindar",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-14T20:00:40.649Z"
-    },
-    {
       "id": "fd7189e2-dd3d-49af-a98a-7869a91f0bb1",
       "title": "Software Engineer, Tech Lead Manager, Card Platform",
       "location": "New York, NY (HQ)",
@@ -18442,22 +18444,6 @@
         "us"
       ],
       "firstSeen": "2026-12-08T19:30:34.933Z"
-    },
-    {
-      "id": "8756db6e-c566-4679-abe2-f228b2738e2c",
-      "title": "Backend Engineer (clearance)",
-      "location": "Denver, CO",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/quindar/8756db6e-c566-4679-abe2-f228b2738e2c",
-      "postedAt": "2026-12-08T19:19:21.030Z",
-      "key": "quindar:8756db6e-c566-4679-abe2-f228b2738e2c",
-      "company": "Quindar",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-08T19:20:27.140Z"
     },
     {
       "id": "60e9f06a-e473-438d-b8e4-916f5dadc2f5",
