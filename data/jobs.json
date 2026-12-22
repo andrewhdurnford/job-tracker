@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-22T19:40:27.756Z",
+  "generatedAt": "2026-12-22T19:50:47.153Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "zip:0ddd5881-914f-4fe5-adeb-6b8a4cd66347"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 94,
     "new-grad": 10,
-    "experienced": 1975
+    "experienced": 1976
   },
   "companies": [
     {
@@ -2061,7 +2063,7 @@
       "name": "Grammarly",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -2222,7 +2224,7 @@
       "name": "Hilbert",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -5665,16 +5667,16 @@
     {
       "name": "Zip",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
     {
       "name": "Zippi",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Zoom",
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "0ddd5881-914f-4fe5-adeb-6b8a4cd66347",
+      "title": "Staff Software Engineer, Accounts Payable (AP) Automation",
+      "location": "San Francisco",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/zip/0ddd5881-914f-4fe5-adeb-6b8a4cd66347",
+      "postedAt": "2026-12-22T19:42:13.237Z",
+      "key": "zip:0ddd5881-914f-4fe5-adeb-6b8a4cd66347",
+      "company": "Zip",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-22T19:50:47.153Z"
+    },
     {
       "id": "8508232",
       "title": "2027 Summer Intern,  MS/PhD, Machine Learning Intern",
