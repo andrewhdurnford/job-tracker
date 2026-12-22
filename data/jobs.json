@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-22T04:50:25.108Z",
+  "generatedAt": "2026-12-22T05:00:35.726Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "openai:1f9c3666-82c8-45a7-8d4b-633a265ce996"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 93,
     "new-grad": 10,
-    "experienced": 1961
+    "experienced": 1962
   },
   "companies": [
     {
@@ -1317,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -3509,7 +3511,7 @@
     {
       "name": "OpenAI",
       "ok": true,
-      "jobCount": 60,
+      "jobCount": 61,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "1f9c3666-82c8-45a7-8d4b-633a265ce996",
+      "title": "Data Scientist, Identity",
+      "location": "San Francisco",
+      "team": "Data Science",
+      "url": "https://jobs.ashbyhq.com/openai/1f9c3666-82c8-45a7-8d4b-633a265ce996",
+      "postedAt": "2026-12-22T04:52:16.716Z",
+      "key": "openai:1f9c3666-82c8-45a7-8d4b-633a265ce996",
+      "company": "OpenAI",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-22T05:00:35.726Z"
+    },
     {
       "id": "5515268008",
       "title": "Staff+ Security Engineer, Strategic Initiatives",
