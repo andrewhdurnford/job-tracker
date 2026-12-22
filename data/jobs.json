@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-22T19:20:26.751Z",
+  "generatedAt": "2026-12-22T19:30:39.692Z",
   "bootstrap": false,
   "lastRunNewCount": 1,
   "newKeys": [
-    "robco:0b0204db-7b59-41c1-8e5a-7731099708bc"
+    "waymo:8508232"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
-    "intern": 93,
+    "intern": 94,
     "new-grad": 10,
     "experienced": 1975
   },
@@ -1319,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -5478,7 +5478,7 @@
     {
       "name": "Waymo",
       "ok": true,
-      "jobCount": 19,
+      "jobCount": 20,
       "error": null,
       "stale": false
     },
@@ -5701,6 +5701,28 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8508232",
+      "title": "2027 Summer Intern,  MS/PhD, Machine Learning Intern",
+      "location": "Mountain View, California",
+      "team": null,
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8508232",
+      "postedAt": "2026-12-22T19:26:38.000Z",
+      "key": "waymo:8508232",
+      "company": "Waymo",
+      "level": "intern",
+      "term": {
+        "label": "Summer 2027",
+        "seasons": [
+          "summer"
+        ],
+        "year": 2027
+      },
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-22T19:30:39.692Z"
+    },
     {
       "id": "0b0204db-7b59-41c1-8e5a-7731099708bc",
       "title": "(Senior) Robotics Software / Forward Deployed Engineer (US)",
