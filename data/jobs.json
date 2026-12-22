@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-22T17:00:48.632Z",
+  "generatedAt": "2026-12-22T17:10:26.971Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "fastly:8509154"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -1401,10 +1403,10 @@
     },
     {
       "name": "Despegar",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Discord",
@@ -1689,7 +1691,7 @@
     {
       "name": "Fastly",
       "ok": true,
-      "jobCount": 5,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -3509,7 +3511,7 @@
     {
       "name": "OpenAI",
       "ok": true,
-      "jobCount": 61,
+      "jobCount": 60,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8509154",
+      "title": "Senior Software Engineer - Security Products",
+      "location": "Denver, CO; New York City, NY; San Francisco, CA",
+      "team": null,
+      "url": "https://www.fastly.com/about/jobs/apply?gh_jid=8509154",
+      "postedAt": "2026-12-22T17:09:00.000Z",
+      "key": "fastly:8509154",
+      "company": "Fastly",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-22T17:10:26.971Z"
+    },
     {
       "id": "d594d791-b7d3-45f6-9b28-230a5aa71a6c",
       "title": "Research Engineer",
@@ -30963,22 +30981,6 @@
         "us"
       ],
       "firstSeen": "2026-11-22T17:20:20.254Z"
-    },
-    {
-      "id": "ce15d226-65db-43f1-98ec-078e96a3a281",
-      "title": "Research Engineer / Research Scientist, Post-Training — Collective Alignment (User Signals)",
-      "location": "San Francisco",
-      "team": "Post-training",
-      "url": "https://jobs.ashbyhq.com/openai/ce15d226-65db-43f1-98ec-078e96a3a281",
-      "postedAt": "2026-11-22T17:08:09.743Z",
-      "key": "openai:ce15d226-65db-43f1-98ec-078e96a3a281",
-      "company": "OpenAI",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-22T17:10:18.412Z"
     },
     {
       "id": "R_107210",
