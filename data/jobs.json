@@ -1,9 +1,10 @@
 {
-  "generatedAt": "2026-12-21T23:50:25.003Z",
+  "generatedAt": "2026-12-22T00:00:52.525Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 2,
   "newKeys": [
-    "factory:6af9d125-d9cd-4539-b75e-1090813d2e99"
+    "ashby:80c79e3b-8ace-4ef5-aefb-a1fcd74dd670",
+    "waymo:8504748"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +13,7 @@
   "levelCounts": {
     "intern": 93,
     "new-grad": 10,
-    "experienced": 1950
+    "experienced": 1952
   },
   "companies": [
     {
@@ -396,7 +397,7 @@
     {
       "name": "Ashby",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -593,7 +594,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -5478,7 +5479,7 @@
     {
       "name": "Waymo",
       "ok": true,
-      "jobCount": 18,
+      "jobCount": 19,
       "error": null,
       "stale": false
     },
@@ -5701,6 +5702,39 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8504748",
+      "title": "Software Engineer, Motion Control",
+      "location": "Mountain View, CA, USA",
+      "team": null,
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8504748",
+      "postedAt": "2026-12-21T23:59:36.000Z",
+      "key": "waymo:8504748",
+      "company": "Waymo",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-22T00:00:52.525Z"
+    },
+    {
+      "id": "80c79e3b-8ace-4ef5-aefb-a1fcd74dd670",
+      "title": "Data Engineer",
+      "location": "Remote - US (+9 more)",
+      "team": "Data",
+      "url": "https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670",
+      "postedAt": "2026-12-21T23:58:26.112Z",
+      "key": "ashby:80c79e3b-8ace-4ef5-aefb-a1fcd74dd670",
+      "company": "Ashby",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us",
+        "canada"
+      ],
+      "firstSeen": "2026-12-22T00:00:52.525Z"
+    },
     {
       "id": "6af9d125-d9cd-4539-b75e-1090813d2e99",
       "title": "IT Engineer",
