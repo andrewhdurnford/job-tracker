@@ -1,10 +1,8 @@
 {
-  "generatedAt": "2026-12-22T21:30:31.360Z",
+  "generatedAt": "2026-12-22T21:40:27.696Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
-  "newKeys": [
-    "mercor:de35ed25-a5de-4999-81eb-64778261b99a"
-  ],
+  "lastRunNewCount": 0,
+  "newKeys": [],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -4434,10 +4432,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Sesame",
@@ -4721,17 +4719,17 @@
     },
     {
       "name": "Spotify",
+      "ok": false,
+      "jobCount": 0,
+      "error": "HTTP 502 Bad Gateway",
+      "stale": true
+    },
+    {
+      "name": "Sprinklr",
       "ok": true,
       "jobCount": 0,
       "error": null,
       "stale": false
-    },
-    {
-      "name": "Sprinklr",
-      "ok": false,
-      "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -5696,7 +5694,7 @@
       "name": "Zuma",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     }
   ],
