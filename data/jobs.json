@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-22T12:30:36.438Z",
+  "generatedAt": "2026-12-22T12:40:27.083Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "nubank:17052935-b6f3-4653-b990-5627e48ea4ac"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 93,
     "new-grad": 10,
-    "experienced": 1963
+    "experienced": 1964
   },
   "companies": [
     {
@@ -591,7 +593,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -780,7 +782,7 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -3397,7 +3399,7 @@
     {
       "name": "Nubank",
       "ok": true,
-      "jobCount": 5,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -4432,10 +4434,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "17052935-b6f3-4653-b990-5627e48ea4ac",
+      "title": "Staff Engineer, AI Agents",
+      "location": "Toronto",
+      "team": "Engineer",
+      "url": "https://jobs.ashbyhq.com/nubank/17052935-b6f3-4653-b990-5627e48ea4ac",
+      "postedAt": "2026-12-22T12:37:52.758Z",
+      "key": "nubank:17052935-b6f3-4653-b990-5627e48ea4ac",
+      "company": "Nubank",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-22T12:40:27.083Z"
+    },
     {
       "id": "8234910003",
       "title": "Software Engineer I",
