@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-22T20:30:29.448Z",
+  "generatedAt": "2026-12-22T20:40:43.869Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "thetradedesk:5334743007"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -351,10 +353,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -786,7 +788,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 141,
+      "jobCount": 140,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4257,10 +4259,10 @@
     },
     {
       "name": "Rollstack",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Roofr",
@@ -4432,10 +4434,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -4726,10 +4728,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -5056,7 +5058,7 @@
     {
       "name": "The Trade Desk",
       "ok": true,
-      "jobCount": 13,
+      "jobCount": 14,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "5334743007",
+      "title": "Sr Staff Applied Scientist, VenturaOS - Search and Recommender Systems",
+      "location": "Bellevue",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5334743007",
+      "postedAt": "2026-12-22T20:33:01.000Z",
+      "key": "thetradedesk:5334743007",
+      "company": "The Trade Desk",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-22T20:40:43.869Z"
+    },
     {
       "id": "5515364008",
       "title": "Staff Software Engineer, Platform Hardening",
@@ -17128,22 +17146,6 @@
         "us"
       ],
       "firstSeen": "2026-12-16T20:10:29.975Z"
-    },
-    {
-      "id": "R1007039",
-      "title": "Machine Learning Engineer 5",
-      "location": "San Jose, CA",
-      "team": null,
-      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/San-Jose-CA/Machine-Learning-Engineer-5_R1007039-1",
-      "postedAt": "2026-12-09T18:12:59.839Z",
-      "key": "Capital One:R1007039",
-      "company": "Capital One",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-09T18:12:57.522Z"
     },
     {
       "id": "8469139",
