@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-22T00:00:52.525Z",
+  "generatedAt": "2026-12-22T00:10:25.530Z",
   "bootstrap": false,
   "lastRunNewCount": 2,
   "newKeys": [
-    "ashby:80c79e3b-8ace-4ef5-aefb-a1fcd74dd670",
-    "waymo:8504748"
+    "anthropic:5517700008",
+    "coinbase:8508296"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -13,7 +13,7 @@
   "levelCounts": {
     "intern": 93,
     "new-grad": 10,
-    "experienced": 1952
+    "experienced": 1954
   },
   "companies": [
     {
@@ -306,7 +306,7 @@
     {
       "name": "Anthropic",
       "ok": true,
-      "jobCount": 25,
+      "jobCount": 26,
       "error": null,
       "stale": false
     },
@@ -354,10 +354,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": false,
+      "ok": true,
       "jobCount": 1,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Arini",
@@ -1055,7 +1055,7 @@
     {
       "name": "Coinbase",
       "ok": true,
-      "jobCount": 15,
+      "jobCount": 16,
       "error": null,
       "stale": false
     },
@@ -4435,10 +4435,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Sesame",
@@ -5702,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8508296",
+      "title": "Senior Threat Intelligence Platform Engineer",
+      "location": "Remote - USA",
+      "team": null,
+      "url": "https://www.coinbase.com/careers/positions/8508296?gh_jid=8508296",
+      "postedAt": "2026-12-22T00:02:38.000Z",
+      "key": "coinbase:8508296",
+      "company": "Coinbase",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-22T00:10:25.530Z"
+    },
+    {
+      "id": "5517700008",
+      "title": "Community Platform & Analytics Architect",
+      "location": "San Francisco, CA | New York City, NY",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5517700008",
+      "postedAt": "2026-12-22T00:02:07.000Z",
+      "key": "anthropic:5517700008",
+      "company": "Anthropic",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-22T00:10:25.530Z"
+    },
     {
       "id": "8504748",
       "title": "Software Engineer, Motion Control",
