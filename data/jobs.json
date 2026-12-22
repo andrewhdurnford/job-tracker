@@ -1,11 +1,13 @@
 {
-  "generatedAt": "2026-12-22T17:20:25.746Z",
+  "generatedAt": "2026-12-22T17:30:49.745Z",
   "bootstrap": false,
-  "lastRunNewCount": 3,
+  "lastRunNewCount": 5,
   "newKeys": [
-    "billcom:6279011004",
-    "nextdoor:8508286",
-    "nextdoor:8508280"
+    "cloudflare:8476821",
+    "illumio:5497c162-eb3c-4d72-ab36-bc7df6678faf",
+    "illumio:c0cf7de5-dbfb-4750-8627-a2b10a874424",
+    "nextdoor:8508288",
+    "nextdoor:8508287"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -14,7 +16,7 @@
   "levelCounts": {
     "intern": 93,
     "new-grad": 10,
-    "experienced": 1967
+    "experienced": 1972
   },
   "companies": [
     {
@@ -1014,7 +1016,7 @@
     {
       "name": "Cloudflare",
       "ok": true,
-      "jobCount": 16,
+      "jobCount": 17,
       "error": null,
       "stale": false
     },
@@ -1321,10 +1323,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -2344,7 +2346,7 @@
     {
       "name": "Illumio",
       "ok": true,
-      "jobCount": 12,
+      "jobCount": 14,
       "error": null,
       "stale": false
     },
@@ -3331,7 +3333,7 @@
     {
       "name": "Nextdoor",
       "ok": true,
-      "jobCount": 4,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -4436,10 +4438,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -5704,6 +5706,70 @@
   ],
   "jobs": [
     {
+      "id": "c0cf7de5-dbfb-4750-8627-a2b10a874424",
+      "title": "Sr. Staff Security Engineer",
+      "location": "Sunnyvale, California - HQ",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/illumio/c0cf7de5-dbfb-4750-8627-a2b10a874424",
+      "postedAt": "2026-12-22T17:24:19.159Z",
+      "key": "illumio:c0cf7de5-dbfb-4750-8627-a2b10a874424",
+      "company": "Illumio",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-22T17:30:49.745Z"
+    },
+    {
+      "id": "8476821",
+      "title": "Principal Forward Deployed Engineer",
+      "location": "Distributed; Hybrid",
+      "team": "Developer Relations",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8476821?gh_jid=8476821",
+      "postedAt": "2026-12-22T17:23:51.000Z",
+      "key": "cloudflare:8476821",
+      "company": "Cloudflare",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "remote"
+      ],
+      "firstSeen": "2026-12-22T17:30:49.745Z"
+    },
+    {
+      "id": "8508288",
+      "title": "Senior Software Engineer - Search Ads",
+      "location": "US Remote",
+      "team": null,
+      "url": "https://about.nextdoor.com/careers-list/?gh_jid=8508288",
+      "postedAt": "2026-12-22T17:20:42.000Z",
+      "key": "nextdoor:8508288",
+      "company": "Nextdoor",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-22T17:30:49.745Z"
+    },
+    {
+      "id": "8508287",
+      "title": "Senior Software Engineer - Search Ads",
+      "location": "New York, NY",
+      "team": null,
+      "url": "https://about.nextdoor.com/careers-list/?gh_jid=8508287",
+      "postedAt": "2026-12-22T17:20:25.000Z",
+      "key": "nextdoor:8508287",
+      "company": "Nextdoor",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-22T17:30:49.745Z"
+    },
+    {
       "id": "8508286",
       "title": "Senior Software Engineer - Search Ads",
       "location": "Dallas, TX",
@@ -5734,6 +5800,22 @@
         "us"
       ],
       "firstSeen": "2026-12-22T17:20:25.746Z"
+    },
+    {
+      "id": "5497c162-eb3c-4d72-ab36-bc7df6678faf",
+      "title": "Staff Security Engineer",
+      "location": "Sunnyvale, California - HQ",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/illumio/5497c162-eb3c-4d72-ab36-bc7df6678faf",
+      "postedAt": "2026-12-22T17:20:16.234Z",
+      "key": "illumio:5497c162-eb3c-4d72-ab36-bc7df6678faf",
+      "company": "Illumio",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-22T17:30:49.745Z"
     },
     {
       "id": "6279011004",
