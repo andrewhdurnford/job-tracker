@@ -1,8 +1,11 @@
 {
-  "generatedAt": "2026-12-23T09:00:36.749Z",
+  "generatedAt": "2026-12-23T09:10:24.293Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 2,
+  "newKeys": [
+    "intercom:8511092",
+    "intercom:8511089"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +13,7 @@
   "levelCounts": {
     "intern": 94,
     "new-grad": 10,
-    "experienced": 1987
+    "experienced": 1989
   },
   "companies": [
     {
@@ -2424,7 +2427,7 @@
     {
       "name": "Intercom",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 5,
       "error": null,
       "stale": false
     },
@@ -4726,10 +4729,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -4826,7 +4829,7 @@
       "name": "Suger",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -5034,10 +5037,10 @@
     },
     {
       "name": "Tempus AI",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Tennr",
@@ -5636,10 +5639,10 @@
     },
     {
       "name": "Zendesk",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zerocater",
@@ -5699,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8511089",
+      "title": "Staff Forward Deployed Engineer ",
+      "location": "Chicago, Illinois",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/intercom/jobs/8511089",
+      "postedAt": "2026-12-23T09:09:43.000Z",
+      "key": "intercom:8511089",
+      "company": "Intercom",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-23T09:10:24.293Z"
+    },
+    {
+      "id": "8511092",
+      "title": "Staff Forward Deployed Engineer",
+      "location": "New York, New York",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/intercom/jobs/8511092",
+      "postedAt": "2026-12-23T09:09:38.000Z",
+      "key": "intercom:8511092",
+      "company": "Intercom",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-23T09:10:24.293Z"
+    },
     {
       "id": "7895699",
       "title": "Staff Software Engineer, APIs",
