@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T20:13:28.641Z",
+  "generatedAt": "2026-12-23T20:20:29.193Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 91,
     "new-grad": 11,
-    "experienced": 1979
+    "experienced": 1978
   },
   "companies": [
     {
@@ -114,7 +114,7 @@
     {
       "name": "Airbnb",
       "ok": true,
-      "jobCount": 7,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -591,7 +591,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -780,7 +780,7 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -4432,10 +4432,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Sesame",
@@ -4987,7 +4987,7 @@
       "name": "Tecton",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -31072,22 +31072,6 @@
         "us"
       ],
       "firstSeen": "2026-11-24T22:00:32.925Z"
-    },
-    {
-      "id": "8411254",
-      "title": "Senior Machine Learning Engineer, Assistance Foundations",
-      "location": "United States",
-      "team": null,
-      "url": "https://careers.airbnb.com/positions/8411254?gh_jid=8411254",
-      "postedAt": "2026-11-23T20:18:00.000Z",
-      "key": "airbnb:8411254",
-      "company": "Airbnb",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T14:20:21.904Z"
     },
     {
       "id": "6266722004",
