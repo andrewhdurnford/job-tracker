@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T18:40:26.716Z",
+  "generatedAt": "2026-12-23T18:50:27.479Z",
   "bootstrap": false,
   "lastRunNewCount": 1,
   "newKeys": [
-    "spacex:8999009002"
+    "databricks:8975456002"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -11,7 +11,7 @@
   "maxAgeDays": 30,
   "levelCounts": {
     "intern": 91,
-    "new-grad": 10,
+    "new-grad": 11,
     "experienced": 1986
   },
   "companies": [
@@ -1292,7 +1292,7 @@
     {
       "name": "Databricks",
       "ok": true,
-      "jobCount": 10,
+      "jobCount": 11,
       "error": null,
       "stale": false
     },
@@ -1319,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4434,10 +4434,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -5638,10 +5638,10 @@
     },
     {
       "name": "Zendesk",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zerocater",
@@ -5680,10 +5680,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5701,6 +5701,26 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8975456002",
+      "title": "AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)",
+      "location": "New York City, New York; San Francisco, California",
+      "team": null,
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002",
+      "postedAt": "2026-12-23T18:42:43.000Z",
+      "key": "databricks:8975456002",
+      "company": "Databricks",
+      "level": "new-grad",
+      "term": {
+        "label": "2027",
+        "seasons": [],
+        "year": 2027
+      },
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-23T18:50:27.479Z"
+    },
     {
       "id": "8999009002",
       "title": "Sr. Fiber Engineer, Data Centers",
