@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-23T19:00:36.961Z",
+  "generatedAt": "2026-12-23T19:10:24.208Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "peloton:8511962"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -190,10 +192,10 @@
     },
     {
       "name": "Alluxio",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Alpaca",
@@ -219,7 +221,7 @@
     {
       "name": "Ambrook",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -2948,10 +2950,10 @@
     },
     {
       "name": "Meesho",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Melio",
@@ -3628,7 +3630,7 @@
     {
       "name": "Peloton",
       "ok": true,
-      "jobCount": 7,
+      "jobCount": 8,
       "error": null,
       "stale": false
     },
@@ -3837,10 +3839,10 @@
     },
     {
       "name": "PostEra",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 502 Bad Gateway",
+      "stale": true
     },
     {
       "name": "Postman",
@@ -4432,10 +4434,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Sesame",
@@ -5694,11 +5696,27 @@
       "name": "Zuma",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     }
   ],
   "jobs": [
+    {
+      "id": "8511962",
+      "title": "Senior Manufacturing Quality Engineer",
+      "location": "Linden, New Jersey",
+      "team": null,
+      "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8511962",
+      "postedAt": "2026-12-23T19:05:22.000Z",
+      "key": "peloton:8511962",
+      "company": "Peloton",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-23T19:10:24.208Z"
+    },
     {
       "id": "8975456002",
       "title": "AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)",
@@ -31216,23 +31234,6 @@
         "us"
       ],
       "firstSeen": "2026-11-23T19:20:20.229Z"
-    },
-    {
-      "id": "7d6855bd-c70c-4b39-a8bf-cb1cb392a71c",
-      "title": "Software Engineer, AI Platform",
-      "location": "New York (+3 more)",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/ambrook/7d6855bd-c70c-4b39-a8bf-cb1cb392a71c",
-      "postedAt": "2026-11-23T19:04:02.808Z",
-      "key": "ambrook:7d6855bd-c70c-4b39-a8bf-cb1cb392a71c",
-      "company": "Ambrook",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us",
-        "remote"
-      ],
-      "firstSeen": "2026-11-23T19:10:20.076Z"
     },
     {
       "id": "R26_1272",
