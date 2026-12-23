@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T19:10:24.208Z",
+  "generatedAt": "2026-12-23T19:20:25.118Z",
   "bootstrap": false,
   "lastRunNewCount": 1,
   "newKeys": [
-    "peloton:8511962"
+    "baseten:1c769dfb-9e88-40e7-a5fe-fe1b738379c5"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -192,10 +192,10 @@
     },
     {
       "name": "Alluxio",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Alpaca",
@@ -522,7 +522,7 @@
     {
       "name": "Baseten",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -2950,10 +2950,10 @@
     },
     {
       "name": "Meesho",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Melio",
@@ -3839,10 +3839,10 @@
     },
     {
       "name": "PostEra",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 502 Bad Gateway",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Postman",
@@ -4239,7 +4239,7 @@
     {
       "name": "Roblox",
       "ok": true,
-      "jobCount": 37,
+      "jobCount": 36,
       "error": null,
       "stale": false
     },
@@ -4989,7 +4989,7 @@
       "name": "Tecton",
       "ok": false,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -5696,11 +5696,27 @@
       "name": "Zuma",
       "ok": false,
       "jobCount": 0,
-      "error": "timeout after 15000ms",
+      "error": "HTTP 404 Not Found",
       "stale": true
     }
   ],
   "jobs": [
+    {
+      "id": "1c769dfb-9e88-40e7-a5fe-fe1b738379c5",
+      "title": "Frontend Engineer",
+      "location": "San Francisco (+1 more)",
+      "team": "Dedicated Inference",
+      "url": "https://jobs.ashbyhq.com/baseten/1c769dfb-9e88-40e7-a5fe-fe1b738379c5",
+      "postedAt": "2026-12-23T19:13:05.727Z",
+      "key": "baseten:1c769dfb-9e88-40e7-a5fe-fe1b738379c5",
+      "company": "Baseten",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-23T19:20:25.118Z"
+    },
     {
       "id": "8511962",
       "title": "Senior Manufacturing Quality Engineer",
@@ -31212,22 +31228,6 @@
       "postedAt": "2026-11-23T19:19:37.090Z",
       "key": "warp:d427ee55-2f0f-4a32-990b-8189f611dab8",
       "company": "Warp",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-23T19:20:20.229Z"
-    },
-    {
-      "id": "8260128",
-      "title": "Senior Security Operations Engineer, Incident Response",
-      "location": "San Mateo, CA, United States",
-      "team": null,
-      "url": "https://careers.roblox.com/jobs/8260128?gh_jid=8260128",
-      "postedAt": "2026-11-23T19:17:51.000Z",
-      "key": "roblox:8260128",
-      "company": "Roblox",
       "level": "experienced",
       "term": null,
       "regions": [
