@@ -1,10 +1,8 @@
 {
-  "generatedAt": "2026-12-23T01:00:35.440Z",
+  "generatedAt": "2026-12-23T01:04:10.745Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
-  "newKeys": [
-    "twilio:8476928"
-  ],
+  "lastRunNewCount": 0,
+  "newKeys": [],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -12,7 +10,7 @@
   "levelCounts": {
     "intern": 94,
     "new-grad": 10,
-    "experienced": 1984
+    "experienced": 1983
   },
   "companies": [
     {
@@ -353,10 +351,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -522,7 +520,7 @@
     {
       "name": "Baseten",
       "ok": true,
-      "jobCount": 7,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -1319,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -2362,10 +2360,10 @@
     },
     {
       "name": "Included Health",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Inferact",
@@ -4434,10 +4432,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -4828,7 +4826,7 @@
       "name": "Suger",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -29265,22 +29263,6 @@
         "us"
       ],
       "firstSeen": "2026-11-24T23:50:19.963Z"
-    },
-    {
-      "id": "cfc186d9-261a-46c6-87a9-fb001edf57e1",
-      "title": "Site Reliability / Cloud Platform Engineer (Agent Infra)",
-      "location": "San Francisco",
-      "team": "Agent Infra",
-      "url": "https://jobs.ashbyhq.com/baseten/cfc186d9-261a-46c6-87a9-fb001edf57e1",
-      "postedAt": "2026-11-24T23:07:43.080Z",
-      "key": "baseten:cfc186d9-261a-46c6-87a9-fb001edf57e1",
-      "company": "Baseten",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-24T23:10:28.288Z"
     },
     {
       "id": "a3f47901-a5e9-40f8-ae6b-8695f3e3528c",
