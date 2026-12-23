@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-23T04:40:24.877Z",
+  "generatedAt": "2026-12-23T04:50:24.168Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "asana:7895699"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 94,
     "new-grad": 10,
-    "experienced": 1988
+    "experienced": 1989
   },
   "companies": [
     {
@@ -387,7 +389,7 @@
     {
       "name": "Asana",
       "ok": true,
-      "jobCount": 7,
+      "jobCount": 8,
       "error": null,
       "stale": false
     },
@@ -4432,10 +4434,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "7895699",
+      "title": "Staff Software Engineer, APIs",
+      "location": "Vancouver, BC",
+      "team": null,
+      "url": "https://www.asana.com/jobs/apply/7895699?gh_jid=7895699",
+      "postedAt": "2026-12-23T04:47:29.000Z",
+      "key": "asana:7895699",
+      "company": "Asana",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-23T04:50:24.168Z"
+    },
     {
       "id": "8237447003",
       "title": "Senior Systems Engineer",
