@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:10:25.942Z",
+  "generatedAt": "2026-12-23T11:20:26.648Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -3769,7 +3769,7 @@
       "name": "Plaid",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -5678,10 +5678,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
