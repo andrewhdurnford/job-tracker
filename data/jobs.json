@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-23T04:10:27.831Z",
+  "generatedAt": "2026-12-23T04:20:27.775Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "fivetran:8237447003"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 94,
     "new-grad": 10,
-    "experienced": 1987
+    "experienced": 1988
   },
   "companies": [
     {
@@ -1787,7 +1789,7 @@
     {
       "name": "Fivetran",
       "ok": true,
-      "jobCount": 8,
+      "jobCount": 9,
       "error": null,
       "stale": false
     },
@@ -4432,10 +4434,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8237447003",
+      "title": "Senior Systems Engineer",
+      "location": "USA - New York",
+      "team": null,
+      "url": "https://www.fivetran.com/careers/job?gh_jid=8237447003",
+      "postedAt": "2026-12-23T04:19:41.000Z",
+      "key": "fivetran:8237447003",
+      "company": "Fivetran",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-23T04:20:27.775Z"
+    },
     {
       "id": "8975375002",
       "title": "Machine Learning Engineer, Recommendation Systems",
