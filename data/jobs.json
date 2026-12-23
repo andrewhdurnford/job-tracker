@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T03:20:26.289Z",
+  "generatedAt": "2026-12-23T03:30:32.388Z",
   "bootstrap": false,
   "lastRunNewCount": 1,
   "newKeys": [
-    "serval:f812e0b8-e69e-4bd3-985c-fb0745c9ac64"
+    "chime:8662237002"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +12,7 @@
   "levelCounts": {
     "intern": 94,
     "new-grad": 10,
-    "experienced": 1984
+    "experienced": 1985
   },
   "companies": [
     {
@@ -928,7 +928,7 @@
     {
       "name": "Chime",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -1319,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4434,10 +4434,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -5701,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8662237002",
+      "title": "Software Engineer, Membership Experience",
+      "location": "San Francisco, CA, USA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/chime/jobs/8662237002?gh_jid=8662237002",
+      "postedAt": "2026-12-23T03:25:53.000Z",
+      "key": "chime:8662237002",
+      "company": "Chime",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-23T03:30:32.388Z"
+    },
     {
       "id": "f812e0b8-e69e-4bd3-985c-fb0745c9ac64",
       "title": "Security Engineer, Public Sector",
