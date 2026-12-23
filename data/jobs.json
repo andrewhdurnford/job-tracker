@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T14:40:26.652Z",
+  "generatedAt": "2026-12-23T14:46:17.422Z",
   "bootstrap": false,
   "lastRunNewCount": 1,
   "newKeys": [
-    "Capital One:R1004594"
+    "Capital One:R1007826"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +12,7 @@
   "levelCounts": {
     "intern": 93,
     "new-grad": 10,
-    "experienced": 1989
+    "experienced": 1988
   },
   "companies": [
     {
@@ -81,7 +81,7 @@
     {
       "name": "Affirm",
       "ok": true,
-      "jobCount": 22,
+      "jobCount": 21,
       "error": null,
       "stale": false
     },
@@ -305,7 +305,7 @@
     {
       "name": "Anthropic",
       "ok": true,
-      "jobCount": 28,
+      "jobCount": 27,
       "error": null,
       "stale": false
     },
@@ -788,7 +788,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 141,
+      "jobCount": 142,
       "error": null,
       "stale": false
     },
@@ -1319,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4434,10 +4434,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -5680,10 +5680,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -5701,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "R1007826",
+      "title": "Senior Manager, Full-stack Engineer - Card Tech",
+      "location": "Chicago, IL",
+      "team": null,
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Chicago-IL/Senior-Manager--Full-stack-Engineer---Card-Tech_R1007826-1",
+      "postedAt": "2026-12-23T14:46:20.270Z",
+      "key": "Capital One:R1007826",
+      "company": "Capital One",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-23T14:46:17.422Z"
+    },
     {
       "id": "R1004594",
       "title": "Full-stack Engineer 4",
@@ -6555,22 +6571,6 @@
         "canada"
       ],
       "firstSeen": "2026-12-22T12:40:27.083Z"
-    },
-    {
-      "id": "8234910003",
-      "title": "Software Engineer I",
-      "location": "Remote Canada",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8234910003",
-      "postedAt": "2026-12-22T10:52:55.000Z",
-      "key": "affirm:8234910003",
-      "company": "Affirm",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "canada"
-      ],
-      "firstSeen": "2026-12-22T11:00:36.733Z"
     },
     {
       "id": "8357717",
@@ -31301,22 +31301,6 @@
         "us"
       ],
       "firstSeen": "2026-11-23T16:30:25.346Z"
-    },
-    {
-      "id": "5487188008",
-      "title": "Software Engineer, Model-to-Product Behavior Engineering",
-      "location": "San Francisco, CA",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5487188008",
-      "postedAt": "2026-11-23T14:45:28.000Z",
-      "key": "anthropic:5487188008",
-      "company": "Anthropic",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-23T14:50:19.139Z"
     },
     {
       "id": "R_107210",
