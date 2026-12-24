@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T00:00:38.999Z",
+  "generatedAt": "2026-12-24T00:10:24.874Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -8,9 +8,9 @@
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
-    "intern": 91,
+    "intern": 90,
     "new-grad": 11,
-    "experienced": 1967
+    "experienced": 1964
   },
   "companies": [
     {
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -1753,7 +1753,7 @@
       "name": "Finvest",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1872,7 +1872,7 @@
       "name": "Foursquare",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -2061,7 +2061,7 @@
       "name": "Grammarly",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -2222,7 +2222,7 @@
       "name": "Hilbert",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -2340,7 +2340,7 @@
     {
       "name": "Illumio",
       "ok": true,
-      "jobCount": 12,
+      "jobCount": 11,
       "error": null,
       "stale": false
     },
@@ -3754,7 +3754,7 @@
     {
       "name": "Pinterest",
       "ok": true,
-      "jobCount": 10,
+      "jobCount": 9,
       "error": null,
       "stale": false
     },
@@ -4153,7 +4153,7 @@
     {
       "name": "Render",
       "ok": true,
-      "jobCount": 4,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -4432,10 +4432,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Sesame",
@@ -4692,7 +4692,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 245,
+      "jobCount": 244,
       "error": null,
       "stale": false
     },
@@ -4726,10 +4726,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Spruce Systems",
@@ -5678,10 +5678,10 @@
     },
     {
       "name": "Zoom",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Zscaler",
@@ -30832,70 +30832,6 @@
         "us"
       ],
       "firstSeen": "2026-11-24T00:20:20.024Z"
-    },
-    {
-      "id": "8269069",
-      "title": "Engineering Manager II, Database and Indexer Platform",
-      "location": "San Francisco, CA, US; Palo Alto, CA, US",
-      "team": null,
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8269069",
-      "postedAt": "2026-11-24T00:08:58.000Z",
-      "key": "pinterest:8269069",
-      "company": "Pinterest",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-24T00:10:24.049Z"
-    },
-    {
-      "id": "8953987002",
-      "title": "CMM Programmer (Tool & Die) - 2nd Shift",
-      "location": "Bastrop, TX",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8953987002?gh_jid=8953987002",
-      "postedAt": "2026-11-24T00:07:06.000Z",
-      "key": "spacex:8953987002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-24T00:10:24.049Z"
-    },
-    {
-      "id": "a211377c-7db7-4c62-97ba-8176c5a61293",
-      "title": "Engineering Intern, Architecture Platform",
-      "location": "Sunnyvale, California - HQ",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/illumio/a211377c-7db7-4c62-97ba-8176c5a61293",
-      "postedAt": "2026-11-24T00:06:06.915Z",
-      "key": "illumio:a211377c-7db7-4c62-97ba-8176c5a61293",
-      "company": "Illumio",
-      "level": "intern",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-24T00:10:24.049Z"
-    },
-    {
-      "id": "566c3a20-bfc3-4ba0-a6f4-d378e05a5525",
-      "title": "Software Engineer, Platform Security (All Levels) ",
-      "location": "Remote: United States",
-      "team": "Security Compliance & IT",
-      "url": "https://jobs.ashbyhq.com/render/566c3a20-bfc3-4ba0-a6f4-d378e05a5525",
-      "postedAt": "2026-11-24T00:04:35.849Z",
-      "key": "render:566c3a20-bfc3-4ba0-a6f4-d378e05a5525",
-      "company": "Render",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-24T00:10:24.049Z"
     },
     {
       "id": "6266722004",
