@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:50:26.521Z",
+  "generatedAt": "2026-12-24T14:00:37.755Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 90,
     "new-grad": 11,
-    "experienced": 1953
+    "experienced": 1952
   },
   "companies": [
     {
@@ -786,7 +786,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 141,
+      "jobCount": 140,
       "error": null,
       "stale": false
     },
@@ -4131,10 +4131,10 @@
     },
     {
       "name": "Remitly",
-      "ok": true,
+      "ok": false,
       "jobCount": 22,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Remora",
@@ -4432,10 +4432,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Sesame",
@@ -29750,22 +29750,6 @@
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer---4_R1002202-1",
       "postedAt": "2026-11-25T06:30:39.079Z",
       "key": "Capital One:R1002202",
-      "company": "Capital One",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-05T06:30:33.177Z"
-    },
-    {
-      "id": "R1006314",
-      "title": "Director, Data Scientist - Predictive Analytics",
-      "location": "McLean, VA",
-      "team": null,
-      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Director--Data-Scientist---Predictive-Analytics_R1006314-1",
-      "postedAt": "2026-11-25T06:30:38.878Z",
-      "key": "Capital One:R1006314",
       "company": "Capital One",
       "level": "experienced",
       "term": null,
