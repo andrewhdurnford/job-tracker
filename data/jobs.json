@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:20:26.862Z",
+  "generatedAt": "2026-12-24T11:30:29.464Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -2087,10 +2087,10 @@
     },
     {
       "name": "Gridware",
-      "ok": true,
+      "ok": false,
       "jobCount": 2,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Groww",
@@ -3284,10 +3284,10 @@
     },
     {
       "name": "Netomi",
-      "ok": true,
+      "ok": false,
       "jobCount": 2,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Netskope",
@@ -4929,10 +4929,10 @@
     },
     {
       "name": "Sysdig",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "Tacto",
@@ -4987,7 +4987,7 @@
       "name": "Tecton",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
