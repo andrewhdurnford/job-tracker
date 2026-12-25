@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T20:20:24.084Z",
+  "generatedAt": "2026-12-25T20:30:31.360Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -8,7 +8,7 @@
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
-    "intern": 85,
+    "intern": 84,
     "new-grad": 11,
     "experienced": 1880
   },
@@ -591,7 +591,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1052,7 +1052,7 @@
     {
       "name": "Coinbase",
       "ok": true,
-      "jobCount": 14,
+      "jobCount": 13,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4432,10 +4432,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -29438,22 +29438,6 @@
         "us"
       ],
       "firstSeen": "2026-11-25T20:50:19.432Z"
-    },
-    {
-      "id": "8415869",
-      "title": "Security Engineer Intern",
-      "location": "Hybrid - New York, NY",
-      "team": null,
-      "url": "https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869",
-      "postedAt": "2026-11-25T20:22:13.000Z",
-      "key": "coinbase:8415869",
-      "company": "Coinbase",
-      "level": "intern",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-25T20:30:23.034Z"
     },
     {
       "id": "R1006499",
