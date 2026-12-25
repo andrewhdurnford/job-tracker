@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:50:27.457Z",
+  "generatedAt": "2026-12-25T22:00:45.559Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 84,
     "new-grad": 11,
-    "experienced": 1876
+    "experienced": 1873
   },
   "companies": [
     {
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -2222,7 +2222,7 @@
       "name": "Hilbert",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -2656,7 +2656,7 @@
       "name": "Lago",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -4432,10 +4432,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -4692,7 +4692,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 235,
+      "jobCount": 232,
       "error": null,
       "stale": false
     },
@@ -29276,54 +29276,6 @@
       "term": null,
       "regions": [
         "remote"
-      ],
-      "firstSeen": "2026-11-25T22:10:20.038Z"
-    },
-    {
-      "id": "8963079002",
-      "title": "Software Engineer, Flight Software (Starship)",
-      "location": "Cape Canaveral, FL",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8963079002?gh_jid=8963079002",
-      "postedAt": "2026-11-25T21:55:54.000Z",
-      "key": "spacex:8963079002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-25T22:10:20.038Z"
-    },
-    {
-      "id": "8963078002",
-      "title": "Software Engineer, Flight Software (Starship)",
-      "location": "Hawthorne, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8963078002?gh_jid=8963078002",
-      "postedAt": "2026-11-25T21:55:53.000Z",
-      "key": "spacex:8963078002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-25T22:10:20.038Z"
-    },
-    {
-      "id": "8802854002",
-      "title": "Software Engineer, Flight Software (Starship)",
-      "location": "Starbase, TX",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8802854002?gh_jid=8802854002",
-      "postedAt": "2026-11-25T21:55:51.000Z",
-      "key": "spacex:8802854002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
       ],
       "firstSeen": "2026-11-25T22:10:20.038Z"
     },
