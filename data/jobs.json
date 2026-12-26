@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T07:00:33.854Z",
+  "generatedAt": "2026-12-26T07:10:41.545Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -4187,10 +4187,10 @@
     },
     {
       "name": "REZI",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 404 Not Found",
+      "stale": true
     },
     {
       "name": "Rezo Therapeutics",
@@ -4434,7 +4434,7 @@
       "name": "ServiceTitan",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -5400,7 +5400,7 @@
       "name": "Visa",
       "ok": false,
       "jobCount": 20,
-      "error": "HTTP 429 Too Many Requests",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
