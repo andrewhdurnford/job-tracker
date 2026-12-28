@@ -1,8 +1,11 @@
 {
-  "generatedAt": "2026-12-28T20:30:39.877Z",
+  "generatedAt": "2026-12-28T20:40:26.438Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 2,
+  "newKeys": [
+    "spacex:9001002002",
+    "spacex:9001001002"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +13,7 @@
   "levelCounts": {
     "intern": 84,
     "new-grad": 11,
-    "experienced": 1831
+    "experienced": 1833
   },
   "companies": [
     {
@@ -591,7 +594,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -780,7 +783,7 @@
       "name": "Capi Money",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -4692,7 +4695,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 209,
+      "jobCount": 211,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "9001001002",
+      "title": "Embedded Software Engineer, Wireless (Starlink) ",
+      "location": "Palo Alto, CA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/9001001002?gh_jid=9001001002",
+      "postedAt": "2026-12-28T20:35:58.000Z",
+      "key": "spacex:9001001002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-28T20:40:26.438Z"
+    },
+    {
+      "id": "9001002002",
+      "title": "Embedded Software Engineer, Wireless (Starlink)",
+      "location": "Redmond, WA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/9001002002?gh_jid=9001002002",
+      "postedAt": "2026-12-28T20:35:56.000Z",
+      "key": "spacex:9001002002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-28T20:40:26.438Z"
+    },
     {
       "id": "8497227",
       "title": "[Opportunistic Hire] Staff Software Engineer",
