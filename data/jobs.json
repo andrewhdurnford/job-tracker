@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-29T14:50:34.004Z",
+  "generatedAt": "2026-12-29T15:00:50.239Z",
   "bootstrap": false,
   "lastRunNewCount": 1,
   "newKeys": [
-    "Capital One:R1008143"
+    "Procore:R0019343"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +12,7 @@
   "levelCounts": {
     "intern": 84,
     "new-grad": 11,
-    "experienced": 1838
+    "experienced": 1839
   },
   "companies": [
     {
@@ -3889,7 +3889,7 @@
     {
       "name": "Procore",
       "ok": true,
-      "jobCount": 6,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -4434,10 +4434,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -4728,10 +4728,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -5036,10 +5036,10 @@
     },
     {
       "name": "Tempus AI",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Tennr",
@@ -5701,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "R0019343",
+      "title": "Staff QA Engineer",
+      "location": "US - Texas - Austin",
+      "team": null,
+      "url": "https://procore.wd12.myworkdayjobs.com/en-US/Procore_External_Careers/job/US---Texas---Austin/Staff-QA-Engineer_R0019343",
+      "postedAt": "2026-12-29T15:00:52.805Z",
+      "key": "Procore:R0019343",
+      "company": "Procore",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-29T15:00:50.239Z"
+    },
     {
       "id": "R1008143",
       "title": "Site Reliability Engineer - CORE Technologies (VPNs, Proxies and Secure Web Gateways, NTP, DDoS)",
