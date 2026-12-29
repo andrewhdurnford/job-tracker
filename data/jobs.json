@@ -1,8 +1,14 @@
 {
-  "generatedAt": "2026-12-29T19:40:26.912Z",
+  "generatedAt": "2026-12-29T19:50:25.335Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 5,
+  "newKeys": [
+    "intercom:8518037",
+    "intercom:8518028",
+    "intercom:8518042",
+    "verkada:5331670007",
+    "Zendesk:R36252"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +16,7 @@
   "levelCounts": {
     "intern": 84,
     "new-grad": 11,
-    "experienced": 1845
+    "experienced": 1850
   },
   "companies": [
     {
@@ -2424,7 +2430,7 @@
     {
       "name": "Intercom",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 6,
       "error": null,
       "stale": false
     },
@@ -4432,10 +4438,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -4726,10 +4732,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -5371,7 +5377,7 @@
     {
       "name": "Verkada",
       "ok": true,
-      "jobCount": 10,
+      "jobCount": 11,
       "error": null,
       "stale": false
     },
@@ -5636,10 +5642,10 @@
     },
     {
       "name": "Zendesk",
-      "ok": false,
-      "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "ok": true,
+      "jobCount": 1,
+      "error": null,
+      "stale": false
     },
     {
       "name": "Zerocater",
@@ -5678,10 +5684,10 @@
     },
     {
       "name": "Zoom",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Zscaler",
@@ -5699,6 +5705,86 @@
     }
   ],
   "jobs": [
+    {
+      "id": "R36252",
+      "title": "Senior Director, Forward Deployed Engineering",
+      "location": "Remote, Texas, United States of America",
+      "team": null,
+      "url": "https://zendesk.wd1.myworkdayjobs.com/en-US/zendesk/job/Remote-Texas-United-States-of-America/Senior-Director--Forward-Deployed-Engineering_R36252",
+      "postedAt": "2026-12-29T19:50:28.925Z",
+      "key": "Zendesk:R36252",
+      "company": "Zendesk",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-29T19:50:25.335Z"
+    },
+    {
+      "id": "8518028",
+      "title": "Principal Forward Deployed Engineer",
+      "location": "San Francisco, California",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/intercom/jobs/8518028",
+      "postedAt": "2026-12-29T19:43:16.000Z",
+      "key": "intercom:8518028",
+      "company": "Intercom",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-29T19:50:25.335Z"
+    },
+    {
+      "id": "8518042",
+      "title": "Principal Forward Deployed Engineer",
+      "location": "New York, New York",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/intercom/jobs/8518042",
+      "postedAt": "2026-12-29T19:42:41.000Z",
+      "key": "intercom:8518042",
+      "company": "Intercom",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-29T19:50:25.335Z"
+    },
+    {
+      "id": "5331670007",
+      "title": "Analytics Engineer",
+      "location": "San Mateo, CA United States",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5331670007",
+      "postedAt": "2026-12-29T19:42:11.000Z",
+      "key": "verkada:5331670007",
+      "company": "Verkada",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-29T19:50:25.335Z"
+    },
+    {
+      "id": "8518037",
+      "title": "Principal Forward Deployed Engineer",
+      "location": "Chicago, Illinois",
+      "team": null,
+      "url": "https://job-boards.greenhouse.io/intercom/jobs/8518037",
+      "postedAt": "2026-12-29T19:41:41.000Z",
+      "key": "intercom:8518037",
+      "company": "Intercom",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-29T19:50:25.335Z"
+    },
     {
       "id": "9002662002",
       "title": "Sr. Full Stack Software Engineer (CI/CD)",
