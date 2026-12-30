@@ -1,8 +1,12 @@
 {
-  "generatedAt": "2026-12-30T01:40:25.692Z",
+  "generatedAt": "2026-12-30T01:50:25.215Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 3,
+  "newKeys": [
+    "simple-ai:9a5f5694-e066-4087-9a13-b1a62d8d8025",
+    "simple-ai:1dbaca6f-92cd-4ad9-ac3f-8fe6dce7e20c",
+    "simple-ai:652b88c5-199e-41d1-86f6-c367d737a84e"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +14,7 @@
   "levelCounts": {
     "intern": 84,
     "new-grad": 11,
-    "experienced": 1861
+    "experienced": 1864
   },
   "companies": [
     {
@@ -1317,10 +1321,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4524,7 +4528,7 @@
     {
       "name": "Simple AI",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5703,54 @@
     }
   ],
   "jobs": [
+    {
+      "id": "1dbaca6f-92cd-4ad9-ac3f-8fe6dce7e20c",
+      "title": "Infrastructure Engineer",
+      "location": "San Francisco",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/simple-ai/1dbaca6f-92cd-4ad9-ac3f-8fe6dce7e20c",
+      "postedAt": "2026-12-30T01:44:10.780Z",
+      "key": "simple-ai:1dbaca6f-92cd-4ad9-ac3f-8fe6dce7e20c",
+      "company": "Simple AI",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-30T01:50:25.215Z"
+    },
+    {
+      "id": "652b88c5-199e-41d1-86f6-c367d737a84e",
+      "title": "Forward Deployed Engineer",
+      "location": "San Francisco",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/simple-ai/652b88c5-199e-41d1-86f6-c367d737a84e",
+      "postedAt": "2026-12-30T01:42:20.494Z",
+      "key": "simple-ai:652b88c5-199e-41d1-86f6-c367d737a84e",
+      "company": "Simple AI",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-30T01:50:25.215Z"
+    },
+    {
+      "id": "9a5f5694-e066-4087-9a13-b1a62d8d8025",
+      "title": "Software Engineer",
+      "location": "San Francisco",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/simple-ai/9a5f5694-e066-4087-9a13-b1a62d8d8025",
+      "postedAt": "2026-12-30T01:41:30.019Z",
+      "key": "simple-ai:9a5f5694-e066-4087-9a13-b1a62d8d8025",
+      "company": "Simple AI",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-30T01:50:25.215Z"
+    },
     {
       "id": "9001181002",
       "title": "Sr. Security Engineer, GRC Fintech & Financial Services",
