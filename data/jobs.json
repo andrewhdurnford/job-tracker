@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T19:10:24.647Z",
+  "generatedAt": "2026-12-30T19:20:25.556Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 81,
     "new-grad": 11,
-    "experienced": 1810
+    "experienced": 1799
   },
   "companies": [
     {
@@ -351,10 +351,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -1787,7 +1787,7 @@
     {
       "name": "Fivetran",
       "ok": true,
-      "jobCount": 9,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -2031,10 +2031,10 @@
     },
     {
       "name": "Gopuff",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "GovDash",
@@ -3411,7 +3411,7 @@
     {
       "name": "Nuro",
       "ok": true,
-      "jobCount": 4,
+      "jobCount": 3,
       "error": null,
       "stale": false
     },
@@ -4237,7 +4237,7 @@
     {
       "name": "Roblox",
       "ok": true,
-      "jobCount": 36,
+      "jobCount": 35,
       "error": null,
       "stale": false
     },
@@ -4432,10 +4432,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -4692,7 +4692,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 188,
+      "jobCount": 181,
       "error": null,
       "stale": false
     },
@@ -4726,10 +4726,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -5678,10 +5678,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -28022,182 +28022,6 @@
         "us"
       ],
       "firstSeen": "2026-11-30T19:30:25.101Z"
-    },
-    {
-      "id": "8946110002",
-      "title": "Sr. Machine Learning Engineer, Recommendation Systems",
-      "location": "Palo Alto, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8946110002?gh_jid=8946110002",
-      "postedAt": "2026-11-30T19:19:48.000Z",
-      "key": "spacex:8946110002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T19:20:20.484Z"
-    },
-    {
-      "id": "8946112002",
-      "title": "Sr. Machine Learning Engineer, Ads",
-      "location": "Palo Alto, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8946112002?gh_jid=8946112002",
-      "postedAt": "2026-11-30T19:19:47.000Z",
-      "key": "spacex:8946112002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T19:20:20.484Z"
-    },
-    {
-      "id": "8946085002",
-      "title": "Sr. Machine Learning Engineer, Search Ranking",
-      "location": "Palo Alto, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8946085002?gh_jid=8946085002",
-      "postedAt": "2026-11-30T19:15:39.000Z",
-      "key": "spacex:8946085002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T19:20:20.484Z"
-    },
-    {
-      "id": "8412794",
-      "title": "Senior Data Scientist, Ads Systems",
-      "location": "San Mateo, CA, United States",
-      "team": null,
-      "url": "https://careers.roblox.com/jobs/8412794?gh_jid=8412794",
-      "postedAt": "2026-11-30T19:13:41.000Z",
-      "key": "roblox:8412794",
-      "company": "Roblox",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T19:20:20.484Z"
-    },
-    {
-      "id": "8956011002",
-      "title": "Sr. Mobile Android Engineer",
-      "location": "New York City, NY",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8956011002?gh_jid=8956011002",
-      "postedAt": "2026-11-30T19:13:27.000Z",
-      "key": "spacex:8956011002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T19:20:20.484Z"
-    },
-    {
-      "id": "8946352002",
-      "title": "Sr. Mobile Android Engineer",
-      "location": "Palo Alto, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8946352002?gh_jid=8946352002",
-      "postedAt": "2026-11-30T19:13:26.000Z",
-      "key": "spacex:8946352002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T19:20:20.484Z"
-    },
-    {
-      "id": "8214660003",
-      "title": "Staff Software Engineer, Backend",
-      "location": "USA - New York",
-      "team": null,
-      "url": "https://www.fivetran.com/careers/job?gh_jid=8214660003",
-      "postedAt": "2026-11-30T19:13:21.000Z",
-      "key": "fivetran:8214660003",
-      "company": "Fivetran",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T19:20:20.484Z"
-    },
-    {
-      "id": "8208924003",
-      "title": "Staff Software Engineer, Backend",
-      "location": "Oakland, California, United States, AMER",
-      "team": null,
-      "url": "https://www.fivetran.com/careers/job?gh_jid=8208924003",
-      "postedAt": "2026-11-30T19:13:19.000Z",
-      "key": "fivetran:8208924003",
-      "company": "Fivetran",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T19:20:20.484Z"
-    },
-    {
-      "id": "8430558",
-      "title": "Machine Learning Engineer, Sensor Simulation",
-      "location": "Mountain View, California (HQ)",
-      "team": null,
-      "url": "https://nuro.ai/careersitem?gh_jid=8430558",
-      "postedAt": "2026-11-30T19:12:35.000Z",
-      "key": "nuro:8430558",
-      "company": "Nuro",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T19:20:20.484Z"
-    },
-    {
-      "id": "8959327002",
-      "title": "Sr. Mobile iOS Engineer",
-      "location": "New York City, NY",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8959327002?gh_jid=8959327002",
-      "postedAt": "2026-11-30T19:11:38.000Z",
-      "key": "spacex:8959327002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T19:20:20.484Z"
-    },
-    {
-      "id": "8946354002",
-      "title": "Sr. Mobile iOS Engineer",
-      "location": "Palo Alto, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8946354002?gh_jid=8946354002",
-      "postedAt": "2026-11-30T19:11:36.000Z",
-      "key": "spacex:8946354002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T19:20:20.484Z"
     },
     {
       "id": "32444",
