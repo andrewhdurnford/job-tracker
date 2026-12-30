@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T18:40:26.239Z",
+  "generatedAt": "2026-12-30T18:50:39.737Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 81,
     "new-grad": 11,
-    "experienced": 1818
+    "experienced": 1814
   },
   "companies": [
     {
@@ -351,10 +351,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -591,7 +591,7 @@
       "name": "Blaxel",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -786,7 +786,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 137,
+      "jobCount": 136,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4432,10 +4432,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -4692,7 +4692,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 195,
+      "jobCount": 192,
       "error": null,
       "stale": false
     },
@@ -28264,54 +28264,6 @@
       "firstSeen": "2026-11-30T19:00:30.730Z"
     },
     {
-      "id": "8946093002",
-      "title": "Sr. Software Engineer, Ads Product ",
-      "location": "Palo Alto, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8946093002?gh_jid=8946093002",
-      "postedAt": "2026-11-30T18:45:29.000Z",
-      "key": "spacex:8946093002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T18:50:19.642Z"
-    },
-    {
-      "id": "8946095002",
-      "title": "Sr. Software Engineer, Consumer Subscriptions",
-      "location": "Palo Alto, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8946095002?gh_jid=8946095002",
-      "postedAt": "2026-11-30T18:42:48.000Z",
-      "key": "spacex:8946095002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T18:50:19.642Z"
-    },
-    {
-      "id": "8946097002",
-      "title": "Sr. Software Engineer, Data Engineering (X)",
-      "location": "Palo Alto, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8946097002?gh_jid=8946097002",
-      "postedAt": "2026-11-30T18:41:43.000Z",
-      "key": "spacex:8946097002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T18:50:19.642Z"
-    },
-    {
       "id": "32444",
       "title": "Lead Software Engineer",
       "location": "US-SFO-Main",
@@ -28639,22 +28591,6 @@
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4_R1003306-1",
       "postedAt": "2026-11-19T06:30:40.950Z",
       "key": "Capital One:R1003306",
-      "company": "Capital One",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-05T06:30:33.177Z"
-    },
-    {
-      "id": "R1002590",
-      "title": "Full Stack Engineer 4 (Java, AWS)",
-      "location": "Richmond, VA",
-      "team": null,
-      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4--Java--AWS-_R1002590-1",
-      "postedAt": "2026-11-19T06:30:40.950Z",
-      "key": "Capital One:R1002590",
       "company": "Capital One",
       "level": "experienced",
       "term": null,
