@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-30T06:00:36.168Z",
+  "generatedAt": "2026-12-30T06:10:25.199Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "robinhood:8486080"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 84,
     "new-grad": 11,
-    "experienced": 1856
+    "experienced": 1857
   },
   "companies": [
     {
@@ -4230,7 +4232,7 @@
     {
       "name": "Robinhood",
       "ok": true,
-      "jobCount": 47,
+      "jobCount": 48,
       "error": null,
       "stale": false
     },
@@ -4432,10 +4434,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8486080",
+      "title": "Backend Software Engineer, Credit Cards & Banking",
+      "location": "Bellevue, WA; Menlo Park, CA; New York, NY",
+      "team": null,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8486080?t=gh_src=&gh_jid=8486080",
+      "postedAt": "2026-12-30T06:02:39.000Z",
+      "key": "robinhood:8486080",
+      "company": "Robinhood",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-30T06:10:25.199Z"
+    },
     {
       "id": "1dbaca6f-92cd-4ad9-ac3f-8fe6dce7e20c",
       "title": "Infrastructure Engineer",
