@@ -1,9 +1,10 @@
 {
-  "generatedAt": "2026-12-30T20:40:44.931Z",
+  "generatedAt": "2026-12-30T20:50:35.440Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
+  "lastRunNewCount": 2,
   "newKeys": [
-    "spacex:9001240002"
+    "eightsleep:e23f8002-ffc8-49b6-b44e-2f14f27b6159",
+    "zip:5a90c6db-0891-416c-8121-219f6fc20f7d"
   ],
   "defaultLevel": "intern",
   "defaultTerm": null,
@@ -12,7 +13,7 @@
   "levelCounts": {
     "intern": 81,
     "new-grad": 11,
-    "experienced": 1782
+    "experienced": 1777
   },
   "companies": [
     {
@@ -1509,7 +1510,7 @@
     {
       "name": "Eight Sleep",
       "ok": true,
-      "jobCount": 0,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -4694,7 +4695,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 167,
+      "jobCount": 161,
       "error": null,
       "stale": false
     },
@@ -5478,7 +5479,7 @@
     {
       "name": "Waymo",
       "ok": true,
-      "jobCount": 18,
+      "jobCount": 17,
       "error": null,
       "stale": false
     },
@@ -5667,7 +5668,7 @@
     {
       "name": "Zip",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -5701,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "e23f8002-ffc8-49b6-b44e-2f14f27b6159",
+      "title": "Data Engineer",
+      "location": "San Francisco, CA or New York, NY",
+      "team": "Data, Analytics, Internal AI",
+      "url": "https://jobs.ashbyhq.com/eightsleep/e23f8002-ffc8-49b6-b44e-2f14f27b6159",
+      "postedAt": "2026-12-30T20:48:53.446Z",
+      "key": "eightsleep:e23f8002-ffc8-49b6-b44e-2f14f27b6159",
+      "company": "Eight Sleep",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-30T20:50:35.440Z"
+    },
+    {
+      "id": "5a90c6db-0891-416c-8121-219f6fc20f7d",
+      "title": "Staff Software Engineer, Contract Orchestration",
+      "location": "Toronto",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/zip/5a90c6db-0891-416c-8121-219f6fc20f7d",
+      "postedAt": "2026-12-30T20:46:28.004Z",
+      "key": "zip:5a90c6db-0891-416c-8121-219f6fc20f7d",
+      "company": "Zip",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-30T20:50:35.440Z"
+    },
     {
       "id": "9001240002",
       "title": "Sr. Reliability Engineer (Starmind)",
@@ -27639,118 +27672,6 @@
         "us"
       ],
       "firstSeen": "2026-11-30T21:00:28.523Z"
-    },
-    {
-      "id": "8955830002",
-      "title": "Software Engineer, Kernels/CUDA (C++)",
-      "location": "Seattle, WA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8955830002?gh_jid=8955830002",
-      "postedAt": "2026-11-30T20:50:11.000Z",
-      "key": "spacex:8955830002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T21:00:28.523Z"
-    },
-    {
-      "id": "8946226002",
-      "title": "Software Engineer, Kernels/CUDA (C++)",
-      "location": "Palo Alto, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8946226002?gh_jid=8946226002",
-      "postedAt": "2026-11-30T20:50:09.000Z",
-      "key": "spacex:8946226002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T21:00:28.523Z"
-    },
-    {
-      "id": "8966030002",
-      "title": "Software Engineer, Linux Kernel",
-      "location": "Palo Alto, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8966030002?gh_jid=8966030002",
-      "postedAt": "2026-11-30T20:47:04.000Z",
-      "key": "spacex:8966030002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T21:00:28.523Z"
-    },
-    {
-      "id": "8946077002",
-      "title": "Software Engineer, Linux Kernel",
-      "location": "Seattle, WA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8946077002?gh_jid=8946077002",
-      "postedAt": "2026-11-30T20:47:03.000Z",
-      "key": "spacex:8946077002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T21:00:28.523Z"
-    },
-    {
-      "id": "8955825002",
-      "title": "Software Engineer, Network (C++)",
-      "location": "Seattle, WA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8955825002?gh_jid=8955825002",
-      "postedAt": "2026-11-30T20:43:37.000Z",
-      "key": "spacex:8955825002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T21:00:28.523Z"
-    },
-    {
-      "id": "8946079002",
-      "title": "Software Engineer, Network (C++)",
-      "location": "Palo Alto, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8946079002?gh_jid=8946079002",
-      "postedAt": "2026-11-30T20:43:36.000Z",
-      "key": "spacex:8946079002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T21:00:28.523Z"
-    },
-    {
-      "id": "8373925",
-      "title": "Senior Android Engineer, Booking",
-      "location": "Mountain View, CA, USA ",
-      "team": null,
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8373925",
-      "postedAt": "2026-11-30T20:42:00.000Z",
-      "key": "waymo:8373925",
-      "company": "Waymo",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T20:50:22.213Z"
     },
     {
       "id": "32444",
