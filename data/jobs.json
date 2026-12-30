@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T20:20:23.823Z",
+  "generatedAt": "2026-12-30T20:30:42.732Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 81,
     "new-grad": 11,
-    "experienced": 1792
+    "experienced": 1781
   },
   "companies": [
     {
@@ -351,10 +351,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Arini",
@@ -926,7 +926,7 @@
     {
       "name": "Chime",
       "ok": true,
-      "jobCount": 5,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -4432,10 +4432,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Sesame",
@@ -4692,7 +4692,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 176,
+      "jobCount": 166,
       "error": null,
       "stale": false
     },
@@ -4726,10 +4726,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -27733,182 +27733,6 @@
         "us"
       ],
       "firstSeen": "2026-11-30T20:50:22.213Z"
-    },
-    {
-      "id": "8788316002",
-      "title": "Tech Lead Manager, Growth",
-      "location": "San Francisco, CA, USA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/chime/jobs/8788316002?gh_jid=8788316002",
-      "postedAt": "2026-11-30T20:30:02.000Z",
-      "key": "chime:8788316002",
-      "company": "Chime",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T20:30:30.739Z"
-    },
-    {
-      "id": "8965841002",
-      "title": "Wireless Firmware Engineer (Starlink Mobile)",
-      "location": "Redmond, WA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8965841002?gh_jid=8965841002",
-      "postedAt": "2026-11-30T20:28:51.000Z",
-      "key": "spacex:8965841002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T20:30:30.739Z"
-    },
-    {
-      "id": "8965830002",
-      "title": "Wireless Firmware Engineer (Starlink Mobile)",
-      "location": "Palo Alto, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8965830002?gh_jid=8965830002",
-      "postedAt": "2026-11-30T20:28:49.000Z",
-      "key": "spacex:8965830002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T20:30:30.739Z"
-    },
-    {
-      "id": "8962672002",
-      "title": "Software Engineer, Observability (Supercompute) ",
-      "location": "Memphis, TN",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8962672002?gh_jid=8962672002",
-      "postedAt": "2026-11-30T20:28:41.000Z",
-      "key": "spacex:8962672002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T20:30:30.739Z"
-    },
-    {
-      "id": "8959567002",
-      "title": "Software Engineer, Super Intelligence",
-      "location": "Palo Alto, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8959567002?gh_jid=8959567002",
-      "postedAt": "2026-11-30T20:25:42.000Z",
-      "key": "spacex:8959567002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T20:30:30.739Z"
-    },
-    {
-      "id": "8955832002",
-      "title": "Software Engineer, Training/Inference (C++)",
-      "location": "Seattle, WA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8955832002?gh_jid=8955832002",
-      "postedAt": "2026-11-30T20:22:16.000Z",
-      "key": "spacex:8955832002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T20:30:30.739Z"
-    },
-    {
-      "id": "8946228002",
-      "title": "Software Engineer, Training/Inference (C++)",
-      "location": "Palo Alto, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8946228002?gh_jid=8946228002",
-      "postedAt": "2026-11-30T20:22:06.000Z",
-      "key": "spacex:8946228002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T20:30:30.739Z"
-    },
-    {
-      "id": "8957009002",
-      "title": "Application Security Engineer, X Money",
-      "location": "Washington, DC",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8957009002?gh_jid=8957009002",
-      "postedAt": "2026-11-30T20:21:01.000Z",
-      "key": "spacex:8957009002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T20:30:30.739Z"
-    },
-    {
-      "id": "8957005002",
-      "title": "Application Security Engineer, X Money",
-      "location": "Palo Alto, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8957005002?gh_jid=8957005002",
-      "postedAt": "2026-11-30T20:20:58.000Z",
-      "key": "spacex:8957005002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T20:30:30.739Z"
-    },
-    {
-      "id": "8957003002",
-      "title": "Application Security Engineer, X Money",
-      "location": "New York City, NY",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8957003002?gh_jid=8957003002",
-      "postedAt": "2026-11-30T20:20:56.000Z",
-      "key": "spacex:8957003002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T20:30:30.739Z"
-    },
-    {
-      "id": "8946183002",
-      "title": "Application Security Engineer, X Money",
-      "location": "Austin, TX",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8946183002?gh_jid=8946183002",
-      "postedAt": "2026-11-30T20:20:54.000Z",
-      "key": "spacex:8946183002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T20:30:30.739Z"
     },
     {
       "id": "32444",
