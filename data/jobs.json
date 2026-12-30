@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T16:00:35.392Z",
+  "generatedAt": "2026-12-30T16:10:28.517Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 83,
     "new-grad": 11,
-    "experienced": 1854
+    "experienced": 1846
   },
   "companies": [
     {
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4432,10 +4432,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -4692,7 +4692,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 217,
+      "jobCount": 209,
       "error": null,
       "stale": false
     },
@@ -4726,10 +4726,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -28798,134 +28798,6 @@
         "us"
       ],
       "firstSeen": "2026-12-22T17:50:23.798Z"
-    },
-    {
-      "id": "8959061002",
-      "title": "Sr. Site Reliability Engineer, Observability (Starlink)",
-      "location": "Bastrop, TX",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8959061002?gh_jid=8959061002",
-      "postedAt": "2026-11-30T16:01:19.000Z",
-      "key": "spacex:8959061002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T16:10:30.147Z"
-    },
-    {
-      "id": "8959058002",
-      "title": "Sr. Site Reliability Engineer, Observability (Starlink)",
-      "location": "Palo Alto, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8959058002?gh_jid=8959058002",
-      "postedAt": "2026-11-30T16:01:18.000Z",
-      "key": "spacex:8959058002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T16:10:30.147Z"
-    },
-    {
-      "id": "8959057002",
-      "title": "Sr. Site Reliability Engineer, Observability (Starlink)",
-      "location": "Hawthorne, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8959057002?gh_jid=8959057002",
-      "postedAt": "2026-11-30T16:01:16.000Z",
-      "key": "spacex:8959057002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T16:10:30.147Z"
-    },
-    {
-      "id": "8959051002",
-      "title": "Sr. Site Reliability Engineer, Observability (Starlink)",
-      "location": "Redmond, WA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8959051002?gh_jid=8959051002",
-      "postedAt": "2026-11-30T16:01:14.000Z",
-      "key": "spacex:8959051002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T16:10:30.147Z"
-    },
-    {
-      "id": "8959038002",
-      "title": "Site Reliability Engineer, Observability (Starlink)",
-      "location": "Bastrop, TX",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8959038002?gh_jid=8959038002",
-      "postedAt": "2026-11-30T16:01:00.000Z",
-      "key": "spacex:8959038002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T16:10:30.147Z"
-    },
-    {
-      "id": "8959037002",
-      "title": "Site Reliability Engineer, Observability (Starlink)",
-      "location": "Redmond, WA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8959037002?gh_jid=8959037002",
-      "postedAt": "2026-11-30T16:00:58.000Z",
-      "key": "spacex:8959037002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T16:10:30.147Z"
-    },
-    {
-      "id": "8959035002",
-      "title": "Site Reliability Engineer, Observability (Starlink)",
-      "location": "Palo Alto, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8959035002?gh_jid=8959035002",
-      "postedAt": "2026-11-30T16:00:57.000Z",
-      "key": "spacex:8959035002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T16:10:30.147Z"
-    },
-    {
-      "id": "8959018002",
-      "title": "Site Reliability Engineer, Observability (Starlink)",
-      "location": "Hawthorne, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8959018002?gh_jid=8959018002",
-      "postedAt": "2026-11-30T16:00:53.000Z",
-      "key": "spacex:8959018002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T16:10:30.147Z"
     },
     {
       "id": "R1006651",
