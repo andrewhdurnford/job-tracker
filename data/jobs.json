@@ -1,8 +1,11 @@
 {
-  "generatedAt": "2026-12-30T21:10:24.742Z",
+  "generatedAt": "2026-12-30T21:20:28.879Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 2,
+  "newKeys": [
+    "sieve:e7073694-b2de-4dd1-bcc7-e78ba942d638",
+    "waymo:8495501"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -1317,10 +1320,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Daybreak Health",
@@ -1731,7 +1734,7 @@
     {
       "name": "Finni Health",
       "ok": true,
-      "jobCount": 2,
+      "jobCount": 1,
       "error": null,
       "stale": false
     },
@@ -4391,7 +4394,7 @@
     {
       "name": "Semgrep",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 0,
       "error": null,
       "stale": false
     },
@@ -4496,7 +4499,7 @@
     {
       "name": "Sieve",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -5476,7 +5479,7 @@
     {
       "name": "Waymo",
       "ok": true,
-      "jobCount": 17,
+      "jobCount": 18,
       "error": null,
       "stale": false
     },
@@ -5678,10 +5681,10 @@
     },
     {
       "name": "Zoom",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Zscaler",
@@ -5699,6 +5702,38 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8495501",
+      "title": "Senior Staff Software Engineer, Machine Learning, Post Training",
+      "location": "Mountain View, California",
+      "team": null,
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8495501",
+      "postedAt": "2026-12-30T21:17:00.000Z",
+      "key": "waymo:8495501",
+      "company": "Waymo",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-30T21:20:28.879Z"
+    },
+    {
+      "id": "e7073694-b2de-4dd1-bcc7-e78ba942d638",
+      "title": "Member of Technical Staff, Internal Platform",
+      "location": "San Francisco",
+      "team": "Engineering",
+      "url": "https://jobs.ashbyhq.com/sieve/e7073694-b2de-4dd1-bcc7-e78ba942d638",
+      "postedAt": "2026-12-30T21:10:27.799Z",
+      "key": "sieve:e7073694-b2de-4dd1-bcc7-e78ba942d638",
+      "company": "Sieve",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-30T21:20:28.879Z"
+    },
     {
       "id": "e23f8002-ffc8-49b6-b44e-2f14f27b6159",
       "title": "Data Engineer",
@@ -27526,23 +27561,6 @@
       "firstSeen": "2026-11-30T21:30:28.587Z"
     },
     {
-      "id": "0718d2d7-b3f6-4057-a053-459962ddf523",
-      "title": "Full-Stack Software Developer 2",
-      "location": "US Remote (+1 more)",
-      "team": "Engineering",
-      "url": "https://jobs.ashbyhq.com/finni-health/0718d2d7-b3f6-4057-a053-459962ddf523",
-      "postedAt": "2026-11-30T21:16:47.876Z",
-      "key": "finni-health:0718d2d7-b3f6-4057-a053-459962ddf523",
-      "company": "Finni Health",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us",
-        "canada"
-      ],
-      "firstSeen": "2026-11-30T21:20:20.726Z"
-    },
-    {
       "id": "32444",
       "title": "Lead Software Engineer",
       "location": "US-SFO-Main",
@@ -35838,22 +35856,6 @@
       "regions": [
         "us",
         "canada"
-      ],
-      "firstSeen": "2026-08-05T18:46:57.719Z"
-    },
-    {
-      "id": "0ad27864-ce95-4797-ab5d-b24de8f78d94",
-      "title": "Senior Engineering Manager, Guardian",
-      "location": "San Francisco, Boston, New York, Denver",
-      "team": "Engineering Org",
-      "url": "https://jobs.ashbyhq.com/semgrep/0ad27864-ce95-4797-ab5d-b24de8f78d94",
-      "postedAt": "2026-08-04T13:25:59.267Z",
-      "key": "semgrep:0ad27864-ce95-4797-ab5d-b24de8f78d94",
-      "company": "Semgrep",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
       ],
       "firstSeen": "2026-08-05T18:46:57.719Z"
     }
