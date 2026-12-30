@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-30T21:40:27.007Z",
+  "generatedAt": "2026-12-30T21:50:25.413Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "lyft:9003729002"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 81,
     "new-grad": 11,
-    "experienced": 1755
+    "experienced": 1752
   },
   "companies": [
     {
@@ -1317,10 +1319,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -2844,7 +2846,7 @@
     {
       "name": "Lyft",
       "ok": true,
-      "jobCount": 15,
+      "jobCount": 16,
       "error": null,
       "stale": false
     },
@@ -4692,7 +4694,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 143,
+      "jobCount": 139,
       "error": null,
       "stale": false
     },
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "9003729002",
+      "title": "Senior Backend Engineer, Road Safety & Telematics",
+      "location": "Toronto, Canada",
+      "team": null,
+      "url": "https://app.careerpuck.com/job-board/lyft/job/9003729002?gh_jid=9003729002",
+      "postedAt": "2026-12-30T21:43:50.000Z",
+      "key": "lyft:9003729002",
+      "company": "Lyft",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-30T21:50:25.413Z"
+    },
     {
       "id": "fea8a38f-0f22-47d6-bbf9-a72ef6bb215c",
       "title": "Software Engineer, Applied AI",
@@ -27267,70 +27285,6 @@
         "us"
       ],
       "firstSeen": "2026-11-30T22:30:24.893Z"
-    },
-    {
-      "id": "8957063002",
-      "title": "Security Engineer, GRC Federal Frameworks",
-      "location": "Washington, DC",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8957063002?gh_jid=8957063002",
-      "postedAt": "2026-11-30T21:42:52.000Z",
-      "key": "spacex:8957063002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T22:20:31.851Z"
-    },
-    {
-      "id": "8957061002",
-      "title": "Security Engineer, GRC Federal Frameworks",
-      "location": "Palo Alto, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8957061002?gh_jid=8957061002",
-      "postedAt": "2026-11-30T21:42:50.000Z",
-      "key": "spacex:8957061002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T22:20:31.851Z"
-    },
-    {
-      "id": "8957056002",
-      "title": "Security Engineer, GRC Federal Frameworks",
-      "location": "New York City, NY",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8957056002?gh_jid=8957056002",
-      "postedAt": "2026-11-30T21:42:49.000Z",
-      "key": "spacex:8957056002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T22:20:31.851Z"
-    },
-    {
-      "id": "8946197002",
-      "title": "Security Engineer, GRC Federal Frameworks",
-      "location": "Austin, TX",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8946197002?gh_jid=8946197002",
-      "postedAt": "2026-11-30T21:42:48.000Z",
-      "key": "spacex:8946197002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-30T22:20:31.851Z"
     },
     {
       "id": "32444",
