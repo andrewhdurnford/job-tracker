@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T19:40:21.785Z",
+  "generatedAt": "2026-12-31T19:50:25.592Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 72,
     "new-grad": 10,
-    "experienced": 1670
+    "experienced": 1669
   },
   "companies": [
     {
@@ -1277,7 +1277,7 @@
       "name": "Cursor",
       "ok": false,
       "jobCount": 7,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1361,7 +1361,7 @@
       "name": "Deel",
       "ok": false,
       "jobCount": 0,
-      "error": "network error: fetch failed",
+      "error": "HTTP 404 Not Found",
       "stale": true
     },
     {
@@ -1451,7 +1451,7 @@
     {
       "name": "DoorDash",
       "ok": true,
-      "jobCount": 8,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -5678,10 +5678,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -25784,22 +25784,6 @@
         "us"
       ],
       "firstSeen": "2026-12-01T20:10:19.317Z"
-    },
-    {
-      "id": "8430275",
-      "title": "Operations Research Scientist",
-      "location": "Sunnyvale, CA",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8430275",
-      "postedAt": "2026-12-01T19:42:00.000Z",
-      "key": "doordashusa:8430275",
-      "company": "DoorDash",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-01T19:50:23.300Z"
     },
     {
       "id": "R1006518",
