@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-31T23:20:28.745Z",
+  "generatedAt": "2026-12-31T23:30:31.616Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 1,
+  "newKeys": [
+    "spacex:9004109002"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +12,7 @@
   "levelCounts": {
     "intern": 72,
     "new-grad": 10,
-    "experienced": 1652
+    "experienced": 1653
   },
   "companies": [
     {
@@ -1172,7 +1174,7 @@
       "name": "Corvus Robotics",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1361,7 +1363,7 @@
       "name": "Deel",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1375,7 +1377,7 @@
       "name": "Deepnote",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -1389,7 +1391,7 @@
       "name": "Delphi",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "network error: fetch failed",
       "stale": true
     },
     {
@@ -4692,7 +4694,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 101,
+      "jobCount": 102,
       "error": null,
       "stale": false
     },
@@ -5678,10 +5680,10 @@
     },
     {
       "name": "Zoom",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Zscaler",
@@ -5699,6 +5701,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "9004109002",
+      "title": "Data Engineer, Ground Network Engineering (Gateway)",
+      "location": "Redmond, WA",
+      "team": null,
+      "url": "https://boards.greenhouse.io/spacex/jobs/9004109002?gh_jid=9004109002",
+      "postedAt": "2026-12-31T23:27:19.000Z",
+      "key": "spacex:9004109002",
+      "company": "SpaceX",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-31T23:30:31.616Z"
+    },
     {
       "id": "8521673",
       "title": "Software Engineer - Data Engineering",
