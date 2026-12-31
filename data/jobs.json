@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T00:40:24.422Z",
+  "generatedAt": "2026-12-31T00:50:27.303Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 81,
     "new-grad": 11,
-    "experienced": 1724
+    "experienced": 1722
   },
   "companies": [
     {
@@ -1311,16 +1311,16 @@
     {
       "name": "Dataiku",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 0,
       "error": null,
       "stale": false
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -3467,7 +3467,7 @@
     {
       "name": "Okta",
       "ok": true,
-      "jobCount": 18,
+      "jobCount": 17,
       "error": null,
       "stale": false
     },
@@ -4432,10 +4432,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -4726,10 +4726,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -7155,22 +7155,6 @@
         "us"
       ],
       "firstSeen": "2026-12-23T21:40:36.891Z"
-    },
-    {
-      "id": "6292108004",
-      "title": "Sr Data Scientist",
-      "location": "United States, Remote",
-      "team": null,
-      "url": "https://job-boards.greenhouse.io/dataiku/jobs/6292108004",
-      "postedAt": "2026-12-23T21:18:07.000Z",
-      "key": "dataiku:6292108004",
-      "company": "Dataiku",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-23T21:20:30.700Z"
     },
     {
       "id": "eb3b47f7-7277-41e2-a73f-bddcd14fbbaf",
@@ -26819,22 +26803,6 @@
         "us"
       ],
       "firstSeen": "2026-12-01T01:10:21.535Z"
-    },
-    {
-      "id": "8359949",
-      "title": "Senior Software Engineer",
-      "location": "San Francisco, CA, United States",
-      "team": null,
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359949",
-      "postedAt": "2026-12-01T00:43:43.000Z",
-      "key": "okta:8359949",
-      "company": "Okta",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-09T14:50:19.363Z"
     },
     {
       "id": "32444",
