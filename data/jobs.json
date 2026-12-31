@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T07:50:23.274Z",
+  "generatedAt": "2026-12-31T08:00:38.451Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -8,9 +8,9 @@
   "defaultRegion": "us-remote",
   "maxAgeDays": 30,
   "levelCounts": {
-    "intern": 80,
+    "intern": 74,
     "new-grad": 11,
-    "experienced": 1706
+    "experienced": 1702
   },
   "companies": [
     {
@@ -786,7 +786,7 @@
     {
       "name": "Capital One",
       "ok": true,
-      "jobCount": 137,
+      "jobCount": 133,
       "error": null,
       "stale": false
     },
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -4230,7 +4230,7 @@
     {
       "name": "Robinhood",
       "ok": true,
-      "jobCount": 48,
+      "jobCount": 42,
       "error": null,
       "stale": false
     },
@@ -4432,10 +4432,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -4726,10 +4726,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -4826,7 +4826,7 @@
       "name": "Suger",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -26372,138 +26372,6 @@
       "firstSeen": "2026-12-01T09:00:33.585Z"
     },
     {
-      "id": "8417892",
-      "title": "Capital Markets Intern (Summer 2027)",
-      "location": "New York, NY",
-      "team": null,
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892",
-      "postedAt": "2026-12-01T08:00:35.000Z",
-      "key": "robinhood:8417892",
-      "company": "Robinhood",
-      "level": "intern",
-      "term": {
-        "label": "Summer 2027",
-        "seasons": [
-          "summer"
-        ],
-        "year": 2027
-      },
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-01T08:10:20.403Z"
-    },
-    {
-      "id": "8383312",
-      "title": "Enterprise Security Intern (Summer 2027)",
-      "location": "Menlo Park, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312",
-      "postedAt": "2026-12-01T08:00:35.000Z",
-      "key": "robinhood:8383312",
-      "company": "Robinhood",
-      "level": "intern",
-      "term": {
-        "label": "Summer 2027",
-        "seasons": [
-          "summer"
-        ],
-        "year": 2027
-      },
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-01T08:10:20.403Z"
-    },
-    {
-      "id": "8430292",
-      "title": "External Affairs Intern (Summer 2027)",
-      "location": "New York, NY; Washington, DC",
-      "team": null,
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8430292?t=gh_src=&gh_jid=8430292",
-      "postedAt": "2026-12-01T08:00:35.000Z",
-      "key": "robinhood:8430292",
-      "company": "Robinhood",
-      "level": "intern",
-      "term": {
-        "label": "Summer 2027",
-        "seasons": [
-          "summer"
-        ],
-        "year": 2027
-      },
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-01T08:10:20.403Z"
-    },
-    {
-      "id": "8415762",
-      "title": "Government Affairs Intern (Summer 2027)",
-      "location": "Washington, DC",
-      "team": null,
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8415762?t=gh_src=&gh_jid=8415762",
-      "postedAt": "2026-12-01T08:00:35.000Z",
-      "key": "robinhood:8415762",
-      "company": "Robinhood",
-      "level": "intern",
-      "term": {
-        "label": "Summer 2027",
-        "seasons": [
-          "summer"
-        ],
-        "year": 2027
-      },
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-01T08:10:20.403Z"
-    },
-    {
-      "id": "8383411",
-      "title": "Corporate Systems Intern (Summer 2027)",
-      "location": "Menlo Park, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411",
-      "postedAt": "2026-12-01T08:00:34.000Z",
-      "key": "robinhood:8383411",
-      "company": "Robinhood",
-      "level": "intern",
-      "term": {
-        "label": "Summer 2027",
-        "seasons": [
-          "summer"
-        ],
-        "year": 2027
-      },
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-01T08:10:20.403Z"
-    },
-    {
-      "id": "8417735",
-      "title": "Software Engineering Intern, iOS (Summer 2027)",
-      "location": "Menlo Park, CA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
-      "postedAt": "2026-12-01T08:00:34.000Z",
-      "key": "robinhood:8417735",
-      "company": "Robinhood",
-      "level": "intern",
-      "term": {
-        "label": "Summer 2027",
-        "seasons": [
-          "summer"
-        ],
-        "year": 2027
-      },
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-01T08:10:20.403Z"
-    },
-    {
       "id": "R1006518",
       "title": "Full-stack Engineer 4 (Backend)(Global Payment Network)",
       "location": "Riverwoods, IL",
@@ -26516,22 +26384,6 @@
       "term": null,
       "regions": [
         "us"
-      ],
-      "firstSeen": "2026-12-05T06:30:33.177Z"
-    },
-    {
-      "id": "R1006647",
-      "title": "Full-stack Engineer 4, Shopping Tech (Remote - Eligible)",
-      "location": "2 Locations",
-      "team": null,
-      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Shopping-Tech--Remote---Eligible-_R1006647-1",
-      "postedAt": "2026-12-01T06:30:38.166Z",
-      "key": "Capital One:R1006647",
-      "company": "Capital One",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "remote"
       ],
       "firstSeen": "2026-12-05T06:30:33.177Z"
     },
@@ -26550,38 +26402,6 @@
         "us"
       ],
       "firstSeen": "2026-11-30T17:10:22.498Z"
-    },
-    {
-      "id": "R1006411",
-      "title": "Full-stack Engineer 4 (TypeScript, Node, AWS)",
-      "location": "Richmond, VA",
-      "team": null,
-      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-stack-Engineer-4--TypeScript--Node--AWS-_R1006411-2",
-      "postedAt": "2026-11-30T17:00:48.530Z",
-      "key": "Capital One:R1006411",
-      "company": "Capital One",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-14T17:00:36.914Z"
-    },
-    {
-      "id": "R1006651",
-      "title": "Full-stack Engineer 4 (Java, Python, TypeScript)",
-      "location": "Plano, TX",
-      "team": null,
-      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-stack-Engineer-4--Java--Python--TypeScript-_R1006651-1",
-      "postedAt": "2026-11-30T15:20:35.901Z",
-      "key": "Capital One:R1006651",
-      "company": "Capital One",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-17T15:20:20.438Z"
     },
     {
       "id": "R_106127",
@@ -34072,22 +33892,6 @@
         "us"
       ],
       "firstSeen": "2026-10-20T19:20:16.875Z"
-    },
-    {
-      "id": "R1004166",
-      "title": "Full-stack Engineer 4",
-      "location": "McLean, VA",
-      "team": null,
-      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1004166-1",
-      "postedAt": "2026-10-20T18:20:27.264Z",
-      "key": "Capital One:R1004166",
-      "company": "Capital One",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-10-20T18:20:23.491Z"
     },
     {
       "id": "R30377",
