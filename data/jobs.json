@@ -1,8 +1,12 @@
 {
-  "generatedAt": "2026-12-31T22:20:25.828Z",
+  "generatedAt": "2026-12-31T22:30:45.782Z",
   "bootstrap": false,
-  "lastRunNewCount": 0,
-  "newKeys": [],
+  "lastRunNewCount": 3,
+  "newKeys": [
+    "akunacapital:8521561",
+    "akunacapital:8521669",
+    "akunacapital:8521673"
+  ],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -10,7 +14,7 @@
   "levelCounts": {
     "intern": 72,
     "new-grad": 10,
-    "experienced": 1652
+    "experienced": 1655
   },
   "companies": [
     {
@@ -149,7 +153,7 @@
     {
       "name": "Akuna Capital",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 4,
       "error": null,
       "stale": false
     },
@@ -4432,10 +4436,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -4726,10 +4730,10 @@
     },
     {
       "name": "Sprinklr",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Spruce Systems",
@@ -4987,7 +4991,7 @@
       "name": "Tecton",
       "ok": false,
       "jobCount": 0,
-      "error": "HTTP 404 Not Found",
+      "error": "timeout after 15000ms",
       "stale": true
     },
     {
@@ -5699,6 +5703,54 @@
     }
   ],
   "jobs": [
+    {
+      "id": "8521673",
+      "title": "Software Engineer - Data Engineering",
+      "location": "Chicago, IL",
+      "team": null,
+      "url": "https://www.akunacapital.com/careers/job/8521673/?gh_jid=8521673",
+      "postedAt": "2026-12-31T22:25:47.000Z",
+      "key": "akunacapital:8521673",
+      "company": "Akuna Capital",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-31T22:30:45.782Z"
+    },
+    {
+      "id": "8521669",
+      "title": "Software Engineer - C++, Trading Strategies",
+      "location": "Chicago, IL",
+      "team": null,
+      "url": "https://www.akunacapital.com/careers/job/8521669/?gh_jid=8521669",
+      "postedAt": "2026-12-31T22:24:12.000Z",
+      "key": "akunacapital:8521669",
+      "company": "Akuna Capital",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-31T22:30:45.782Z"
+    },
+    {
+      "id": "8521561",
+      "title": "Software Engineer - C++",
+      "location": "Chicago, IL",
+      "team": null,
+      "url": "https://www.akunacapital.com/careers/job/8521561/?gh_jid=8521561",
+      "postedAt": "2026-12-31T22:22:56.000Z",
+      "key": "akunacapital:8521561",
+      "company": "Akuna Capital",
+      "level": "experienced",
+      "term": null,
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-31T22:30:45.782Z"
+    },
     {
       "id": "9004612002",
       "title": "Data & Analytics Senior Engineer",
