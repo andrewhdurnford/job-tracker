@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T06:10:20.792Z",
+  "generatedAt": "2027-01-01T06:20:19.782Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -5034,10 +5034,10 @@
     },
     {
       "name": "Tempus AI",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Tennr",
@@ -5678,10 +5678,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
