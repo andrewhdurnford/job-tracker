@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T14:20:21.212Z",
+  "generatedAt": "2027-01-01T14:30:26.821Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 71,
     "new-grad": 10,
-    "experienced": 1621
+    "experienced": 1618
   },
   "companies": [
     {
@@ -351,10 +351,10 @@
     },
     {
       "name": "Arctic Wolf",
-      "ok": false,
+      "ok": true,
       "jobCount": 0,
-      "error": "HTTP 429 Too Many Requests",
-      "stale": true
+      "error": null,
+      "stale": false
     },
     {
       "name": "Arini",
@@ -1317,10 +1317,10 @@
     },
     {
       "name": "DataRobot",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Daybreak Health",
@@ -3628,7 +3628,7 @@
     {
       "name": "Peloton",
       "ok": true,
-      "jobCount": 8,
+      "jobCount": 7,
       "error": null,
       "stale": false
     },
@@ -4181,7 +4181,7 @@
     {
       "name": "RevenueCat",
       "ok": true,
-      "jobCount": 1,
+      "jobCount": 0,
       "error": null,
       "stale": false
     },
@@ -4643,7 +4643,7 @@
     {
       "name": "Snyk",
       "ok": true,
-      "jobCount": 3,
+      "jobCount": 2,
       "error": null,
       "stale": false
     },
@@ -24916,54 +24916,6 @@
         "canada"
       ],
       "firstSeen": "2026-12-02T15:20:20.719Z"
-    },
-    {
-      "id": "06c9f91e-095a-461a-9144-8c3f2217edf6",
-      "title": "Site Reliability Engineer - SWE",
-      "location": "EMEA (+2 more)",
-      "team": "Engineering (Core/Product)",
-      "url": "https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6",
-      "postedAt": "2026-12-02T14:28:33.855Z",
-      "key": "revenuecat:06c9f91e-095a-461a-9144-8c3f2217edf6",
-      "company": "RevenueCat",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-02T14:30:25.714Z"
-    },
-    {
-      "id": "8399965",
-      "title": "Data Scientist",
-      "location": "New York, New York",
-      "team": null,
-      "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399965",
-      "postedAt": "2026-12-02T14:26:32.000Z",
-      "key": "peloton:8399965",
-      "company": "Peloton",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-11T01:50:20.382Z"
-    },
-    {
-      "id": "fe5e0943-9f50-4061-b406-5c4d4b1a6610",
-      "title": "Senior Software Engineer",
-      "location": "United States - Boston Local",
-      "team": "R&D",
-      "url": "https://jobs.ashbyhq.com/Snyk/fe5e0943-9f50-4061-b406-5c4d4b1a6610",
-      "postedAt": "2026-12-02T14:24:00.679Z",
-      "key": "snyk:fe5e0943-9f50-4061-b406-5c4d4b1a6610",
-      "company": "Snyk",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-02T14:30:25.714Z"
     },
     {
       "id": "R_107118",
