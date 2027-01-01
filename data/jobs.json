@@ -1,10 +1,8 @@
 {
-  "generatedAt": "2027-01-01T19:50:19.621Z",
+  "generatedAt": "2027-01-01T20:00:30.621Z",
   "bootstrap": false,
-  "lastRunNewCount": 1,
-  "newKeys": [
-    "eliseai:340fa6df-ef2a-4333-9426-75359c946d53"
-  ],
+  "lastRunNewCount": 0,
+  "newKeys": [],
   "defaultLevel": "intern",
   "defaultTerm": null,
   "defaultRegion": "us-remote",
@@ -4434,10 +4432,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
