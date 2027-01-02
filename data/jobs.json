@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T01:10:19.753Z",
+  "generatedAt": "2027-01-02T01:20:19.818Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -10,7 +10,7 @@
   "levelCounts": {
     "intern": 71,
     "new-grad": 10,
-    "experienced": 1580
+    "experienced": 1575
   },
   "companies": [
     {
@@ -4432,10 +4432,10 @@
     },
     {
       "name": "ServiceTitan",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Sesame",
@@ -4692,7 +4692,7 @@
     {
       "name": "SpaceX",
       "ok": true,
-      "jobCount": 86,
+      "jobCount": 81,
       "error": null,
       "stale": false
     },
@@ -5636,10 +5636,10 @@
     },
     {
       "name": "Zendesk",
-      "ok": true,
+      "ok": false,
       "jobCount": 1,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zerocater",
@@ -5678,10 +5678,10 @@
     },
     {
       "name": "Zoom",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "HTTP 429 Too Many Requests",
+      "stale": true
     },
     {
       "name": "Zscaler",
@@ -24210,86 +24210,6 @@
         "remote"
       ],
       "firstSeen": "2026-12-03T01:30:25.798Z"
-    },
-    {
-      "id": "8968045002",
-      "title": "Software Engineer (Starlink Transit)",
-      "location": "Redmond, WA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8968045002?gh_jid=8968045002",
-      "postedAt": "2026-12-03T01:11:46.000Z",
-      "key": "spacex:8968045002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-03T01:20:20.499Z"
-    },
-    {
-      "id": "8968048002",
-      "title": "Software Engineer (Starlink High-Throughput Networking)",
-      "location": "Redmond, WA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8968048002?gh_jid=8968048002",
-      "postedAt": "2026-12-03T01:11:43.000Z",
-      "key": "spacex:8968048002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-03T01:20:20.499Z"
-    },
-    {
-      "id": "8968037002",
-      "title": "Software Engineer (Starlink Enterprise Products)",
-      "location": "Redmond, WA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8968037002?gh_jid=8968037002",
-      "postedAt": "2026-12-03T01:11:32.000Z",
-      "key": "spacex:8968037002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-03T01:20:20.499Z"
-    },
-    {
-      "id": "8968047002",
-      "title": "Software Engineer (Starlink Community)",
-      "location": "Redmond, WA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8968047002?gh_jid=8968047002",
-      "postedAt": "2026-12-03T01:11:30.000Z",
-      "key": "spacex:8968047002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-03T01:20:20.499Z"
-    },
-    {
-      "id": "8968043002",
-      "title": "Software Engineer (Starlink Aviation)",
-      "location": "Redmond, WA",
-      "team": null,
-      "url": "https://boards.greenhouse.io/spacex/jobs/8968043002?gh_jid=8968043002",
-      "postedAt": "2026-12-03T01:11:28.000Z",
-      "key": "spacex:8968043002",
-      "company": "SpaceX",
-      "level": "experienced",
-      "term": null,
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-03T01:20:20.499Z"
     },
     {
       "id": "29498",
