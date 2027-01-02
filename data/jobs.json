@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T07:20:19.790Z",
+  "generatedAt": "2027-01-02T07:30:28.178Z",
   "bootstrap": false,
   "lastRunNewCount": 0,
   "newKeys": [],
@@ -66,7 +66,7 @@
       "name": "Adobe",
       "ok": false,
       "jobCount": 6,
-      "error": "HTTP 429 Too Many Requests",
+      "error": "response was not valid JSON",
       "stale": true
     },
     {
@@ -2031,10 +2031,10 @@
     },
     {
       "name": "Gopuff",
-      "ok": true,
+      "ok": false,
       "jobCount": 0,
-      "error": null,
-      "stale": false
+      "error": "timeout after 15000ms",
+      "stale": true
     },
     {
       "name": "GovDash",
@@ -5400,7 +5400,7 @@
       "name": "Visa",
       "ok": false,
       "jobCount": 20,
-      "error": "HTTP 429 Too Many Requests",
+      "error": "response was not valid JSON",
       "stale": true
     },
     {
